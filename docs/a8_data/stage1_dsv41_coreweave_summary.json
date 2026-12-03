@@ -1,0 +1,30 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash",
+ "provider": {
+  "order": [
+   "coreweave/fp8"
+  ],
+  "allow_fallbacks": false
+ },
+ "pools": 40,
+ "calls": 1480,
+ "failed_after_retry": 221,
+ "retried": 329,
+ "parse_errors": 11,
+ "accuracy": {
+  "pure_sampling_10": 1.0,
+  "5+5_all": 0.975,
+  "5+5_all|everyone": 1.0,
+  "5+5_two": 0.875,
+  "5+5_all_verify": 0.875,
+  "8+2_all": 0.85,
+  "8+2_all|everyone": 1.0,
+  "no_peer_5": 0.9,
+  "blind_grid_5": 1.0,
+  "solo_rate_proposer_format": 0.823,
+  "solo_rate_grid_format": 0.9
+ },
+ "median_call_seconds": 28.69,
+ "p90_call_seconds": 181.97,
+ "cost_usd": 9.06
+}

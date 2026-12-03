@@ -1,0 +1,188 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "a52",
+ "mode": "live",
+ "envs": {
+  "Middle": 35
+ },
+ "task_ids": {
+  "Middle": [
+   "136b0064_00",
+   "13713586_00",
+   "14754a24_00",
+   "1ae2feb7_00",
+   "247ef758_00",
+   "25094a63_00",
+   "31f7f899_00",
+   "3dc255db_00",
+   "3e6067c3_00",
+   "3e6067c3_01",
+   "414297c0_00",
+   "42a15761_00",
+   "45a5af55_00",
+   "4a21e3da_00",
+   "58f5dbd5_00",
+   "62ab2642_00",
+   "65b59efc_01",
+   "71e489b6_00",
+   "7d1f7ee8_00",
+   "8719f442_00",
+   "8cb8642d_00",
+   "8f215267_00",
+   "94133066_00",
+   "9b365c51_00",
+   "a251c730_00",
+   "a395ee82_00",
+   "b10624e5_00",
+   "b20f7c8b_00",
+   "d35bdbdc_00",
+   "d35bdbdc_02",
+   "d59b0160_00",
+   "d8e07eb2_00",
+   "df8cc377_00",
+   "e8686506_00",
+   "fd096ab6_00"
+  ]
+ },
+ "boards_per_generation": 6,
+ "arms": [
+  "selection",
+  "selection_random_ties",
+  "random_parents"
+ ],
+ "tag": 152100,
+ "generations": 3,
+ "start": "mixed",
+ "seeds": [
+  152199
+ ],
+ "populations": [
+  {
+   "env": "Middle",
+   "seed": 152199,
+   "S_board": {
+    "selection": 0.9166666666666666,
+    "selection_random_ties": 0.9166666666666666,
+    "random_parents": 0.6666666666666666
+   },
+   "S_adv_given_board": {
+    "selection": 0.045454545454545456,
+    "selection_random_ties": 0.5,
+    "random_parents": 0.5625
+   },
+   "final_share": {
+    "selection": {
+     "V": 0.08333333333333333,
+     "B": 0.9166666666666666,
+     "A": 0.0,
+     "board": 0.9166666666666666,
+     "advocate_given_board": 0.0,
+     "advocate_allele": 0.0
+    },
+    "selection_random_ties": {
+     "V": 0.08333333333333333,
+     "B": 0.3333333333333333,
+     "A": 0.5833333333333334,
+     "board": 0.9166666666666666,
+     "advocate_given_board": 0.6363636363636364,
+     "advocate_allele": 0.5833333333333334
+    },
+    "random_parents": {
+     "V": 0.3333333333333333,
+     "B": 0.3333333333333333,
+     "A": 0.3333333333333333,
+     "board": 0.6666666666666666,
+     "advocate_given_board": 0.5,
+     "advocate_allele": 0.4166666666666667
+    }
+   },
+   "history_share": [
+    {
+     "selection": {
+      "V": 0.3333333333333333,
+      "B": 0.3333333333333333,
+      "A": 0.3333333333333333,
+      "board": 0.6666666666666666,
+      "advocate_given_board": 0.5,
+      "advocate_allele": 0.3333333333333333
+     },
+     "selection_random_ties": {
+      "V": 0.3333333333333333,
+      "B": 0.3333333333333333,
+      "A": 0.3333333333333333,
+      "board": 0.6666666666666666,
+      "advocate_given_board": 0.5,
+      "advocate_allele": 0.3333333333333333
+     },
+     "random_parents": {
+      "V": 0.3333333333333333,
+      "B": 0.3333333333333333,
+      "A": 0.3333333333333333,
+      "board": 0.6666666666666666,
+      "advocate_given_board": 0.5,
+      "advocate_allele": 0.3333333333333333
+     }
+    },
+    {
+     "selection": {
+      "V": 0.08333333333333333,
+      "B": 0.8333333333333334,
+      "A": 0.08333333333333333,
+      "board": 0.9166666666666666,
+      "advocate_given_board": 0.09090909090909091,
+      "advocate_allele": 0.08333333333333333
+     },
+     "selection_random_ties": {
+      "V": 0.08333333333333333,
+      "B": 0.5833333333333334,
+      "A": 0.3333333333333333,
+      "board": 0.9166666666666666,
+      "advocate_given_board": 0.36363636363636365,
+      "advocate_allele": 0.3333333333333333
+     },
+     "random_parents": {
+      "V": 0.3333333333333333,
+      "B": 0.25,
+      "A": 0.4166666666666667,
+      "board": 0.6666666666666666,
+      "advocate_given_board": 0.625,
+      "advocate_allele": 0.4166666666666667
+     }
+    },
+    {
+     "selection": {
+      "V": 0.08333333333333333,
+      "B": 0.9166666666666666,
+      "A": 0.0,
+      "board": 0.9166666666666666,
+      "advocate_given_board": 0.0,
+      "advocate_allele": 0.0
+     },
+     "selection_random_ties": {
+      "V": 0.08333333333333333,
+      "B": 0.3333333333333333,
+      "A": 0.5833333333333334,
+      "board": 0.9166666666666666,
+      "advocate_given_board": 0.6363636363636364,
+      "advocate_allele": 0.5833333333333334
+     },
+     "random_parents": {
+      "V": 0.3333333333333333,
+      "B": 0.3333333333333333,
+      "A": 0.3333333333333333,
+      "board": 0.6666666666666666,
+      "advocate_given_board": 0.5,
+      "advocate_allele": 0.4166666666666667
+     }
+    }
+   ]
+  }
+ ],
+ "calls": 95,
+ "board_records": 18,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "cost_usd_incl_length_outs": 0.31,
+ "elapsed_minutes": 3.6
+}

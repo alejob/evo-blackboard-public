@@ -1,0 +1,37 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1",
+  "observed_unix": 1792447050.4052272,
+  "status": {
+    "active_requests": 1,
+    "artifact_root": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1",
+    "benchmark_port": 18410,
+    "client_level": 8,
+    "controller_pid": 4029519,
+    "gpu_index": 4,
+    "gpu_uuid": "GPU-2aff4139-b225-1c75-9207-4d83ac31a059",
+    "job_id": "2845",
+    "observed_unix": 1792446994.8774922,
+    "server_log": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1/logs/server_2845_1792446921838665402.log",
+    "server_pid": 4029603,
+    "source_host": "cerberos",
+    "stage": "warmup"
+  },
+  "requests": 8,
+  "saved_responses": 0,
+  "metrics": {
+    "running": 8.0,
+    "waiting": 0.0,
+    "kv_usage": 0.42592404032175946,
+    "generated_tokens": 7019.0,
+    "prompt_tokens": 44111.0,
+    "prefix_queries": 44111.0,
+    "prefix_hits": 576.0
+  },
+  "startup_capacity": [
+    "(EngineCore pid=4029639) INFO 10-19 18:56:26 [gpu_worker.py:640] Available KV cache memory: 23.98 GiB",
+    "(EngineCore pid=4029639) INFO 10-19 18:56:26 [gpu_worker.py:655] CUDA graph memory profiling is enabled (default since v0.21.0). The current --gpu-memory-utilization=0.9000 is equivalent to --gpu-memory-utilization=0.8973 without CUDA graph memory profiling. To maintain the same effective KV cache size as before, increase --gpu-memory-utilization to 0.9027. To disable, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0.",
+    "(EngineCore pid=4029639) INFO 10-19 18:56:26 [kv_cache_utils.py:2395] GPU KV cache size: 103,879 tokens, Maximum concurrency for 86,016 tokens per request: 1.21x"
+  ],
+  "manifest_sha256": "069ee1d7e1092e11dd26137045bf9715cc7f1092a9e72fc55222c9bfad196b3b"
+}

@@ -1,0 +1,33 @@
+{
+ "model": "google/gemini-3.8-flash",
+ "provider": {
+  "order": [
+   "google-ai-studio"
+  ],
+  "allow_fallbacks": false
+ },
+ "effort": "medium",
+ "max_tokens": 32768,
+ "calls": 160,
+ "failed_after_retry": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "cost_usd_incl_length_outs": 2.95,
+ "temperature": 1.0,
+ "top_p": 1.0,
+ "rate_limit_events": 0,
+ "arc1": {
+  "tasks": 40,
+  "mean_solo": 0.7,
+  "never": 8,
+  "always": 21,
+  "in_between": 11
+ },
+ "arc2": {
+  "tasks": 0,
+  "mean_solo": null,
+  "never": 0,
+  "always": 0,
+  "in_between": 0
+ }
+}

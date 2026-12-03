@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-6-luna",
+ "versions": [
+  "A",
+  "C"
+ ],
+ "boards_per_task_k": 3,
+ "seed": 117001,
+ "boards": 2286,
+ "tasks": {
+  "A": 64,
+  "C": 63
+ },
+ "skipped_tasks": {
+  "A": [],
+  "C": [
+   "136b0064_00"
+  ]
+ },
+ "calls": 11430,
+ "failed_after_retry": 0,
+ "retried": 29,
+ "length_outs": 0,
+ "cost_usd_incl_length_outs": 30.35,
+ "elapsed_minutes": 56.5
+}

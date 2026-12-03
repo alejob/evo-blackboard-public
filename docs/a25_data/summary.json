@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-6-luna",
+ "mode": "live",
+ "seed": 125001,
+ "boards": 661,
+ "trap_tasks": 13,
+ "reliable_tasks": 42,
+ "calls": 6610,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "cost_usd_incl_length_outs": 10.63,
+ "elapsed_minutes": 9.7
+}

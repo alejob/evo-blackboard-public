@@ -1,0 +1,22 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash",
+ "provider": "{\"order\":[\"coreweave/fp8\"],\"allow_fallbacks\":false}",
+ "max_tokens": 65536,
+ "calls": 320,
+ "failed_after_retry": 104,
+ "cost_usd": 4.68,
+ "arc1": {
+  "tasks": 40,
+  "mean_solo": 0.558,
+  "never": 10,
+  "always": 12,
+  "in_between": 18
+ },
+ "arc2": {
+  "tasks": 32,
+  "mean_solo": 0.542,
+  "never": 9,
+  "always": 9,
+  "in_between": 14
+ }
+}

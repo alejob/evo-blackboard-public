@@ -1,0 +1,28 @@
+{
+  "artifact_root": "/home/tperezacle/gpqa_gemma31b_solo_20261026_v1",
+  "attempts": 8,
+  "calls": 1584,
+  "context": 65536,
+  "dataset_revision": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+  "dataset_sha256": "41d1213cd7a4998605a26c2798500652572007161b3a92817ba46b35befcd305",
+  "endpoints": "GPQA solo accuracy/plurality; reliable >=7 of 8; trap >=6 on the same wrong option; rest in between",
+  "gpu_count": 6,
+  "inference_calls": 0,
+  "manifest_sha256": "881df0e850345ab38d5960e2ba389d9c999db0097492b9e7f18e39aeefe3cc86",
+  "output_tokens": 32768,
+  "per_gpu_concurrency": 16,
+  "questions": 198,
+  "registered_before_inference": true,
+  "room_rule": {
+    "in_between_plus_trap_at_least": 50,
+    "origin": "A37 solo screen rule",
+    "solo_rate_at_least": 0.4
+  },
+  "seed": 131001,
+  "source_host": "cerberos",
+  "temperature": 1.0,
+  "thinking": true,
+  "top_p": 1.0,
+  "transport_timeout_seconds": null,
+  "wall_deadline": "2026-10-28T16:35:15.574571-03:00"
+}

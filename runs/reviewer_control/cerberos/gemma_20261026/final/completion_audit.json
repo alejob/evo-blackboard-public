@@ -1,0 +1,34 @@
+{
+  "reviewer_control": {
+    "source_host": "cerberos",
+    "artifact_root": "/home/tperezacle/gemma_reviewer_control_20261026_v1",
+    "observed_at": "2026-10-27T06:55:12.358283-03:00",
+    "completed_at": "2026-10-27T06:13:56.126219-03:00",
+    "requests": 3700,
+    "responses": 3700,
+    "scored_calls": 3700,
+    "checksums_verified": true,
+    "request_response_pairing_verified": true,
+    "exclusive_writer_lock_available": true,
+    "unknown_outcomes": 0,
+    "master_released": true,
+    "helpers_released": 5,
+    "summary_sha256": "02a5f15e555dbac03751d95c30bc70943a2ae5fc63ad62bf32006a79854e4eed"
+  },
+  "gpqa": {
+    "source_host": "cerberos",
+    "artifact_root": "/home/tperezacle/gpqa_gemma31b_solo_20261026_v1",
+    "observed_at": "2026-10-27T06:55:12.580135-03:00",
+    "completed_at": "2026-10-26T17:57:57.592122-03:00",
+    "requests": 1584,
+    "responses": 1584,
+    "scored_calls": 1584,
+    "checksums_verified": true,
+    "request_response_pairing_verified": true,
+    "exclusive_writer_lock_available": true,
+    "unknown_outcomes": 0,
+    "master_released": true,
+    "helpers_released": 5,
+    "summary_sha256": "e370c60af54a0743f9795c1c2441362eb7b3871a33ebe5cbd50b3714740e6dcc"
+  }
+}

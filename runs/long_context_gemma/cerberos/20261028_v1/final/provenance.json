@@ -1,0 +1,25 @@
+{
+  "source_host": "cerberos",
+  "remote_run_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "registration": "/home/tperezacle/gemma_a41_a42_long_20261028_v1/source/docs/gemma_long_context_2026-10-28.md",
+  "source_summary_files": {
+    "a41/summary.json": {
+      "sha256": "8ec9a10ee3e960dd601f856ee31a4f10e7a256fedb8cf0c64b8d64c606e74bba",
+      "bytes": 455
+    },
+    "a42_one_context/summary.json": {
+      "sha256": "fcf1740eb581bae7c5eb5687c0bc0d27bcdff01e96a83fb35528d9763673e734",
+      "bytes": 515
+    },
+    "a41/rows.jsonl": {
+      "sha256": "185bf8dfd98ba5713f860e53779bf489398ab7ddb9494fee740135266a880dff",
+      "bytes": 66218
+    },
+    "a42_one_context/rows.jsonl": {
+      "sha256": "beb87264aa66a9976a9e1dec53847ebaf68ee34220184fc3b08336137e971c59",
+      "bytes": 98547
+    }
+  },
+  "retention": "Only aggregate summaries and source file checksums are tracked here. Row exports, completions, prompts, boards, and checkpoints remain on Cerberos.",
+  "interpretation_limit": "No exact A40 baseline was run in this allocation, so these are standalone arm results, not comparative effects."
+}

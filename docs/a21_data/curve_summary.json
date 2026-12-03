@@ -1,0 +1,46 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "curve",
+ "mode": "live",
+ "units": 474,
+ "tasks": 158,
+ "a19_seed": 119002,
+ "calibration_shown": {
+  "arc1": {
+   "FITS": [
+    59,
+    4
+   ],
+   "FAILS": [
+    22,
+    26
+   ],
+   "COULD NOT VERIFY": [
+    19,
+    70
+   ]
+  },
+  "arc2": {
+   "FITS": [
+    29,
+    4
+   ],
+   "FAILS": [
+    21,
+    18
+   ],
+   "COULD NOT VERIFY": [
+    50,
+    78
+   ]
+  }
+ },
+ "calls": 1422,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_prompt_tokens": 8374,
+ "mean_completion_tokens": 4100,
+ "cost_usd_incl_length_outs": 4.11,
+ "elapsed_minutes": 8.8
+}

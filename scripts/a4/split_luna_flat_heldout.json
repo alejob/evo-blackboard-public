@@ -1,0 +1,29 @@
+{
+ "band": "flat: one Luna fails 50 to 70 percent of attempts (HELD-OUT tasks as the pool)",
+ "source": "scripts/a4/split_luna_flat.json held_out",
+ "evolution_pool": [
+  "1da012fc_00",
+  "281123b4_00",
+  "4acc7107_00",
+  "67636eac_00",
+  "963f59bc_00",
+  "9b365c51_00",
+  "9bebae7a_00",
+  "c97c0139_00",
+  "d304284e_00",
+  "e41c6fd3_00"
+ ],
+ "held_out": [],
+ "blind": {
+  "1da012fc_00": 0.3,
+  "281123b4_00": 0.4,
+  "4acc7107_00": 0.4,
+  "67636eac_00": 0.4666666666666667,
+  "963f59bc_00": 0.3,
+  "9b365c51_00": 0.36666666666666664,
+  "9bebae7a_00": 0.3,
+  "c97c0139_00": 0.3333333333333333,
+  "d304284e_00": 0.43333333333333335,
+  "e41c6fd3_00": 0.3
+ }
+}

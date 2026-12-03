@@ -1,0 +1,22 @@
+{
+ "adoption D|1.0": {
+  "q95_8seed": 0.128,
+  "power": 0.99,
+  "false_positive": 0.03
+ },
+ "accuracy C|1.0": {
+  "q95_8seed": 0.015,
+  "power": 0.99,
+  "false_positive": 0.05
+ },
+ "adoption D|0.5": {
+  "q95_8seed": 0.128,
+  "power": 0.93,
+  "false_positive": 0.03
+ },
+ "accuracy C|0.5": {
+  "q95_8seed": 0.015,
+  "power": 0.97,
+  "false_positive": 0.05
+ }
+}

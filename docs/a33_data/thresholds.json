@@ -1,0 +1,103 @@
+{
+ "note": "A32 replay (offline, no calls): A28's three-role evolution replayed on Claude Haiku 5.5's banked pools, to give the",
+ "environments": [
+  "Trap",
+  "Easy"
+ ],
+ "tasks": {
+  "Trap": 35,
+  "Easy": 61
+ },
+ "seeds": 24,
+ "boards_per_generation": 36,
+ "generations": 12,
+ "replays_per_cell": 3000,
+ "bank_means_task_weighted": {
+  "Trap": {
+   "V": 0.07,
+   "B": 0.114,
+   "A": 0.153
+  },
+  "Easy": {
+   "V": 0.989,
+   "B": 0.984,
+   "A": 0.978
+  }
+ },
+ "P1_board": {
+  "contrast": "Trap - Easy",
+  "T_null_97_5": 0.172,
+  "power_bank": 1.0,
+  "power_half": 1.0,
+  "mean_contrast": {
+   "null": 0.0777,
+   "bank": 0.5026,
+   "half": 0.368
+  }
+ },
+ "P2_advocate_given_board": {
+  "contrast": "Trap - Easy",
+  "T_null_97_5": 0.1949,
+  "power_bank": 0.988,
+  "power_half": 0.413,
+  "mean_contrast": {
+   "null": 0.0992,
+   "bank": 0.3219,
+   "half": 0.183
+  }
+ },
+ "predicted_mean_S": {
+  "bank/Trap": {
+   "board": 0.639,
+   "advocate_given_board": 0.424,
+   "final_board": 0.905,
+   "final_A": 0.66
+  },
+  "bank/Easy": {
+   "board": 0.136,
+   "advocate_given_board": 0.101,
+   "final_board": 0.164,
+   "final_A": 0.017
+  },
+  "half/Trap": {
+   "board": 0.471,
+   "advocate_given_board": 0.285,
+   "final_board": 0.728,
+   "final_A": 0.385
+  },
+  "half/Easy": {
+   "board": 0.104,
+   "advocate_given_board": 0.101,
+   "final_board": 0.117,
+   "final_A": 0.012
+  }
+ },
+ "price_usd_batch": {
+  "mean_per_population": {
+   "Trap": 4.45,
+   "Easy": 3.01
+  },
+  "total": {
+   "mean": 179.0,
+   "p95": 184.8
+  },
+  "upper_bound_every_institution_on_every_board": 247.4
+ },
+ "assurance_task_resampled": {
+  "worlds": 1000,
+  "P1_met": 0.96,
+  "P2_met": 0.805,
+  "both_met": 0.783,
+  "worlds_with_advocate_gain_above_0_in_Trap": 0.982,
+  "P1_contrast_q05_q50_q95": [
+   0.203,
+   0.4782,
+   0.6234
+  ],
+  "P2_contrast_q05_q50_q95": [
+   0.1105,
+   0.3025,
+   0.443
+  ]
+ }
+}

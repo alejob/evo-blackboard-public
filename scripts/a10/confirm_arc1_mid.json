@@ -1,0 +1,17 @@
+{
+ "evolution_pool": [
+  "103eff5b_00",
+  "13713586_00",
+  "62ab2642_00",
+  "67636eac_00",
+  "7d18a6fb_00",
+  "9b365c51_00",
+  "aa300dc3_00",
+  "aee291af_00",
+  "c97c0139_00",
+  "d47aa2ff_00",
+  "df8cc377_00",
+  "e41c6fd3_00"
+ ],
+ "note": "A10 cell confirmation, arc1_mid: every curve task with in-run Luna 6 solo in [.05, .50] (rule fixed before this run); 10 more pools of voting, 5+5 grid and 5+5 reasons+confidence, to estimate per-task board premium for the evolution cells."
+}

@@ -1,0 +1,28 @@
+{
+ "evolution_pool": [
+  "09c534e7_00",
+  "0b17323b_00",
+  "0d87d2a6_00",
+  "14754a24_00",
+  "15663ba9_00",
+  "1acc24af_00",
+  "3ed85e70_00",
+  "456873bc_00",
+  "4b6b68e5_00",
+  "4ff4c9da_00",
+  "642248e4_00",
+  "712bf12e_00",
+  "79fb03f4_00",
+  "896d5239_00",
+  "8ba14f53_00",
+  "a096bf4d_00",
+  "aa4ec2a5_00",
+  "ac0c5833_00",
+  "bd14c3bf_00",
+  "d931c21c_00",
+  "e2092e0c_00",
+  "f8be4b64_00",
+  "fea12743_00"
+ ],
+ "note": "A12 remaining curve tasks, arc1: the A10 curve set minus the 64 candidates already run at 25 agents"
+}

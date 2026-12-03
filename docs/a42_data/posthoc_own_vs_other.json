@@ -1,0 +1,34 @@
+{
+ "luna": {
+  "raw": {
+   "other_minus_own": 0.0625,
+   "ci95": [
+    -0.0556,
+    0.1701
+   ]
+  },
+  "within_equal_correct_posted": {
+   "other_minus_own": -0.0121,
+   "ci95": [
+    -0.1199,
+    0.0869
+   ]
+  }
+ },
+ "haiku": {
+  "raw": {
+   "other_minus_own": 0.1215,
+   "ci95": [
+    -0.0035,
+    0.25
+   ]
+  },
+  "within_equal_correct_posted": {
+   "other_minus_own": 0.1908,
+   "ci95": [
+    0.0933,
+    0.2851
+   ]
+  }
+ }
+}

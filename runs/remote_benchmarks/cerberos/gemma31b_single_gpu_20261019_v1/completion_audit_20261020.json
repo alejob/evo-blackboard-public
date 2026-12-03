@@ -1,0 +1,18 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1",
+  "observed_utc": "2026-10-20T14:43:40.080688+00:00",
+  "stage": "completed",
+  "status_observed_unix": 1792452336.424185,
+  "retained_directories": {
+    "checkpoints": true,
+    "logs": true,
+    "source": true
+  },
+  "checkpoint_file_count": 330,
+  "summary_sha256": "9a59b1fabd3b6bcd11c273f187e47a1b0c127c2a4254d95c2c913682db523333",
+  "summary_bytes": 45045,
+  "known_calls": 107,
+  "all_inflight_drained": true,
+  "unknown_outcomes": 0
+}

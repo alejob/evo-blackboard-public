@@ -1,0 +1,29 @@
+{
+ "evolution_pool": [
+  "09c534e7_00",
+  "0d87d2a6_00",
+  "14754a24_00",
+  "15663ba9_00",
+  "1acc24af_00",
+  "3490cc26_00",
+  "3ed85e70_00",
+  "456873bc_00",
+  "4b6b68e5_00",
+  "4ff4c9da_00",
+  "712bf12e_00",
+  "79fb03f4_00",
+  "896d5239_00",
+  "8ba14f53_00",
+  "9caba7c3_00",
+  "a096bf4d_00",
+  "aa4ec2a5_00",
+  "ac0c5833_00",
+  "bd14c3bf_00",
+  "d931c21c_00",
+  "dc2aa30b_00",
+  "e2092e0c_00",
+  "f8be4b64_00",
+  "fea12743_00"
+ ],
+ "note": "A12 hard tail, ARC-AGI-1 (24 tasks), for fresh 10-agent pools (registered follow-up, 2026-09-27; docs/a12_token_audit_2026-09-27.md section 6). Rule of scripts/a12/token_by_arm.py: tasks present in both the A12 25-agent runs (runs/a12/{curve25_arc1, curve25_arc1_mid, rest25_arc1, rest25_arc1_mid}, rows.jsonl, key problem_id) and the A10 10-agent curve runs (runs/probes/{a10_curve_arc1_luna6, a10_curve_arc1_mid_luna6}), with atlas solo rate below .05 (runs/probes/a10_task_atlas.json, tasks[].solo)."
+}

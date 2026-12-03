@@ -1,0 +1,17 @@
+# New provider condition: 15 Ollama slots per GPU, 120 pool slots total,
+# two independent 60-request replicates, and sanitized error diagnostics v2.
+study_id = "gc_topology_quality_then_efficiency_ollama_zopi_8gpu_15parallel_ctx16k_2replicas_parallel_60perreplica_retry3_100k_prompt_v3_n10_g50_pilot"
+provider_condition_id = "ollama.gemma3-4b.zopi-8xrtxpro6000-blackwell.15parallel-per-gpu.120pool-cap.2replicas-parallel.60per-replica.120study-cap.ctx16384.retry3-backoff1s.budget100000.graph-prompt-v3.fixed-n10.g50.quality-then-efficiency-v1"
+design_tier = "pilot"
+experiment_config = "../graph_coloring_topology_experiment_ollama_zopi_8gpu_15parallel_ctx16k_60perreplica_retry3_g50_quality_then_efficiency_v1.toml"
+output_dir = "runs/gc_topology_quality_then_efficiency_ollama_zopi_8gpu_15parallel_ctx16k_2replicas_parallel_60perreplica_retry3_100k_prompt_v3_n10_g50_pilot"
+replicate_seeds = [610001, 620001]
+replicate_concurrency_limit = 2
+
+[analysis]
+primary_endpoint = "paired_exact_verified_accuracy_difference"
+confidence_level = 0.95
+bootstrap_samples = 10000
+bootstrap_seed = 990610
+minimum_meaningful_accuracy_difference = 0.05
+decision_rule = "ci_lower_above_zero_and_point_estimate_meets_minimum_effect"

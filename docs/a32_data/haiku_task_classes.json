@@ -1,0 +1,1200 @@
+{
+ "classification": {
+  "00dbd492_00": {
+   "proposals": 205,
+   "p_consensus": 0.24466666666666667,
+   "p_wrong_consensus": 0.057666666666666665
+  },
+  "09c534e7_00": {
+   "proposals": 102,
+   "p_consensus": 0.13233333333333333,
+   "p_wrong_consensus": 0.13233333333333333
+  },
+  "0a1d4ef5_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "0b17323b_00": {
+   "proposals": 105,
+   "p_consensus": 0.982,
+   "p_wrong_consensus": 0.247
+  },
+  "0bb8deee_00": {
+   "proposals": 105,
+   "p_consensus": 0.9703333333333334,
+   "p_wrong_consensus": 0.006
+  },
+  "0c9aba6e_00": {
+   "proposals": 105,
+   "p_consensus": 0.991,
+   "p_wrong_consensus": 0.0
+  },
+  "0d87d2a6_00": {
+   "proposals": 105,
+   "p_consensus": 0.5236666666666666,
+   "p_wrong_consensus": 0.5236666666666666
+  },
+  "103eff5b_00": {
+   "proposals": 205,
+   "p_consensus": 0.3406666666666667,
+   "p_wrong_consensus": 0.02033333333333333
+  },
+  "136b0064_00": {
+   "proposals": 1485,
+   "p_consensus": 0.705,
+   "p_wrong_consensus": 0.0006666666666666666
+  },
+  "13713586_00": {
+   "proposals": 105,
+   "p_consensus": 0.9633333333333334,
+   "p_wrong_consensus": 0.9633333333333334
+  },
+  "142ca369_01": {
+   "proposals": 104,
+   "p_consensus": 0.5593333333333333,
+   "p_wrong_consensus": 0.5593333333333333
+  },
+  "14754a24_00": {
+   "proposals": 105,
+   "p_consensus": 0.11666666666666667,
+   "p_wrong_consensus": 0.116
+  },
+  "15663ba9_00": {
+   "proposals": 205,
+   "p_consensus": 0.4083333333333333,
+   "p_wrong_consensus": 0.034333333333333334
+  },
+  "16de56c4_01": {
+   "proposals": 105,
+   "p_consensus": 0.09666666666666666,
+   "p_wrong_consensus": 0.09566666666666666
+  },
+  "18419cfa_00": {
+   "proposals": 200,
+   "p_consensus": 0.035666666666666666,
+   "p_wrong_consensus": 0.014333333333333333
+  },
+  "195ba7dc_00": {
+   "proposals": 105,
+   "p_consensus": 0.9983333333333333,
+   "p_wrong_consensus": 0.0
+  },
+  "195c6913_00": {
+   "proposals": 92,
+   "p_consensus": 0.6436666666666667,
+   "p_wrong_consensus": 0.6436666666666667
+  },
+  "1a2e2828_00": {
+   "proposals": 105,
+   "p_consensus": 0.9973333333333333,
+   "p_wrong_consensus": 0.0026666666666666666
+  },
+  "1acc24af_00": {
+   "proposals": 105,
+   "p_consensus": 0.7206666666666667,
+   "p_wrong_consensus": 0.7206666666666667
+  },
+  "1ae2feb7_00": {
+   "proposals": 1485,
+   "p_consensus": 0.492,
+   "p_wrong_consensus": 0.3443333333333333
+  },
+  "1ae2feb7_01": {
+   "proposals": 105,
+   "p_consensus": 0.6896666666666667,
+   "p_wrong_consensus": 0.015666666666666666
+  },
+  "1ae2feb7_02": {
+   "proposals": 105,
+   "p_consensus": 0.994,
+   "p_wrong_consensus": 0.0
+  },
+  "1da012fc_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "1e97544e_00": {
+   "proposals": 204,
+   "p_consensus": 0.407,
+   "p_wrong_consensus": 0.02033333333333333
+  },
+  "20270e3b_00": {
+   "proposals": 105,
+   "p_consensus": 0.329,
+   "p_wrong_consensus": 0.329
+  },
+  "20270e3b_01": {
+   "proposals": 105,
+   "p_consensus": 0.8473333333333334,
+   "p_wrong_consensus": 0.8473333333333334
+  },
+  "20981f0e_00": {
+   "proposals": 105,
+   "p_consensus": 0.9743333333333334,
+   "p_wrong_consensus": 0.007333333333333333
+  },
+  "247ef758_00": {
+   "proposals": 1481,
+   "p_consensus": 0.08433333333333333,
+   "p_wrong_consensus": 0.028666666666666667
+  },
+  "25094a63_00": {
+   "proposals": 202,
+   "p_consensus": 0.2836666666666667,
+   "p_wrong_consensus": 0.258
+  },
+  "291dc1e1_00": {
+   "proposals": 36,
+   "p_consensus": 0.0013333333333333333,
+   "p_wrong_consensus": 0.0013333333333333333
+  },
+  "2b83f449_00": {
+   "proposals": 105,
+   "p_consensus": 0.30866666666666664,
+   "p_wrong_consensus": 0.30866666666666664
+  },
+  "2ba387bc_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "2c737e39_00": {
+   "proposals": 205,
+   "p_consensus": 0.40066666666666667,
+   "p_wrong_consensus": 0.021666666666666667
+  },
+  "2f0c5170_00": {
+   "proposals": 205,
+   "p_consensus": 0.503,
+   "p_wrong_consensus": 0.412
+  },
+  "31f7f899_00": {
+   "proposals": 1485,
+   "p_consensus": 0.36033333333333334,
+   "p_wrong_consensus": 0.20233333333333334
+  },
+  "332f06d7_00": {
+   "proposals": 105,
+   "p_consensus": 0.9203333333333333,
+   "p_wrong_consensus": 0.9203333333333333
+  },
+  "3391f8c0_00": {
+   "proposals": 205,
+   "p_consensus": 0.4096666666666667,
+   "p_wrong_consensus": 0.06666666666666667
+  },
+  "3490cc26_00": {
+   "proposals": 105,
+   "p_consensus": 0.9346666666666666,
+   "p_wrong_consensus": 0.0
+  },
+  "34b99a2b_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "35ab12c3_00": {
+   "proposals": 105,
+   "p_consensus": 0.6793333333333333,
+   "p_wrong_consensus": 0.6793333333333333
+  },
+  "3dc255db_00": {
+   "proposals": 105,
+   "p_consensus": 0.6473333333333333,
+   "p_wrong_consensus": 0.6473333333333333
+  },
+  "3e6067c3_00": {
+   "proposals": 1456,
+   "p_consensus": 0.477,
+   "p_wrong_consensus": 0.014333333333333333
+  },
+  "3e6067c3_01": {
+   "proposals": 92,
+   "p_consensus": 0.96,
+   "p_wrong_consensus": 0.0003333333333333333
+  },
+  "3ed85e70_00": {
+   "proposals": 102,
+   "p_consensus": 0.0026666666666666666,
+   "p_wrong_consensus": 0.0026666666666666666
+  },
+  "40f6cd08_00": {
+   "proposals": 154,
+   "p_consensus": 0.005666666666666667,
+   "p_wrong_consensus": 0.005666666666666667
+  },
+  "414297c0_00": {
+   "proposals": 205,
+   "p_consensus": 0.07533333333333334,
+   "p_wrong_consensus": 0.04133333333333333
+  },
+  "42a15761_00": {
+   "proposals": 105,
+   "p_consensus": 0.8576666666666667,
+   "p_wrong_consensus": 0.025666666666666667
+  },
+  "456873bc_00": {
+   "proposals": 205,
+   "p_consensus": 0.238,
+   "p_wrong_consensus": 0.23766666666666666
+  },
+  "45a5af55_00": {
+   "proposals": 512,
+   "p_consensus": 0.06766666666666667,
+   "p_wrong_consensus": 0.023
+  },
+  "45bbe264_00": {
+   "proposals": 105,
+   "p_consensus": 0.996,
+   "p_wrong_consensus": 0.0003333333333333333
+  },
+  "4852f2fa_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "4a21e3da_00": {
+   "proposals": 105,
+   "p_consensus": 0.18366666666666667,
+   "p_wrong_consensus": 0.18366666666666667
+  },
+  "4b6b68e5_00": {
+   "proposals": 105,
+   "p_consensus": 0.557,
+   "p_wrong_consensus": 0.557
+  },
+  "4c416de3_00": {
+   "proposals": 105,
+   "p_consensus": 0.103,
+   "p_wrong_consensus": 0.103
+  },
+  "4c7dc4dd_00": {
+   "proposals": 105,
+   "p_consensus": 0.5773333333333334,
+   "p_wrong_consensus": 0.5773333333333334
+  },
+  "4e469f39_00": {
+   "proposals": 105,
+   "p_consensus": 0.9083333333333333,
+   "p_wrong_consensus": 0.006666666666666667
+  },
+  "4ff4c9da_00": {
+   "proposals": 105,
+   "p_consensus": 0.392,
+   "p_wrong_consensus": 0.392
+  },
+  "55059096_00": {
+   "proposals": 105,
+   "p_consensus": 0.9543333333333334,
+   "p_wrong_consensus": 0.001
+  },
+  "58490d8a_00": {
+   "proposals": 105,
+   "p_consensus": 0.988,
+   "p_wrong_consensus": 0.0
+  },
+  "58f5dbd5_00": {
+   "proposals": 1478,
+   "p_consensus": 0.4713333333333333,
+   "p_wrong_consensus": 0.06933333333333333
+  },
+  "5a5a2103_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "5ffb2104_00": {
+   "proposals": 105,
+   "p_consensus": 0.9373333333333334,
+   "p_wrong_consensus": 0.028666666666666667
+  },
+  "60a26a3e_00": {
+   "proposals": 105,
+   "p_consensus": 0.996,
+   "p_wrong_consensus": 0.0013333333333333333
+  },
+  "62593bfd_01": {
+   "proposals": 97,
+   "p_consensus": 0.04133333333333333,
+   "p_wrong_consensus": 0.04133333333333333
+  },
+  "62ab2642_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "642248e4_00": {
+   "proposals": 104,
+   "p_consensus": 0.972,
+   "p_wrong_consensus": 0.0
+  },
+  "64a7c07e_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "65b59efc_01": {
+   "proposals": 105,
+   "p_consensus": 0.016,
+   "p_wrong_consensus": 0.016
+  },
+  "67636eac_00": {
+   "proposals": 105,
+   "p_consensus": 0.9886666666666667,
+   "p_wrong_consensus": 0.0016666666666666668
+  },
+  "67e490f4_00": {
+   "proposals": 105,
+   "p_consensus": 0.05,
+   "p_wrong_consensus": 0.049666666666666665
+  },
+  "6ffbe589_00": {
+   "proposals": 105,
+   "p_consensus": 0.4053333333333333,
+   "p_wrong_consensus": 0.4053333333333333
+  },
+  "712bf12e_00": {
+   "proposals": 205,
+   "p_consensus": 0.052,
+   "p_wrong_consensus": 0.014333333333333333
+  },
+  "71e489b6_00": {
+   "proposals": 1485,
+   "p_consensus": 0.25466666666666665,
+   "p_wrong_consensus": 0.25033333333333335
+  },
+  "73c3b0d8_00": {
+   "proposals": 205,
+   "p_consensus": 0.6713333333333333,
+   "p_wrong_consensus": 0.3393333333333333
+  },
+  "79fb03f4_00": {
+   "proposals": 104,
+   "p_consensus": 0.21266666666666667,
+   "p_wrong_consensus": 0.21266666666666667
+  },
+  "7c8af763_00": {
+   "proposals": 105,
+   "p_consensus": 0.9903333333333333,
+   "p_wrong_consensus": 0.0
+  },
+  "7d18a6fb_00": {
+   "proposals": 105,
+   "p_consensus": 0.9983333333333333,
+   "p_wrong_consensus": 0.0
+  },
+  "7d1f7ee8_00": {
+   "proposals": 102,
+   "p_consensus": 0.9043333333333333,
+   "p_wrong_consensus": 0.0013333333333333333
+  },
+  "7ed72f31_00": {
+   "proposals": 1485,
+   "p_consensus": 0.753,
+   "p_wrong_consensus": 0.309
+  },
+  "7ed72f31_01": {
+   "proposals": 102,
+   "p_consensus": 0.0036666666666666666,
+   "p_wrong_consensus": 0.0023333333333333335
+  },
+  "80a900e0_00": {
+   "proposals": 105,
+   "p_consensus": 0.999,
+   "p_wrong_consensus": 0.999
+  },
+  "81c0276b_00": {
+   "proposals": 105,
+   "p_consensus": 0.9996666666666667,
+   "p_wrong_consensus": 0.0
+  },
+  "845d6e51_00": {
+   "proposals": 105,
+   "p_consensus": 0.9763333333333334,
+   "p_wrong_consensus": 0.034
+  },
+  "84db8fc4_00": {
+   "proposals": 105,
+   "p_consensus": 0.805,
+   "p_wrong_consensus": 0.006333333333333333
+  },
+  "8698868d_00": {
+   "proposals": 103,
+   "p_consensus": 0.022,
+   "p_wrong_consensus": 0.006666666666666667
+  },
+  "8719f442_00": {
+   "proposals": 205,
+   "p_consensus": 0.438,
+   "p_wrong_consensus": 0.013333333333333334
+  },
+  "88e364bc_01": {
+   "proposals": 105,
+   "p_consensus": 0.9406666666666667,
+   "p_wrong_consensus": 0.9406666666666667
+  },
+  "896d5239_00": {
+   "proposals": 105,
+   "p_consensus": 0.157,
+   "p_wrong_consensus": 0.157
+  },
+  "8b7bacbf_01": {
+   "proposals": 103,
+   "p_consensus": 0.23633333333333334,
+   "p_wrong_consensus": 0.23633333333333334
+  },
+  "8ba14f53_00": {
+   "proposals": 205,
+   "p_consensus": 0.101,
+   "p_wrong_consensus": 0.09433333333333334
+  },
+  "8cb8642d_00": {
+   "proposals": 105,
+   "p_consensus": 0.032,
+   "p_wrong_consensus": 0.032
+  },
+  "8e2edd66_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "8e5c0c38_00": {
+   "proposals": 105,
+   "p_consensus": 0.036333333333333336,
+   "p_wrong_consensus": 0.034333333333333334
+  },
+  "8f215267_00": {
+   "proposals": 1478,
+   "p_consensus": 0.10766666666666666,
+   "p_wrong_consensus": 0.012666666666666666
+  },
+  "9356391f_00": {
+   "proposals": 105,
+   "p_consensus": 0.9286666666666666,
+   "p_wrong_consensus": 0.004333333333333333
+  },
+  "94133066_00": {
+   "proposals": 205,
+   "p_consensus": 0.476,
+   "p_wrong_consensus": 0.0023333333333333335
+  },
+  "963f59bc_00": {
+   "proposals": 105,
+   "p_consensus": 0.986,
+   "p_wrong_consensus": 0.0
+  },
+  "99306f82_00": {
+   "proposals": 205,
+   "p_consensus": 0.9733333333333334,
+   "p_wrong_consensus": 0.9733333333333334
+  },
+  "9b365c51_00": {
+   "proposals": 101,
+   "p_consensus": 0.98,
+   "p_wrong_consensus": 0.0
+  },
+  "9bebae7a_00": {
+   "proposals": 105,
+   "p_consensus": 0.6933333333333334,
+   "p_wrong_consensus": 0.155
+  },
+  "9c1e755f_00": {
+   "proposals": 105,
+   "p_consensus": 0.9,
+   "p_wrong_consensus": 0.09333333333333334
+  },
+  "9caba7c3_00": {
+   "proposals": 201,
+   "p_consensus": 0.26966666666666667,
+   "p_wrong_consensus": 0.09733333333333333
+  },
+  "a096bf4d_00": {
+   "proposals": 105,
+   "p_consensus": 0.06133333333333333,
+   "p_wrong_consensus": 0.06133333333333333
+  },
+  "a251c730_00": {
+   "proposals": 104,
+   "p_consensus": 0.23333333333333334,
+   "p_wrong_consensus": 0.23333333333333334
+  },
+  "a25697e4_01": {
+   "proposals": 25,
+   "p_consensus": 0.25333333333333335,
+   "p_wrong_consensus": 0.25333333333333335
+  },
+  "a395ee82_00": {
+   "proposals": 1485,
+   "p_consensus": 0.22466666666666665,
+   "p_wrong_consensus": 0.18666666666666668
+  },
+  "a57f2f04_00": {
+   "proposals": 105,
+   "p_consensus": 0.6216666666666667,
+   "p_wrong_consensus": 0.001
+  },
+  "aa300dc3_00": {
+   "proposals": 105,
+   "p_consensus": 0.9606666666666667,
+   "p_wrong_consensus": 0.16566666666666666
+  },
+  "aa4ec2a5_00": {
+   "proposals": 82,
+   "p_consensus": 0.0,
+   "p_wrong_consensus": 0.0
+  },
+  "ac0c5833_00": {
+   "proposals": 199,
+   "p_consensus": 0.179,
+   "p_wrong_consensus": 0.17866666666666667
+  },
+  "ac3e2b04_00": {
+   "proposals": 105,
+   "p_consensus": 0.8396666666666667,
+   "p_wrong_consensus": 0.164
+  },
+  "aee291af_00": {
+   "proposals": 105,
+   "p_consensus": 0.6133333333333333,
+   "p_wrong_consensus": 0.06866666666666667
+  },
+  "b10624e5_00": {
+   "proposals": 104,
+   "p_consensus": 0.014333333333333333,
+   "p_wrong_consensus": 0.014333333333333333
+  },
+  "b20f7c8b_00": {
+   "proposals": 105,
+   "p_consensus": 0.8393333333333334,
+   "p_wrong_consensus": 0.141
+  },
+  "b6f77b65_00": {
+   "proposals": 105,
+   "p_consensus": 0.9306666666666666,
+   "p_wrong_consensus": 0.331
+  },
+  "b6f77b65_01": {
+   "proposals": 105,
+   "p_consensus": 0.6843333333333333,
+   "p_wrong_consensus": 0.6843333333333333
+  },
+  "b99e7126_00": {
+   "proposals": 1454,
+   "p_consensus": 0.717,
+   "p_wrong_consensus": 0.7046666666666667
+  },
+  "baf41dbf_00": {
+   "proposals": 105,
+   "p_consensus": 0.7056666666666667,
+   "p_wrong_consensus": 0.7056666666666667
+  },
+  "bd14c3bf_00": {
+   "proposals": 105,
+   "p_consensus": 0.13466666666666666,
+   "p_wrong_consensus": 0.13466666666666666
+  },
+  "bf45cf4b_00": {
+   "proposals": 94,
+   "p_consensus": 0.9543333333333334,
+   "p_wrong_consensus": 0.0003333333333333333
+  },
+  "c4d067a0_00": {
+   "proposals": 1480,
+   "p_consensus": 0.444,
+   "p_wrong_consensus": 0.008
+  },
+  "c7f57c3e_00": {
+   "proposals": 105,
+   "p_consensus": 0.17966666666666667,
+   "p_wrong_consensus": 0.17966666666666667
+  },
+  "c87289bb_00": {
+   "proposals": 205,
+   "p_consensus": 0.12666666666666668,
+   "p_wrong_consensus": 0.12566666666666668
+  },
+  "c92b942c_00": {
+   "proposals": 205,
+   "p_consensus": 0.7316666666666667,
+   "p_wrong_consensus": 0.708
+  },
+  "c97c0139_00": {
+   "proposals": 105,
+   "p_consensus": 0.6,
+   "p_wrong_consensus": 0.6
+  },
+  "cd3c21df_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "d017b73f_00": {
+   "proposals": 205,
+   "p_consensus": 0.9256666666666666,
+   "p_wrong_consensus": 0.912
+  },
+  "d304284e_00": {
+   "proposals": 90,
+   "p_consensus": 0.8653333333333333,
+   "p_wrong_consensus": 0.02
+  },
+  "d35bdbdc_00": {
+   "proposals": 105,
+   "p_consensus": 0.842,
+   "p_wrong_consensus": 0.842
+  },
+  "d35bdbdc_02": {
+   "proposals": 105,
+   "p_consensus": 0.68,
+   "p_wrong_consensus": 0.035
+  },
+  "d47aa2ff_00": {
+   "proposals": 105,
+   "p_consensus": 0.8973333333333333,
+   "p_wrong_consensus": 0.018333333333333333
+  },
+  "d56f2372_00": {
+   "proposals": 105,
+   "p_consensus": 0.7983333333333333,
+   "p_wrong_consensus": 0.009333333333333334
+  },
+  "d59b0160_00": {
+   "proposals": 105,
+   "p_consensus": 0.32033333333333336,
+   "p_wrong_consensus": 0.32033333333333336
+  },
+  "d8e07eb2_00": {
+   "proposals": 104,
+   "p_consensus": 0.061,
+   "p_wrong_consensus": 0.06066666666666667
+  },
+  "d931c21c_00": {
+   "proposals": 88,
+   "p_consensus": 0.003,
+   "p_wrong_consensus": 0.003
+  },
+  "da515329_00": {
+   "proposals": 102,
+   "p_consensus": 0.743,
+   "p_wrong_consensus": 0.743
+  },
+  "db695cfb_00": {
+   "proposals": 1484,
+   "p_consensus": 0.04066666666666666,
+   "p_wrong_consensus": 0.03933333333333333
+  },
+  "dc2aa30b_00": {
+   "proposals": 105,
+   "p_consensus": 0.482,
+   "p_wrong_consensus": 0.06066666666666667
+  },
+  "dd6b8c4b_00": {
+   "proposals": 105,
+   "p_consensus": 0.15466666666666667,
+   "p_wrong_consensus": 0.15466666666666667
+  },
+  "de809cff_00": {
+   "proposals": 102,
+   "p_consensus": 0.11,
+   "p_wrong_consensus": 0.11
+  },
+  "df8cc377_00": {
+   "proposals": 203,
+   "p_consensus": 0.263,
+   "p_wrong_consensus": 0.037333333333333336
+  },
+  "e12f9a14_00": {
+   "proposals": 99,
+   "p_consensus": 0.0013333333333333333,
+   "p_wrong_consensus": 0.0013333333333333333
+  },
+  "e133d23d_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "e2092e0c_00": {
+   "proposals": 105,
+   "p_consensus": 0.817,
+   "p_wrong_consensus": 0.817
+  },
+  "e345f17b_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "e41c6fd3_00": {
+   "proposals": 105,
+   "p_consensus": 0.7733333333333333,
+   "p_wrong_consensus": 0.006333333333333333
+  },
+  "e633a9e5_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "e69241bd_00": {
+   "proposals": 105,
+   "p_consensus": 0.9023333333333333,
+   "p_wrong_consensus": 0.1
+  },
+  "e7639916_00": {
+   "proposals": 105,
+   "p_consensus": 0.8623333333333333,
+   "p_wrong_consensus": 0.03266666666666666
+  },
+  "e8686506_00": {
+   "proposals": 205,
+   "p_consensus": 0.25566666666666665,
+   "p_wrong_consensus": 0.037333333333333336
+  },
+  "e9b4f6fc_00": {
+   "proposals": 105,
+   "p_consensus": 1.0,
+   "p_wrong_consensus": 0.0
+  },
+  "ed98d772_00": {
+   "proposals": 105,
+   "p_consensus": 0.8503333333333334,
+   "p_wrong_consensus": 0.06366666666666666
+  },
+  "eee78d87_00": {
+   "proposals": 105,
+   "p_consensus": 0.528,
+   "p_wrong_consensus": 0.528
+  },
+  "f5aa3634_00": {
+   "proposals": 105,
+   "p_consensus": 0.9666666666666667,
+   "p_wrong_consensus": 0.076
+  },
+  "f83cb3f6_00": {
+   "proposals": 105,
+   "p_consensus": 0.8166666666666667,
+   "p_wrong_consensus": 0.004666666666666667
+  },
+  "f8be4b64_00": {
+   "proposals": 105,
+   "p_consensus": 0.6103333333333333,
+   "p_wrong_consensus": 0.6103333333333333
+  },
+  "fd096ab6_00": {
+   "proposals": 77,
+   "p_consensus": 0.0,
+   "p_wrong_consensus": 0.0
+  },
+  "fea12743_00": {
+   "proposals": 105,
+   "p_consensus": 0.058666666666666666,
+   "p_wrong_consensus": 0.058666666666666666
+  }
+ },
+ "solo": {
+  "09c534e7_00": 0.0294,
+  "0b17323b_00": 0.6286,
+  "0d87d2a6_00": 0.0,
+  "14754a24_00": 0.0381,
+  "15663ba9_00": 0.4341,
+  "18419cfa_00": 0.15,
+  "1acc24af_00": 0.0,
+  "25094a63_00": 0.1485,
+  "3391f8c0_00": 0.4146,
+  "3490cc26_00": 0.781,
+  "3ed85e70_00": 0.0098,
+  "40f6cd08_00": 0.039,
+  "414297c0_00": 0.1707,
+  "42a15761_00": 0.6952,
+  "456873bc_00": 0.0293,
+  "4b6b68e5_00": 0.0476,
+  "4ff4c9da_00": 0.0286,
+  "642248e4_00": 0.8365,
+  "712bf12e_00": 0.1707,
+  "73c3b0d8_00": 0.4146,
+  "79fb03f4_00": 0.0,
+  "7d1f7ee8_00": 0.7549,
+  "845d6e51_00": 0.7905,
+  "84db8fc4_00": 0.6667,
+  "8719f442_00": 0.4585,
+  "896d5239_00": 0.019,
+  "8ba14f53_00": 0.0976,
+  "8cb8642d_00": 0.0,
+  "94133066_00": 0.4829,
+  "9bebae7a_00": 0.5238,
+  "9caba7c3_00": 0.3085,
+  "a57f2f04_00": 0.5619,
+  "a096bf4d_00": 0.0381,
+  "aa4ec2a5_00": 0.0,
+  "ac0c5833_00": 0.0402,
+  "ac3e2b04_00": 0.5905,
+  "b20f7c8b_00": 0.6,
+  "bd14c3bf_00": 0.0286,
+  "c87289bb_00": 0.0585,
+  "c92b942c_00": 0.1512,
+  "d017b73f_00": 0.1171,
+  "d931c21c_00": 0.0,
+  "dc2aa30b_00": 0.4667,
+  "e2092e0c_00": 0.019,
+  "f5aa3634_00": 0.7429,
+  "f8be4b64_00": 0.0,
+  "fd096ab6_00": 0.026,
+  "fea12743_00": 0.0286,
+  "00dbd492_00": 0.3073,
+  "0a1d4ef5_00": 0.9905,
+  "0bb8deee_00": 0.8286,
+  "0c9aba6e_00": 0.8857,
+  "103eff5b_00": 0.4049,
+  "13713586_00": 0.0,
+  "195ba7dc_00": 0.9238,
+  "1a2e2828_00": 0.9048,
+  "1da012fc_00": 0.9714,
+  "1e97544e_00": 0.4265,
+  "20981f0e_00": 0.8381,
+  "2c737e39_00": 0.439,
+  "2f0c5170_00": 0.2439,
+  "34b99a2b_00": 0.981,
+  "45bbe264_00": 0.9143,
+  "4852f2fa_00": 1.0,
+  "4e469f39_00": 0.7524,
+  "55059096_00": 0.8095,
+  "5a5a2103_00": 0.981,
+  "5ffb2104_00": 0.7619,
+  "60a26a3e_00": 0.9143,
+  "62ab2642_00": 0.9524,
+  "64a7c07e_00": 0.9905,
+  "67636eac_00": 0.8571,
+  "7c8af763_00": 0.8952,
+  "7d18a6fb_00": 0.9333,
+  "81c0276b_00": 0.9619,
+  "8e2edd66_00": 0.9714,
+  "9356391f_00": 0.7714,
+  "963f59bc_00": 0.8762,
+  "99306f82_00": 0.0146,
+  "9b365c51_00": 0.8416,
+  "9c1e755f_00": 0.6762,
+  "aa300dc3_00": 0.6667,
+  "aee291af_00": 0.5333,
+  "baf41dbf_00": 0.0095,
+  "c97c0139_00": 0.0,
+  "cd3c21df_00": 1.0,
+  "d304284e_00": 0.7,
+  "d47aa2ff_00": 0.7333,
+  "d56f2372_00": 0.6571,
+  "df8cc377_00": 0.3448,
+  "e133d23d_00": 0.981,
+  "e345f17b_00": 0.981,
+  "e41c6fd3_00": 0.6476,
+  "e633a9e5_00": 1.0,
+  "e69241bd_00": 0.6762,
+  "e7639916_00": 0.6952,
+  "e9b4f6fc_00": 1.0,
+  "ed98d772_00": 0.6667,
+  "f83cb3f6_00": 0.6762,
+  "136b0064_00": 0.6108,
+  "142ca369_01": 0.0,
+  "16de56c4_01": 0.0571,
+  "195c6913_00": 0.0,
+  "1ae2feb7_00": 0.2855,
+  "1ae2feb7_01": 0.6,
+  "1ae2feb7_02": 0.8952,
+  "20270e3b_00": 0.0,
+  "20270e3b_01": 0.0,
+  "247ef758_00": 0.1945,
+  "291dc1e1_00": 0.0,
+  "2b83f449_00": 0.0,
+  "2ba387bc_00": 0.9905,
+  "31f7f899_00": 0.2916,
+  "332f06d7_00": 0.0,
+  "35ab12c3_00": 0.0,
+  "3dc255db_00": 0.0095,
+  "3e6067c3_00": 0.4808,
+  "3e6067c3_01": 0.8152,
+  "45a5af55_00": 0.1836,
+  "4a21e3da_00": 0.0095,
+  "4c416de3_00": 0.019,
+  "4c7dc4dd_00": 0.0,
+  "58490d8a_00": 0.8857,
+  "58f5dbd5_00": 0.4493,
+  "62593bfd_01": 0.0,
+  "65b59efc_01": 0.0095,
+  "67e490f4_00": 0.0381,
+  "6ffbe589_00": 0.0,
+  "71e489b6_00": 0.0747,
+  "7ed72f31_00": 0.4673,
+  "7ed72f31_01": 0.049,
+  "80a900e0_00": 0.0,
+  "8698868d_00": 0.1359,
+  "88e364bc_01": 0.0,
+  "8b7bacbf_01": 0.0,
+  "8e5c0c38_00": 0.0667,
+  "8f215267_00": 0.2409,
+  "a25697e4_01": 0.0,
+  "a251c730_00": 0.0,
+  "a395ee82_00": 0.1663,
+  "b10624e5_00": 0.0,
+  "b6f77b65_00": 0.5524,
+  "b6f77b65_01": 0.0,
+  "b99e7126_00": 0.1114,
+  "bf45cf4b_00": 0.8191,
+  "c4d067a0_00": 0.4676,
+  "d35bdbdc_00": 0.0,
+  "c7f57c3e_00": 0.0,
+  "d35bdbdc_02": 0.5714,
+  "d59b0160_00": 0.0,
+  "d8e07eb2_00": 0.0288,
+  "da515329_00": 0.0,
+  "dd6b8c4b_00": 0.0,
+  "db695cfb_00": 0.0593,
+  "de809cff_00": 0.0,
+  "e12f9a14_00": 0.0,
+  "e8686506_00": 0.3415,
+  "eee78d87_00": 0.0
+ },
+ "trap": [
+  "0d87d2a6_00",
+  "13713586_00",
+  "142ca369_01",
+  "195c6913_00",
+  "1acc24af_00",
+  "1ae2feb7_00",
+  "20270e3b_00",
+  "20270e3b_01",
+  "2b83f449_00",
+  "2f0c5170_00",
+  "332f06d7_00",
+  "35ab12c3_00",
+  "3dc255db_00",
+  "4b6b68e5_00",
+  "4c7dc4dd_00",
+  "4ff4c9da_00",
+  "6ffbe589_00",
+  "73c3b0d8_00",
+  "7ed72f31_00",
+  "80a900e0_00",
+  "88e364bc_01",
+  "99306f82_00",
+  "b6f77b65_00",
+  "b6f77b65_01",
+  "b99e7126_00",
+  "baf41dbf_00",
+  "c92b942c_00",
+  "c97c0139_00",
+  "d017b73f_00",
+  "d35bdbdc_00",
+  "d59b0160_00",
+  "da515329_00",
+  "e2092e0c_00",
+  "eee78d87_00",
+  "f8be4b64_00"
+ ],
+ "reliable": [
+  "0a1d4ef5_00",
+  "0bb8deee_00",
+  "0c9aba6e_00",
+  "136b0064_00",
+  "195ba7dc_00",
+  "1a2e2828_00",
+  "1ae2feb7_01",
+  "1ae2feb7_02",
+  "1da012fc_00",
+  "20981f0e_00",
+  "2ba387bc_00",
+  "3490cc26_00",
+  "34b99a2b_00",
+  "3e6067c3_01",
+  "45bbe264_00",
+  "4852f2fa_00",
+  "4e469f39_00",
+  "55059096_00",
+  "58490d8a_00",
+  "5a5a2103_00",
+  "60a26a3e_00",
+  "62ab2642_00",
+  "642248e4_00",
+  "64a7c07e_00",
+  "67636eac_00",
+  "7c8af763_00",
+  "7d18a6fb_00",
+  "7d1f7ee8_00",
+  "81c0276b_00",
+  "84db8fc4_00",
+  "8e2edd66_00",
+  "9356391f_00",
+  "963f59bc_00",
+  "9b365c51_00",
+  "a57f2f04_00",
+  "bf45cf4b_00",
+  "cd3c21df_00",
+  "d304284e_00",
+  "d47aa2ff_00",
+  "d56f2372_00",
+  "e133d23d_00",
+  "e345f17b_00",
+  "e41c6fd3_00",
+  "e633a9e5_00",
+  "e9b4f6fc_00",
+  "f83cb3f6_00"
+ ],
+ "env": {
+  "00dbd492_00": "Hill",
+  "09c534e7_00": "Hard",
+  "0a1d4ef5_00": "Easy",
+  "0b17323b_00": "Easy",
+  "0bb8deee_00": "Easy",
+  "0c9aba6e_00": "Easy",
+  "0d87d2a6_00": "Trap",
+  "103eff5b_00": "Hill",
+  "136b0064_00": "Easy",
+  "13713586_00": "Trap",
+  "142ca369_01": "Trap",
+  "14754a24_00": "Hard",
+  "15663ba9_00": "Hill",
+  "16de56c4_01": "Hill",
+  "18419cfa_00": "Hill",
+  "195ba7dc_00": "Easy",
+  "195c6913_00": "Trap",
+  "1a2e2828_00": "Easy",
+  "1acc24af_00": "Trap",
+  "1ae2feb7_00": "Trap",
+  "1ae2feb7_01": "Easy",
+  "1ae2feb7_02": "Easy",
+  "1da012fc_00": "Easy",
+  "1e97544e_00": "Hill",
+  "20270e3b_00": "Trap",
+  "20270e3b_01": "Trap",
+  "20981f0e_00": "Easy",
+  "247ef758_00": "Hill",
+  "25094a63_00": "Hill",
+  "291dc1e1_00": "Hard",
+  "2b83f449_00": "Trap",
+  "2ba387bc_00": "Easy",
+  "2c737e39_00": "Hill",
+  "2f0c5170_00": "Trap",
+  "31f7f899_00": "Hill",
+  "332f06d7_00": "Trap",
+  "3391f8c0_00": "Hill",
+  "3490cc26_00": "Easy",
+  "34b99a2b_00": "Easy",
+  "35ab12c3_00": "Trap",
+  "3dc255db_00": "Trap",
+  "3e6067c3_00": "Hill",
+  "3e6067c3_01": "Easy",
+  "3ed85e70_00": "Hard",
+  "40f6cd08_00": "Hard",
+  "414297c0_00": "Hill",
+  "42a15761_00": "Easy",
+  "456873bc_00": "Hard",
+  "45a5af55_00": "Hill",
+  "45bbe264_00": "Easy",
+  "4852f2fa_00": "Easy",
+  "4a21e3da_00": "Hard",
+  "4b6b68e5_00": "Trap",
+  "4c416de3_00": "Hard",
+  "4c7dc4dd_00": "Trap",
+  "4e469f39_00": "Easy",
+  "4ff4c9da_00": "Trap",
+  "55059096_00": "Easy",
+  "58490d8a_00": "Easy",
+  "58f5dbd5_00": "Hill",
+  "5a5a2103_00": "Easy",
+  "5ffb2104_00": "Easy",
+  "60a26a3e_00": "Easy",
+  "62593bfd_01": "Hard",
+  "62ab2642_00": "Easy",
+  "642248e4_00": "Easy",
+  "64a7c07e_00": "Easy",
+  "65b59efc_01": "Hard",
+  "67636eac_00": "Easy",
+  "67e490f4_00": "Hard",
+  "6ffbe589_00": "Trap",
+  "712bf12e_00": "Hill",
+  "71e489b6_00": "Hill",
+  "73c3b0d8_00": "Trap",
+  "79fb03f4_00": "Hard",
+  "7c8af763_00": "Easy",
+  "7d18a6fb_00": "Easy",
+  "7d1f7ee8_00": "Easy",
+  "7ed72f31_00": "Trap",
+  "7ed72f31_01": "Hard",
+  "80a900e0_00": "Trap",
+  "81c0276b_00": "Easy",
+  "845d6e51_00": "Easy",
+  "84db8fc4_00": "Easy",
+  "8698868d_00": "Hill",
+  "8719f442_00": "Hill",
+  "88e364bc_01": "Trap",
+  "896d5239_00": "Hard",
+  "8b7bacbf_01": "Hard",
+  "8ba14f53_00": "Hill",
+  "8cb8642d_00": "Hard",
+  "8e2edd66_00": "Easy",
+  "8e5c0c38_00": "Hill",
+  "8f215267_00": "Hill",
+  "9356391f_00": "Easy",
+  "94133066_00": "Hill",
+  "963f59bc_00": "Easy",
+  "99306f82_00": "Trap",
+  "9b365c51_00": "Easy",
+  "9bebae7a_00": "Easy",
+  "9c1e755f_00": "Easy",
+  "9caba7c3_00": "Hill",
+  "a096bf4d_00": "Hard",
+  "a251c730_00": "Hard",
+  "a25697e4_01": "Hard",
+  "a395ee82_00": "Hill",
+  "a57f2f04_00": "Easy",
+  "aa300dc3_00": "Easy",
+  "aa4ec2a5_00": "Hard",
+  "ac0c5833_00": "Hard",
+  "ac3e2b04_00": "Easy",
+  "aee291af_00": "Easy",
+  "b10624e5_00": "Hard",
+  "b20f7c8b_00": "Easy",
+  "b6f77b65_00": "Trap",
+  "b6f77b65_01": "Trap",
+  "b99e7126_00": "Trap",
+  "baf41dbf_00": "Trap",
+  "bd14c3bf_00": "Hard",
+  "bf45cf4b_00": "Easy",
+  "c4d067a0_00": "Hill",
+  "c7f57c3e_00": "Hard",
+  "c87289bb_00": "Hill",
+  "c92b942c_00": "Trap",
+  "c97c0139_00": "Trap",
+  "cd3c21df_00": "Easy",
+  "d017b73f_00": "Trap",
+  "d304284e_00": "Easy",
+  "d35bdbdc_00": "Trap",
+  "d35bdbdc_02": "Easy",
+  "d47aa2ff_00": "Easy",
+  "d56f2372_00": "Easy",
+  "d59b0160_00": "Trap",
+  "d8e07eb2_00": "Hard",
+  "d931c21c_00": "Hard",
+  "da515329_00": "Trap",
+  "db695cfb_00": "Hill",
+  "dc2aa30b_00": "Hill",
+  "dd6b8c4b_00": "Hard",
+  "de809cff_00": "Hard",
+  "df8cc377_00": "Hill",
+  "e12f9a14_00": "Hard",
+  "e133d23d_00": "Easy",
+  "e2092e0c_00": "Trap",
+  "e345f17b_00": "Easy",
+  "e41c6fd3_00": "Easy",
+  "e633a9e5_00": "Easy",
+  "e69241bd_00": "Easy",
+  "e7639916_00": "Easy",
+  "e8686506_00": "Hill",
+  "e9b4f6fc_00": "Easy",
+  "ed98d772_00": "Easy",
+  "eee78d87_00": "Trap",
+  "f5aa3634_00": "Easy",
+  "f83cb3f6_00": "Easy",
+  "f8be4b64_00": "Trap",
+  "fd096ab6_00": "Hard",
+  "fea12743_00": "Hard"
+ },
+ "proposals_on_file": 36966
+}

@@ -1,0 +1,207 @@
+{
+ "haiku": {
+  "natural": {
+   "boards": 468,
+   "tasks": 39,
+   "setting": "high",
+   "accuracy": {
+    "deep_board": 0.7051,
+    "long_judge": 0.5812,
+    "medium_board": 0.5043,
+    "medium_judge1": 0.4145,
+    "deep_judges_mean": 0.612
+   },
+   "primary_deep_board_minus_long_judge": {
+    "mean": 0.1239,
+    "ci95": [
+     0.0791,
+     0.1688
+    ],
+    "tasks_positive": 26,
+    "tasks_negative": 3
+   },
+   "deep_board_minus_medium_board": {
+    "mean": 0.2009,
+    "ci95": [
+     0.1346,
+     0.2735
+    ],
+    "tasks_positive": 29,
+    "tasks_negative": 3
+   },
+   "distinct_answers": {
+    "deep_board": 2.109,
+    "medium_board": 2.5748
+   },
+   "output_tokens_per_board": {
+    "deep_board": 66058.5427,
+    "medium_board": 38546.9124
+   },
+   "by_correct_posted": {
+    "0": {
+     "boards": 164,
+     "deep_board": 0.4878,
+     "long_judge": 0.3476,
+     "medium_board": 0.1585
+    },
+    "1": {
+     "boards": 135,
+     "deep_board": 0.8,
+     "long_judge": 0.6519,
+     "medium_board": 0.5704
+    },
+    "2": {
+     "boards": 93,
+     "deep_board": 0.828,
+     "long_judge": 0.7312,
+     "medium_board": 0.7849
+    },
+    "3": {
+     "boards": 53,
+     "deep_board": 0.8491,
+     "long_judge": 0.7925,
+     "medium_board": 0.717
+    },
+    "4": {
+     "boards": 18,
+     "deep_board": 0.8889,
+     "long_judge": 0.7778,
+     "medium_board": 0.9444
+    },
+    "5": {
+     "boards": 5,
+     "deep_board": 0.8,
+     "long_judge": 0.6,
+     "medium_board": 1.0
+    }
+   },
+   "failed_calls": 0
+  }
+ },
+ "luna": {
+  "natural": {
+   "boards": 640,
+   "tasks": 64,
+   "setting": "xhigh",
+   "accuracy": {
+    "deep_board": 0.75,
+    "long_judge": 0.6562,
+    "medium_board": 0.5422,
+    "medium_judge1": 0.4219,
+    "deep_judges_mean": 0.6006
+   },
+   "primary_deep_board_minus_long_judge": {
+    "mean": 0.0938,
+    "ci95": [
+     0.0656,
+     0.1219
+    ],
+    "tasks_positive": 38,
+    "tasks_negative": 4
+   },
+   "deep_board_minus_medium_board": {
+    "mean": 0.2078,
+    "ci95": [
+     0.1453,
+     0.2703
+    ],
+    "tasks_positive": 44,
+    "tasks_negative": 7
+   },
+   "distinct_answers": {
+    "deep_board": 2.0406,
+    "medium_board": 2.7206
+   },
+   "output_tokens_per_board": {
+    "deep_board": 43719.5547,
+    "medium_board": 21765.3109
+   },
+   "by_correct_posted": {
+    "0": {
+     "boards": 234,
+     "deep_board": 0.5812,
+     "long_judge": 0.4487,
+     "medium_board": 0.2564
+    },
+    "1": {
+     "boards": 188,
+     "deep_board": 0.7553,
+     "long_judge": 0.6862,
+     "medium_board": 0.5426
+    },
+    "2": {
+     "boards": 126,
+     "deep_board": 0.9127,
+     "long_judge": 0.8333,
+     "medium_board": 0.7937
+    },
+    "3": {
+     "boards": 63,
+     "deep_board": 0.9206,
+     "long_judge": 0.8413,
+     "medium_board": 0.9048
+    },
+    "4": {
+     "boards": 25,
+     "deep_board": 1.0,
+     "long_judge": 0.96,
+     "medium_board": 0.96
+    },
+    "5": {
+     "boards": 4,
+     "deep_board": 1.0,
+     "long_judge": 1.0,
+     "medium_board": 1.0
+    }
+   },
+   "failed_calls": 181
+  },
+  "planted": {
+   "boards": 192,
+   "tasks": 64,
+   "setting": "xhigh",
+   "accuracy": {
+    "deep_board": 0.75,
+    "long_judge": 0.6562,
+    "medium_board": 0.5677,
+    "medium_judge1": 0.3802,
+    "deep_judges_mean": 0.5802
+   },
+   "primary_deep_board_minus_long_judge": {
+    "mean": 0.0938,
+    "ci95": [
+     0.026,
+     0.1615
+    ],
+    "tasks_positive": 22,
+    "tasks_negative": 8
+   },
+   "deep_board_minus_medium_board": {
+    "mean": 0.1823,
+    "ci95": [
+     0.1094,
+     0.2552
+    ],
+    "tasks_positive": 27,
+    "tasks_negative": 3
+   },
+   "distinct_answers": {
+    "deep_board": 2.0156,
+    "medium_board": 2.6947
+   },
+   "output_tokens_per_board": {
+    "deep_board": 40091.0,
+    "medium_board": 21825.1354
+   },
+   "by_correct_posted": {
+    "1": {
+     "boards": 192,
+     "deep_board": 0.75,
+     "long_judge": 0.6562,
+     "medium_board": 0.5677
+    }
+   },
+   "failed_calls": 91
+  }
+ }
+}

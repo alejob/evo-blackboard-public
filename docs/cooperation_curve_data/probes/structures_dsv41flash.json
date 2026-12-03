@@ -1,0 +1,17 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash",
+ "pools": 48,
+ "calls": 1056,
+ "expected": 1056,
+ "failed_after_retry": 74,
+ "retried": 138,
+ "parse_errors": 38,
+ "blind_worker_accuracy": 0.385,
+ "accuracy": {
+  "pure_sampling_10": 0.479,
+  "5+5_grid": 0.792,
+  "5+5_prc": 0.75,
+  "8+2_everyone_prc": 0.667
+ },
+ "cost_usd": 6.42
+}

@@ -1,0 +1,22 @@
+{
+ "pools": 36,
+ "failed": 0,
+ "solo_accuracy": {
+  "low": 0.156,
+  "medium": 0.2,
+  "high": 0.589
+ },
+ "accuracy": {
+  "med10": 0.389,
+  "med5+med5": 0.472,
+  "low5+high5": 0.833,
+  "high5+low5": 0.778
+ },
+ "cost_per_pool_usd": {
+  "med10": 0.0561,
+  "med5+med5": 0.055,
+  "low5+high5": 0.0802,
+  "high5+low5": 0.0738
+ },
+ "total_cost_usd": 8.53
+}

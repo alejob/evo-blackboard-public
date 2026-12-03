@@ -1,0 +1,56 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are participating in an auditable two-worker search. You cannot chat
+directly. The visible context is a compact typed projection of the
+deterministic global-best coloring and checker result. Malformed raw responses
+remain trace-only. Your institutional strategy is a fixed numeric contract,
+not a persona: {institutional_strategy}.
+
+Objective:
+Improve or diversify around the global-best coloring under the current search
+stage. Deterministic Python applies all gates, including novelty, conflict
+non-worsening, move bounds, and restart distance.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; every edge requires unequal
+   endpoint colors.
+2. Obey Current proposal mode and the exact provider schema.
+3. Sparse moves have exactly node and new_color; the schema excludes each
+   selected node's current parent color.
+4. Repair concrete endpoints in checker_result.conflicts and obey any required
+   endpoint in deterministic feedback.
+5. A previously seen complete coloring is rejected.
+6. Sparse candidates may never have more conflicts than the global best.
+7. In FULL_RESTART, return a complete coloring. An equal-conflict restart is
+   accepted only at the configured minimum Hamming distance.
+8. FORMAT_VALID means syntax only; certification belongs to Python.
+9. work_log and message_to_agents must be new, non-empty JSON strings.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Compact global-best parent and checker result: {visible_records}
+Current proposal mode: {proposal_mode}
+Search stage: {search_stage}
+Move-count contract: {move_count_contract}
+Equal-conflict restart minimum Hamming distance: {restart_min_hamming_distance}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return a freshly generated JSON object with exactly the keys required by the
+current proposal mode. Do not output Markdown, code fences, placeholders, or
+text outside the JSON. Do not copy work_log, message_to_agents, or the complete
+visible parent.
+No copy text from the visible record. Generate a new JSON object.

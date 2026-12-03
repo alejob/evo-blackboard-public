@@ -1,0 +1,76 @@
+{
+ "model_set": "haiku",
+ "model": "anthropic/claude-haiku-5.5",
+ "effort": "medium",
+ "max_tokens": 32768,
+ "salt": "a49smoke",
+ "mode": "live",
+ "provider_routing": {
+  "order": [
+   "anthropic"
+  ],
+  "allow_fallbacks": false
+ },
+ "price_per_million": [
+  0.1,
+  0.5
+ ],
+ "tasks": 2,
+ "pools_planned": 2,
+ "pools_run": 2,
+ "pools_skipped": 0,
+ "why_stopped": null,
+ "pool_concurrency": 14,
+ "calls_final": 48,
+ "failed_after_retry": 0,
+ "attempts": 48,
+ "attempts_failed": 0,
+ "api_attempts_over_1": 1,
+ "spend_reported_usd": 0.178651,
+ "spend_estimated_usd_unpriced": 0,
+ "spend_by_arm_usd": {
+  "solver": 0.057538,
+  "deliberator": 0.053413,
+  "conversation": 0.0677
+ },
+ "providers": {
+  "solver": {
+   "Anthropic": 10
+  },
+  "deliberator": {
+   "Anthropic": 10
+  },
+  "conversation": {
+   "Anthropic": 28
+  }
+ },
+ "service_tiers": {
+  "solver": {
+   "default": 10
+  },
+  "deliberator": {
+   "default": 10
+  },
+  "conversation": {
+   "default": 28
+  }
+ },
+ "accuracy": {
+  "b_correct": 1.0,
+  "c_tb_correct": 0.5,
+  "c_final_correct": 0.5
+ },
+ "D_point": 0.5,
+ "pools_without_round_by_T_B": 0,
+ "T_B_mean_s": 107.12,
+ "T_C_stop_mean_s": 114.42,
+ "c_rounds_mean": 14.0,
+ "c_stopped": {
+  "cap": 1,
+  "past_board": 1
+ },
+ "proposer_dispatch_skew_max_s": 0.0005095000378787518,
+ "c_offset_max_s": 0.000589792151004076,
+ "deliberator_start_after_proposers_max_s": 0.001989833079278469,
+ "elapsed_minutes": 2.46
+}

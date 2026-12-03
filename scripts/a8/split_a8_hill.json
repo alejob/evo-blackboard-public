@@ -1,0 +1,15 @@
+{
+ "evolution_pool": [
+  "195ba7dc_00",
+  "4e469f39_00",
+  "3391f8c0_00",
+  "40f6cd08_00",
+  "0a1d4ef5_00",
+  "0bb8deee_00",
+  "0c9aba6e_00",
+  "4e45f183_00",
+  "103eff5b_00",
+  "20981f0e_00"
+ ],
+ "note": "A8 DeepSeek-hill cell: A5 recognition-sweep tasks (20 pools, mixed-provider DeepSeek V4.1 Flash) with content-averaged 5+5 deliberators-decide premium >= .35, ranked; run under both models"
+}

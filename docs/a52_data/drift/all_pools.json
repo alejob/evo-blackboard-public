@@ -1,0 +1,44 @@
+{
+ "Middle": {
+  "pools": 350,
+  "consensus_pools": 34,
+  "A_minus_B_all_pools": [
+   0.0029,
+   -0.0086,
+   0.0143
+  ],
+  "A_all_pools": [
+   0.56,
+   0.4686,
+   0.6486
+  ]
+ },
+ "Trap": {
+  "pools": 130,
+  "consensus_pools": 91,
+  "A_minus_B_all_pools": [
+   0.0462,
+   0.0077,
+   0.1
+  ],
+  "A_all_pools": [
+   0.3846,
+   0.1846,
+   0.5923
+  ]
+ },
+ "Easy": {
+  "pools": 490,
+  "consensus_pools": 433,
+  "A_minus_B_all_pools": [
+   0.002,
+   -0.0041,
+   0.0102
+  ],
+  "A_all_pools": [
+   0.9857,
+   0.9714,
+   0.9959
+  ]
+ }
+}

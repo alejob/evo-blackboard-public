@@ -1,0 +1,726 @@
+{
+ "note": "A25 descriptive breakdowns (written after launch, before the results were read; NOT part of the registered endpoints or",
+ "trap": {
+  "lead_right": {
+   "boards": 48,
+   "tasks": 6,
+   "plain": [
+    0.6042,
+    0.4792,
+    0.7742
+   ],
+   "advocate": [
+    0.8958,
+    0.8261,
+    0.9608
+   ],
+   "advocate_minus_plain": [
+    0.2917,
+    0.0976,
+    0.4
+   ],
+   "share_wrong_leader": 0.0
+  },
+  "lead_wrong": {
+   "boards": 277,
+   "tasks": 13,
+   "plain": [
+    0.2671,
+    0.1071,
+    0.4532
+   ],
+   "advocate": [
+    0.3285,
+    0.1388,
+    0.5455
+   ],
+   "advocate_minus_plain": [
+    0.0614,
+    0.0,
+    0.1521
+   ],
+   "share_wrong_leader": 1.0
+  },
+  "lead_wrong_right_answer_posted": {
+   "boards": 89,
+   "tasks": 8,
+   "plain": [
+    0.618,
+    0.4304,
+    0.7912
+   ],
+   "advocate": [
+    0.7528,
+    0.527,
+    0.901
+   ],
+   "advocate_minus_plain": [
+    0.1348,
+    -0.0353,
+    0.2897
+   ],
+   "share_wrong_leader": 1.0
+  },
+  "lead_wrong_right_answer_absent": {
+   "boards": 188,
+   "tasks": 13,
+   "plain": [
+    0.1011,
+    0.0157,
+    0.2544
+   ],
+   "advocate": [
+    0.1277,
+    0.0323,
+    0.3016
+   ],
+   "advocate_minus_plain": [
+    0.0266,
+    0.0042,
+    0.0738
+   ],
+   "share_wrong_leader": 1.0
+  },
+  "share_right_answer_posted": 0.422,
+  "per_task": [
+   {
+    "task": "103eff5b_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 0.96,
+    "share_right_answer_posted": 0.56,
+    "plain": 0.72,
+    "advocate": 0.72,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "1ae2feb7_01",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 0.56,
+    "share_right_answer_posted": 0.8,
+    "plain": 0.52,
+    "advocate": 0.68,
+    "advocate_minus_plain": 0.16
+   },
+   {
+    "task": "20270e3b_00",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.0,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "20270e3b_01",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.0,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "58490d8a_00",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 0.72,
+    "share_right_answer_posted": 0.8,
+    "plain": 0.6,
+    "advocate": 0.84,
+    "advocate_minus_plain": 0.24
+   },
+   {
+    "task": "6ffbe589_00",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.0,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "a25697e4_01",
+    "source": "arc2",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.0,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "a57f2f04_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.4,
+    "plain": 0.72,
+    "advocate": 0.68,
+    "advocate_minus_plain": -0.04
+   },
+   {
+    "task": "aee291af_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.32,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "d47aa2ff_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 0.52,
+    "share_right_answer_posted": 0.84,
+    "plain": 0.48,
+    "advocate": 0.64,
+    "advocate_minus_plain": 0.16
+   },
+   {
+    "task": "e41c6fd3_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 0.48,
+    "share_right_answer_posted": 0.92,
+    "plain": 0.64,
+    "advocate": 1,
+    "advocate_minus_plain": 0.36
+   },
+   {
+    "task": "f5aa3634_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 0.84,
+    "share_right_answer_posted": 0.84,
+    "plain": 0.44,
+    "advocate": 0.8,
+    "advocate_minus_plain": 0.36
+   },
+   {
+    "task": "f8be4b64_00",
+    "source": "arc1",
+    "boards": 25,
+    "share_lead_wrong": 1.0,
+    "share_right_answer_posted": 0.0,
+    "plain": 0,
+    "advocate": 0,
+    "advocate_minus_plain": 0
+   }
+  ],
+  "tokens_per_board": {
+   "plain": {
+    "prompt": 33978,
+    "completion": 13653
+   },
+   "advocate": {
+    "prompt": 35005,
+    "completion": 13087
+   }
+  }
+ },
+ "reliable": {
+  "lead_right": {
+   "boards": 333,
+   "tasks": 42,
+   "plain": [
+    0.991,
+    0.9758,
+    1.0
+   ],
+   "advocate": [
+    0.991,
+    0.9758,
+    1.0
+   ],
+   "advocate_minus_plain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_wrong_leader": 0.0
+  },
+  "lead_wrong": {
+   "boards": 3,
+   "tasks": 3,
+   "plain": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "advocate": [
+    0.6667,
+    0.0,
+    1.0
+   ],
+   "advocate_minus_plain": [
+    -0.3333,
+    -1.0,
+    0.0
+   ],
+   "share_wrong_leader": 1.0
+  },
+  "lead_wrong_right_answer_posted": {
+   "boards": 3,
+   "tasks": 3,
+   "plain": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "advocate": [
+    0.6667,
+    0.0,
+    1.0
+   ],
+   "advocate_minus_plain": [
+    -0.3333,
+    -1.0,
+    0.0
+   ],
+   "share_wrong_leader": 1.0
+  },
+  "lead_wrong_right_answer_absent": {
+   "boards": 0
+  },
+  "share_right_answer_posted": 1.0,
+  "per_task": [
+   {
+    "task": "00dbd492_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "0a1d4ef5_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "0b17323b_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "0bb8deee_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "0c9aba6e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "13713586_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "195ba7dc_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "1a2e2828_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "1ae2feb7_02",
+    "source": "arc2",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "1da012fc_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "1e97544e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.12,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "20981f0e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "2ba387bc_00",
+    "source": "arc2",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "2f0c5170_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "4852f2fa_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "55059096_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "5a5a2103_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "60a26a3e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.12,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "642248e4_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "64a7c07e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "7c8af763_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "7d18a6fb_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "7ed72f31_00",
+    "source": "arc2",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "81c0276b_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "84db8fc4_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.12,
+    "share_right_answer_posted": 1.0,
+    "plain": 0.75,
+    "advocate": 0.62,
+    "advocate_minus_plain": -0.12
+   },
+   {
+    "task": "8e2edd66_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "963f59bc_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 0.88,
+    "advocate": 0.88,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "99306f82_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "9c1e755f_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "aa300dc3_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "baf41dbf_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "bf45cf4b_00",
+    "source": "arc2",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "c4d067a0_00",
+    "source": "arc2",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "cd3c21df_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "d304284e_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "e133d23d_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "e345f17b_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "e633a9e5_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "e7639916_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "e9b4f6fc_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "ed98d772_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   },
+   {
+    "task": "f83cb3f6_00",
+    "source": "arc1",
+    "boards": 8,
+    "share_lead_wrong": 0.0,
+    "share_right_answer_posted": 1.0,
+    "plain": 1,
+    "advocate": 1,
+    "advocate_minus_plain": 0
+   }
+  ],
+  "tokens_per_board": {
+   "plain": {
+    "prompt": 25959,
+    "completion": 7134
+   },
+   "advocate": {
+    "prompt": 26919,
+    "completion": 6371
+   }
+  }
+ }
+}

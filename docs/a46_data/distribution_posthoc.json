@@ -1,0 +1,1303 @@
+{
+ "registration": "docs/exploratory_a46_distribution_posthoc_2026-10-29.md",
+ "draws": 10000,
+ "seed": 20261026,
+ "weighting": "task-weighted (equal boards per task within each set, so identical to board-weighted)",
+ "sets": {
+  "haiku_natural": {
+   "boards": 468,
+   "tasks": 39,
+   "boards_per_task": [
+    12
+   ],
+   "arms": {
+    "G": {
+     "accuracy": {
+      "est": 0.7051,
+      "ci95": [
+       0.5962,
+       0.8056
+      ]
+     },
+     "concentration": {
+      "est": 0.5393,
+      "ci95": [
+       0.3985,
+       0.6554
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.4974,
+      "ci95": [
+       0.3439,
+       0.6241
+      ]
+     },
+     "all_solved": {
+      "est": 0.3846,
+      "ci95": [
+       0.2308,
+       0.5385
+      ]
+     },
+     "never_solved": {
+      "est": 0.0256,
+      "ci95": [
+       0.0,
+       0.0769
+      ]
+     },
+     "within": {
+      "est": 0.0958,
+      "ci95": [
+       0.0675,
+       0.1252
+      ]
+     }
+    },
+    "C": {
+     "accuracy": {
+      "est": 0.6432,
+      "ci95": [
+       0.5342,
+       0.7479
+      ]
+     },
+     "concentration": {
+      "est": 0.5058,
+      "ci95": [
+       0.3737,
+       0.6189
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.4608,
+      "ci95": [
+       0.3167,
+       0.5843
+      ]
+     },
+     "all_solved": {
+      "est": 0.2308,
+      "ci95": [
+       0.1026,
+       0.359
+      ]
+     },
+     "never_solved": {
+      "est": 0.0513,
+      "ci95": [
+       0.0,
+       0.1282
+      ]
+     },
+     "within": {
+      "est": 0.1134,
+      "ci95": [
+       0.0855,
+       0.1417
+      ]
+     }
+    },
+    "L": {
+     "accuracy": {
+      "est": 0.5812,
+      "ci95": [
+       0.485,
+       0.6731
+      ]
+     },
+     "concentration": {
+      "est": 0.3665,
+      "ci95": [
+       0.254,
+       0.474
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.3089,
+      "ci95": [
+       0.1861,
+       0.4262
+      ]
+     },
+     "all_solved": {
+      "est": 0.1026,
+      "ci95": [
+       0.0256,
+       0.2051
+      ]
+     },
+     "never_solved": {
+      "est": 0.0513,
+      "ci95": [
+       0.0,
+       0.1282
+      ]
+     },
+     "within": {
+      "est": 0.1542,
+      "ci95": [
+       0.1255,
+       0.1814
+      ]
+     }
+    }
+   },
+   "arm_counts": {
+    "G": {
+     "tasks_all_solved": 15,
+     "tasks_never_solved": 1
+    },
+    "C": {
+     "tasks_all_solved": 9,
+     "tasks_never_solved": 2
+    },
+    "L": {
+     "tasks_all_solved": 4,
+     "tasks_never_solved": 2
+    }
+   },
+   "differences": {
+    "G-C": {
+     "accuracy": {
+      "est": 0.062,
+      "ci95": [
+       -0.0192,
+       0.1474
+      ],
+      "side": "spans 0"
+     },
+     "concentration": {
+      "est": 0.0335,
+      "ci95": [
+       -0.1202,
+       0.1812
+      ],
+      "side": "spans 0"
+     },
+     "concentration_corrected": {
+      "est": 0.0365,
+      "ci95": [
+       -0.1311,
+       0.1976
+      ],
+      "side": "spans 0"
+     },
+     "all_solved": {
+      "est": 0.1538,
+      "ci95": [
+       0.0,
+       0.3077
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": -0.0256,
+      "ci95": [
+       -0.0769,
+       0.0
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0176,
+      "ci95": [
+       -0.0477,
+       0.0135
+      ],
+      "side": "spans 0"
+     }
+    },
+    "G-L": {
+     "accuracy": {
+      "est": 0.1239,
+      "ci95": [
+       0.0791,
+       0.1688
+      ],
+      "side": "above 0"
+     },
+     "concentration": {
+      "est": 0.1728,
+      "ci95": [
+       0.0827,
+       0.2593
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.1885,
+      "ci95": [
+       0.0902,
+       0.2829
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.2821,
+      "ci95": [
+       0.1538,
+       0.4359
+      ],
+      "side": "above 0"
+     },
+     "never_solved": {
+      "est": -0.0256,
+      "ci95": [
+       -0.0769,
+       0.0
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0584,
+      "ci95": [
+       -0.0819,
+       -0.0344
+      ],
+      "side": "below 0"
+     }
+    },
+    "C-L": {
+     "accuracy": {
+      "est": 0.062,
+      "ci95": [
+       -0.0085,
+       0.1346
+      ],
+      "side": "spans 0"
+     },
+     "concentration": {
+      "est": 0.1393,
+      "ci95": [
+       0.0082,
+       0.2687
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.152,
+      "ci95": [
+       0.009,
+       0.2931
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.1282,
+      "ci95": [
+       -0.0256,
+       0.2821
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": 0.0,
+      "ci95": [
+       -0.0769,
+       0.0769
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0408,
+      "ci95": [
+       -0.0723,
+       -0.0087
+      ],
+      "side": "below 0"
+     }
+    }
+   },
+   "complementarity": {
+    "G,C": {
+     "boards": {
+      "both": 253,
+      "G_only": 77,
+      "C_only": 48,
+      "neither": 90
+     },
+     "a_only_share": {
+      "est": 0.1645,
+      "ci95": [
+       0.1026,
+       0.2329
+      ]
+     },
+     "b_only_share": {
+      "est": 0.1026,
+      "ci95": [
+       0.062,
+       0.1453
+      ]
+     },
+     "either": {
+      "est": 0.8077,
+      "ci95": [
+       0.7158,
+       0.8889
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.1026,
+      "ci95": [
+       0.062,
+       0.141
+      ]
+     }
+    },
+    "G,L": {
+     "boards": {
+      "both": 258,
+      "G_only": 72,
+      "L_only": 14,
+      "neither": 124
+     },
+     "a_only_share": {
+      "est": 0.1538,
+      "ci95": [
+       0.1132,
+       0.1966
+      ]
+     },
+     "b_only_share": {
+      "est": 0.0299,
+      "ci95": [
+       0.0128,
+       0.0491
+      ]
+     },
+     "either": {
+      "est": 0.735,
+      "ci95": [
+       0.6325,
+       0.8291
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0299,
+      "ci95": [
+       0.0128,
+       0.0491
+      ]
+     }
+    },
+    "T1,C": {
+     "boards": {
+      "both": 273,
+      "T1_only": 20,
+      "C_only": 28,
+      "neither": 147
+     },
+     "a_only_share": {
+      "est": 0.0427,
+      "ci95": [
+       0.0064,
+       0.094
+      ]
+     },
+     "b_only_share": {
+      "est": 0.0598,
+      "ci95": [
+       0.0363,
+       0.0833
+      ]
+     },
+     "either": {
+      "est": 0.6859,
+      "ci95": [
+       0.5855,
+       0.7778
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0427,
+      "ci95": [
+       0.0064,
+       0.0684
+      ]
+     }
+    }
+   },
+   "degenerate_resamples": {
+    "G": 0,
+    "C": 0,
+    "L": 0
+   },
+   "check_registered_primary_accuracy_G_minus_C": {
+    "est": 0.062,
+    "ci95": [
+     -0.0192,
+     0.1474
+    ]
+   }
+  },
+  "luna_natural": {
+   "boards": 640,
+   "tasks": 64,
+   "boards_per_task": [
+    10
+   ],
+   "arms": {
+    "G": {
+     "accuracy": {
+      "est": 0.75,
+      "ci95": [
+       0.6719,
+       0.8219
+      ]
+     },
+     "concentration": {
+      "est": 0.5033,
+      "ci95": [
+       0.3724,
+       0.61
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.4481,
+      "ci95": [
+       0.3027,
+       0.5666
+      ]
+     },
+     "all_solved": {
+      "est": 0.3594,
+      "ci95": [
+       0.25,
+       0.4844
+      ]
+     },
+     "never_solved": {
+      "est": 0.0469,
+      "ci95": [
+       0.0,
+       0.1094
+      ]
+     },
+     "within": {
+      "est": 0.0931,
+      "ci95": [
+       0.0716,
+       0.115
+      ]
+     }
+    },
+    "C": {
+     "accuracy": {
+      "est": 0.7359,
+      "ci95": [
+       0.6687,
+       0.7984
+      ]
+     },
+     "concentration": {
+      "est": 0.3576,
+      "ci95": [
+       0.2468,
+       0.4604
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.2862,
+      "ci95": [
+       0.1631,
+       0.4004
+      ]
+     },
+     "all_solved": {
+      "est": 0.25,
+      "ci95": [
+       0.1406,
+       0.3594
+      ]
+     },
+     "never_solved": {
+      "est": 0.0156,
+      "ci95": [
+       0.0,
+       0.0469
+      ]
+     },
+     "within": {
+      "est": 0.1248,
+      "ci95": [
+       0.1023,
+       0.1473
+      ]
+     }
+    },
+    "L": {
+     "accuracy": {
+      "est": 0.6562,
+      "ci95": [
+       0.5859,
+       0.7219
+      ]
+     },
+     "concentration": {
+      "est": 0.3545,
+      "ci95": [
+       0.2541,
+       0.4456
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.2827,
+      "ci95": [
+       0.1712,
+       0.384
+      ]
+     },
+     "all_solved": {
+      "est": 0.125,
+      "ci95": [
+       0.0469,
+       0.2031
+      ]
+     },
+     "never_solved": {
+      "est": 0.0312,
+      "ci95": [
+       0.0,
+       0.0781
+      ]
+     },
+     "within": {
+      "est": 0.1456,
+      "ci95": [
+       0.1255,
+       0.1653
+      ]
+     }
+    }
+   },
+   "arm_counts": {
+    "G": {
+     "tasks_all_solved": 23,
+     "tasks_never_solved": 3
+    },
+    "C": {
+     "tasks_all_solved": 16,
+     "tasks_never_solved": 1
+    },
+    "L": {
+     "tasks_all_solved": 8,
+     "tasks_never_solved": 2
+    }
+   },
+   "differences": {
+    "G-C": {
+     "accuracy": {
+      "est": 0.0141,
+      "ci95": [
+       -0.0297,
+       0.0578
+      ],
+      "side": "spans 0"
+     },
+     "concentration": {
+      "est": 0.1458,
+      "ci95": [
+       0.0511,
+       0.2365
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.1619,
+      "ci95": [
+       0.0568,
+       0.2627
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.1094,
+      "ci95": [
+       0.0,
+       0.2188
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": 0.0312,
+      "ci95": [
+       0.0,
+       0.0781
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0317,
+      "ci95": [
+       -0.0522,
+       -0.0108
+      ],
+      "side": "below 0"
+     }
+    },
+    "G-L": {
+     "accuracy": {
+      "est": 0.0938,
+      "ci95": [
+       0.0656,
+       0.1219
+      ],
+      "side": "above 0"
+     },
+     "concentration": {
+      "est": 0.1489,
+      "ci95": [
+       0.0684,
+       0.2235
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.1654,
+      "ci95": [
+       0.076,
+       0.2483
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.2344,
+      "ci95": [
+       0.1406,
+       0.3438
+      ],
+      "side": "above 0"
+     },
+     "never_solved": {
+      "est": 0.0156,
+      "ci95": [
+       0.0,
+       0.0469
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0525,
+      "ci95": [
+       -0.0695,
+       -0.0353
+      ],
+      "side": "below 0"
+     }
+    },
+    "C-L": {
+     "accuracy": {
+      "est": 0.0797,
+      "ci95": [
+       0.0375,
+       0.1203
+      ],
+      "side": "above 0"
+     },
+     "concentration": {
+      "est": 0.0031,
+      "ci95": [
+       -0.0953,
+       0.1032
+      ],
+      "side": "spans 0"
+     },
+     "concentration_corrected": {
+      "est": 0.0035,
+      "ci95": [
+       -0.1059,
+       0.1146
+      ],
+      "side": "spans 0"
+     },
+     "all_solved": {
+      "est": 0.125,
+      "ci95": [
+       0.0,
+       0.2344
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": -0.0156,
+      "ci95": [
+       -0.0625,
+       0.0312
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0208,
+      "ci95": [
+       -0.0444,
+       0.0034
+      ],
+      "side": "spans 0"
+     }
+    }
+   },
+   "complementarity": {
+    "G,C": {
+     "boards": {
+      "both": 409,
+      "G_only": 71,
+      "C_only": 62,
+      "neither": 98
+     },
+     "a_only_share": {
+      "est": 0.1109,
+      "ci95": [
+       0.0828,
+       0.1422
+      ]
+     },
+     "b_only_share": {
+      "est": 0.0969,
+      "ci95": [
+       0.0688,
+       0.1266
+      ]
+     },
+     "either": {
+      "est": 0.8469,
+      "ci95": [
+       0.7828,
+       0.9047
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0969,
+      "ci95": [
+       0.0687,
+       0.1172
+      ]
+     }
+    },
+    "G,L": {
+     "boards": {
+      "both": 410,
+      "G_only": 70,
+      "L_only": 10,
+      "neither": 150
+     },
+     "a_only_share": {
+      "est": 0.1094,
+      "ci95": [
+       0.0844,
+       0.1359
+      ]
+     },
+     "b_only_share": {
+      "est": 0.0156,
+      "ci95": [
+       0.0063,
+       0.0266
+      ]
+     },
+     "either": {
+      "est": 0.7656,
+      "ci95": [
+       0.6891,
+       0.8344
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0156,
+      "ci95": [
+       0.0063,
+       0.0266
+      ]
+     }
+    },
+    "T1,C": {
+     "boards": {
+      "both": 384,
+      "T1_only": 18,
+      "C_only": 87,
+      "neither": 151
+     },
+     "a_only_share": {
+      "est": 0.0281,
+      "ci95": [
+       0.0125,
+       0.0469
+      ]
+     },
+     "b_only_share": {
+      "est": 0.1359,
+      "ci95": [
+       0.1047,
+       0.1703
+      ]
+     },
+     "either": {
+      "est": 0.7641,
+      "ci95": [
+       0.7,
+       0.8234
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0281,
+      "ci95": [
+       0.0125,
+       0.0469
+      ]
+     }
+    }
+   },
+   "degenerate_resamples": {
+    "G": 0,
+    "C": 0,
+    "L": 0
+   },
+   "check_registered_primary_accuracy_G_minus_C": {
+    "est": 0.0141,
+    "ci95": [
+     -0.0297,
+     0.0578
+    ]
+   }
+  },
+  "luna_planted": {
+   "boards": 192,
+   "tasks": 64,
+   "boards_per_task": [
+    3
+   ],
+   "arms": {
+    "G": {
+     "accuracy": {
+      "est": 0.75,
+      "ci95": [
+       0.6615,
+       0.8333
+      ]
+     },
+     "concentration": {
+      "est": 0.6667,
+      "ci95": [
+       0.5397,
+       0.7802
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.5,
+      "ci95": [
+       0.3095,
+       0.6704
+      ]
+     },
+     "all_solved": {
+      "est": 0.6094,
+      "ci95": [
+       0.4844,
+       0.7188
+      ]
+     },
+     "never_solved": {
+      "est": 0.1094,
+      "ci95": [
+       0.0469,
+       0.1875
+      ]
+     },
+     "within": {
+      "est": 0.0625,
+      "ci95": [
+       0.0382,
+       0.0868
+      ]
+     }
+    },
+    "C": {
+     "accuracy": {
+      "est": 0.8073,
+      "ci95": [
+       0.7448,
+       0.8646
+      ]
+     },
+     "concentration": {
+      "est": 0.3751,
+      "ci95": [
+       0.2689,
+       0.4871
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.0626,
+      "ci95": [
+       -0.0967,
+       0.2306
+      ]
+     },
+     "all_solved": {
+      "est": 0.5469,
+      "ci95": [
+       0.4219,
+       0.6719
+      ]
+     },
+     "never_solved": {
+      "est": 0.0156,
+      "ci95": [
+       0.0,
+       0.0469
+      ]
+     },
+     "within": {
+      "est": 0.0972,
+      "ci95": [
+       0.0694,
+       0.125
+      ]
+     }
+    },
+    "L": {
+     "accuracy": {
+      "est": 0.6562,
+      "ci95": [
+       0.5729,
+       0.7344
+      ]
+     },
+     "concentration": {
+      "est": 0.4921,
+      "ci95": [
+       0.3705,
+       0.6038
+      ]
+     },
+     "concentration_corrected": {
+      "est": 0.2381,
+      "ci95": [
+       0.0557,
+       0.4058
+      ]
+     },
+     "all_solved": {
+      "est": 0.375,
+      "ci95": [
+       0.25,
+       0.5
+      ]
+     },
+     "never_solved": {
+      "est": 0.1094,
+      "ci95": [
+       0.0469,
+       0.1875
+      ]
+     },
+     "within": {
+      "est": 0.1146,
+      "ci95": [
+       0.0868,
+       0.1424
+      ]
+     }
+    }
+   },
+   "arm_counts": {
+    "G": {
+     "tasks_all_solved": 39,
+     "tasks_never_solved": 7
+    },
+    "C": {
+     "tasks_all_solved": 35,
+     "tasks_never_solved": 1
+    },
+    "L": {
+     "tasks_all_solved": 24,
+     "tasks_never_solved": 7
+    }
+   },
+   "differences": {
+    "G-C": {
+     "accuracy": {
+      "est": -0.0573,
+      "ci95": [
+       -0.1354,
+       0.0156
+      ],
+      "side": "spans 0"
+     },
+     "concentration": {
+      "est": 0.2916,
+      "ci95": [
+       0.1485,
+       0.4343
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.4374,
+      "ci95": [
+       0.2228,
+       0.6514
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.0625,
+      "ci95": [
+       -0.0625,
+       0.1875
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": 0.0938,
+      "ci95": [
+       0.0312,
+       0.1719
+      ],
+      "side": "above 0"
+     },
+     "within": {
+      "est": -0.0347,
+      "ci95": [
+       -0.0694,
+       -0.0035
+      ],
+      "side": "below 0"
+     }
+    },
+    "G-L": {
+     "accuracy": {
+      "est": 0.0938,
+      "ci95": [
+       0.026,
+       0.1615
+      ],
+      "side": "above 0"
+     },
+     "concentration": {
+      "est": 0.1746,
+      "ci95": [
+       0.0493,
+       0.3051
+      ],
+      "side": "above 0"
+     },
+     "concentration_corrected": {
+      "est": 0.2619,
+      "ci95": [
+       0.074,
+       0.4577
+      ],
+      "side": "above 0"
+     },
+     "all_solved": {
+      "est": 0.2344,
+      "ci95": [
+       0.1094,
+       0.375
+      ],
+      "side": "above 0"
+     },
+     "never_solved": {
+      "est": 0.0,
+      "ci95": [
+       -0.0625,
+       0.0625
+      ],
+      "side": "spans 0"
+     },
+     "within": {
+      "est": -0.0521,
+      "ci95": [
+       -0.0833,
+       -0.0208
+      ],
+      "side": "below 0"
+     }
+    },
+    "C-L": {
+     "accuracy": {
+      "est": 0.151,
+      "ci95": [
+       0.0677,
+       0.2396
+      ],
+      "side": "above 0"
+     },
+     "concentration": {
+      "est": -0.117,
+      "ci95": [
+       -0.2694,
+       0.0327
+      ],
+      "side": "spans 0"
+     },
+     "concentration_corrected": {
+      "est": -0.1755,
+      "ci95": [
+       -0.404,
+       0.049
+      ],
+      "side": "spans 0"
+     },
+     "all_solved": {
+      "est": 0.1719,
+      "ci95": [
+       0.0,
+       0.3438
+      ],
+      "side": "spans 0"
+     },
+     "never_solved": {
+      "est": -0.0938,
+      "ci95": [
+       -0.1719,
+       -0.0312
+      ],
+      "side": "below 0"
+     },
+     "within": {
+      "est": -0.0174,
+      "ci95": [
+       -0.059,
+       0.0243
+      ],
+      "side": "spans 0"
+     }
+    }
+   },
+   "complementarity": {
+    "G,C": {
+     "boards": {
+      "both": 127,
+      "G_only": 17,
+      "C_only": 28,
+      "neither": 20
+     },
+     "a_only_share": {
+      "est": 0.0885,
+      "ci95": [
+       0.0521,
+       0.1302
+      ]
+     },
+     "b_only_share": {
+      "est": 0.1458,
+      "ci95": [
+       0.0938,
+       0.2031
+      ]
+     },
+     "either": {
+      "est": 0.8958,
+      "ci95": [
+       0.8385,
+       0.9427
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0885,
+      "ci95": [
+       0.0521,
+       0.125
+      ]
+     }
+    },
+    "G,L": {
+     "boards": {
+      "both": 117,
+      "G_only": 27,
+      "L_only": 9,
+      "neither": 39
+     },
+     "a_only_share": {
+      "est": 0.1406,
+      "ci95": [
+       0.0885,
+       0.1979
+      ]
+     },
+     "b_only_share": {
+      "est": 0.0469,
+      "ci95": [
+       0.0208,
+       0.0833
+      ]
+     },
+     "either": {
+      "est": 0.7969,
+      "ci95": [
+       0.7135,
+       0.875
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0469,
+      "ci95": [
+       0.0208,
+       0.0833
+      ]
+     }
+    },
+    "T1,C": {
+     "boards": {
+      "both": 129,
+      "T1_only": 1,
+      "C_only": 26,
+      "neither": 36
+     },
+     "a_only_share": {
+      "est": 0.0052,
+      "ci95": [
+       0.0,
+       0.0156
+      ]
+     },
+     "b_only_share": {
+      "est": 0.1354,
+      "ci95": [
+       0.0885,
+       0.1875
+      ]
+     },
+     "either": {
+      "est": 0.8125,
+      "ci95": [
+       0.75,
+       0.8698
+      ]
+     },
+     "oracle_gain": {
+      "est": 0.0052,
+      "ci95": [
+       0.0,
+       0.0156
+      ]
+     }
+    }
+   },
+   "degenerate_resamples": {
+    "G": 0,
+    "C": 0,
+    "L": 0
+   },
+   "check_registered_primary_accuracy_G_minus_C": {
+    "est": -0.0573,
+    "ci95": [
+     -0.1354,
+     0.0156
+    ]
+   }
+  }
+ },
+ "primary_reading": {
+  "sides": {
+   "luna_natural": "above 0",
+   "haiku_natural": "spans 0"
+  },
+  "reading": "mixed, reported model by model"
+ },
+ "prediction_G_more_concentrated_than_L": "held (G - L concentration interval above 0 on both natural sets)"
+}

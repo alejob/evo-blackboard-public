@@ -1,0 +1,67 @@
+# Single-replicate template used by graph_coloring_topology_study.toml.
+# The study runner replaces every scientific seed and output_dir per replicate.
+experiment_type = "graph_coloring_evolution"
+seed = 41001
+output_dir = "runs/graph_coloring_topology_study/template"
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 41001
+evolution_count = 16
+held_out_count = 30
+
+[benchmark.graph_generator]
+version = "planted_k_color_v2"
+min_nodes = 18
+max_nodes = 28
+color_count = 3
+cross_color_edge_probability = 0.42
+ensure_chromatic_clique = true
+problem_token_budget = 8192
+problem_max_steps = 3
+
+[worker]
+backend = "api"
+model_tag = "google/gemma-3-4b-it"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 4
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+timeout = 180
+num_predict = 512
+api_key_env = "OPENROUTER_API_KEY"
+seed = 41001
+
+[ga]
+population_size = 6
+generations = 6
+max_generations = 6
+early_stopping_enabled = false
+convergence_patience_generations = 3
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "rank_survivor"
+min_nodes = 4
+max_nodes = 4
+fixed_node_count = true
+edge_probability = 0.35
+seed = 41001
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 8192
+transitive_visibility = true
+budget_prompt_estimator = "conservative_bytes_v1"
+# These two limits are independent. Set either to 1 to disable that layer.
+# worker.concurrency_limit above remains the experiment-wide outbound-call cap.
+genome_concurrency_limit = 4
+worker_concurrency_limit = 4
+seed = 41001
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 8192
+comparable = true
+matching_strategy = "equal_predeclared_ceiling"
+seed = 41001

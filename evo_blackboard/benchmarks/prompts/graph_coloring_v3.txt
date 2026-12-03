@@ -1,0 +1,22 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Objective:
+Find a complete valid coloring of the graph. Assign an allowed color to every listed node so that every edge connects two nodes with different colors. This is a feasibility task; you do not need to minimize the number of colors.
+
+Rules:
+1. Assign exactly one integer color to every node listed under Nodes.
+2. Each assigned color must be in the inclusive range 0 through {max_color}.
+3. For every edge [u,v] listed under Edges, the color assigned to u must be different from the color assigned to v.
+4. An assignment is invalid if any listed node is missing, any unlisted node is added, any color is outside the allowed range, or any edge has equal colors at both endpoints.
+5. Treat visible blackboard records according to their labels. Unverified proposals may be checked, corrected, or improved, but must not be assumed correct.
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Visible labeled blackboard records: {visible_records}
+
+Required output:
+Return only strict JSON with one top-level key named "colors". Its value must be an object that maps every node alias listed under Nodes to one allowed integer color. Include all listed aliases exactly once and no other aliases. Do not include prose, Markdown, or a partial example.

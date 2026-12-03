@@ -1,0 +1,81 @@
+{
+ "model": "openai/gpt-6-luna",
+ "agents": 50,
+ "extra_voters": 50,
+ "arms": {
+  "half_all": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   25,
+   25,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   25,
+   25,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   40,
+   10,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 117,
+ "calls": 30420,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "accuracy": {
+  "voting": 1.0,
+  "half_all": 1.0,
+  "half_all|everyone": 1.0,
+  "half_two": 1.0,
+  "half_all_verify": 1.0,
+  "half_all_prc": 1.0,
+  "half_all_prc|everyone": 1.0,
+  "eighty_all": 1.0,
+  "eighty_all|everyone": 1.0,
+  "no_peer": 1.0,
+  "blind_grid": 1.0,
+  "solo_rate": 0.779,
+  "voting@50": 1.0,
+  "voting@55": 1.0,
+  "voting@60": 1.0,
+  "voting@65": 1.0,
+  "voting@70": 1.0,
+  "voting@75": 1.0,
+  "voting@80": 1.0,
+  "voting@85": 1.0,
+  "voting@90": 1.0,
+  "voting@95": 1.0,
+  "voting@100": 1.0
+ },
+ "cost_usd_incl_length_outs": 48.27
+}

@@ -1,0 +1,9 @@
+{
+  "artifact_root": "/home/tperezacle/a39_gemma_confirmation_20261025_v1",
+  "inference_calls": 0,
+  "manifest_sha256": "afe6ece9ebc0132befbac573ae3de7484f4b834d6903b8c2dbb1f29b5325e7f2",
+  "offline_tests": "36 passed; cgroup index remapping regression included",
+  "resume": "repeat run.sbatch with --resume only after audit; never auto-requeue beyond cutoff",
+  "source_host": "cerberos",
+  "weights_verified": true
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 2026091701,
+  "source": "docs/task071_data/split_seed20260909.json; validation is a seeded sample of six former evolution tasks; historical final IDs unchanged",
+  "evolution": [
+    "2037f2c7_00",
+    "21f83797_00",
+    "55783887_00",
+    "692cd3b6_00",
+    "8dae5dfc_00",
+    "ac2e8ecf_00",
+    "b7fb29bc_00",
+    "bf32578f_00",
+    "c6e1b8da_00",
+    "e619ca6e_00",
+    "f4081712_00",
+    "fd4b2b02_00"
+  ],
+  "validation": [
+    "626c0bcc_00",
+    "7e02026e_00",
+    "8ba14f53_00",
+    "92e50de0_00",
+    "bd14c3bf_00",
+    "dc2e9a9d_00"
+  ],
+  "final": [
+    "12eac192_00",
+    "15113be4_00",
+    "351d6448_00",
+    "42a15761_00",
+    "456873bc_00",
+    "5207a7b5_00",
+    "639f5a19_00",
+    "84f2aca1_00",
+    "9b2a60aa_00",
+    "a8610ef7_00",
+    "ce8d95cc_00",
+    "d47aa2ff_00",
+    "d5c634a2_00",
+    "f21745ec_00",
+    "ff72ca3e_00"
+  ]
+}

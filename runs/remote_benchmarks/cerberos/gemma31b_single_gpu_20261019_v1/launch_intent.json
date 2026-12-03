@@ -1,0 +1,11 @@
+{
+  "authorization": "user requested single-GPU concurrency benchmark 2026-10-19",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1/run.sbatch"
+  ],
+  "manifest_sha256": "069ee1d7e1092e11dd26137045bf9715cc7f1092a9e72fc55222c9bfad196b3b",
+  "remote_synthetic_tests": 5,
+  "unix_seconds": 1792446885.305703
+}

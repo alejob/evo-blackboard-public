@@ -1,0 +1,4 @@
+Use the PRIMARY_PARENT as the sole move base. Use the optional ALTERNATIVE
+only to identify a different promising region of the coloring. Prefer one
+legal recoloring; expand only when the deterministic search stage permits it.
+Return only the exact minimal JSON selected by the current proposal mode.

@@ -1,0 +1,54 @@
+{
+ "note": "A25 follow-on scoping (offline, no calls): the power of a natural evolution test of the devil's advocate, replayed from",
+ "task": {
+  "T_null_95": -0.0516,
+  "power_bank": 1.0,
+  "power_half": 0.855,
+  "mean_primary": {
+   "bank": 0.2,
+   "half": 0.039
+  },
+  "mean_S": {
+   "null/trap": 0.536,
+   "null/reliable": 0.742,
+   "bank/trap": 0.883,
+   "bank/reliable": 0.681,
+   "half/trap": 0.755,
+   "half/reliable": 0.718
+  }
+ },
+ "stratum": {
+  "T_null_95": -0.0575,
+  "power_bank": 1.0,
+  "power_half": 0.916,
+  "mean_primary": {
+   "bank": 0.22,
+   "half": 0.057
+  },
+  "mean_S": {
+   "null/trap": 0.539,
+   "null/reliable": 0.753,
+   "bank/trap": 0.897,
+   "bank/reliable": 0.676,
+   "half/trap": 0.777,
+   "half/reliable": 0.721
+  }
+ },
+ "stratum_random_tie_side": {
+  "T_null_95": 0.1865,
+  "power_bank": 0.997,
+  "power_half": 0.793,
+  "mean_primary": {
+   "bank": 0.423,
+   "half": 0.264
+  },
+  "mean_S": {
+   "null/trap": 0.503,
+   "null/reliable": 0.5,
+   "bank/trap": 0.876,
+   "bank/reliable": 0.454,
+   "half/trap": 0.739,
+   "half/reliable": 0.472
+  }
+ }
+}

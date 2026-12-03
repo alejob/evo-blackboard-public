@@ -1,0 +1,80 @@
+# Zopi eight-GPU pilot: same quality-then-efficiency protocol as the Medusa
+# pilot, isolated as a distinct provider/serving condition. The local proxy
+# exposes eight GPU-pinned Ollama backends with 32 active requests per GPU.
+experiment_type = "graph_coloring_evolution"
+seed = 310001
+output_dir = "runs/graph_coloring_topology_quality_then_efficiency_ollama_zopi_8gpu_32parallel/template"
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 310001
+evolution_count = 16
+held_out_count = 30
+
+[benchmark.graph_generator]
+version = "planted_k_color_v2"
+min_nodes = 18
+max_nodes = 28
+color_count = 3
+cross_color_edge_probability = 0.42
+ensure_chromatic_clique = true
+problem_token_budget = 100000
+problem_max_steps = 3
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 256
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 180
+num_predict = 512
+seed = 310001
+
+[ga]
+population_size = 6
+generations = 10
+max_generations = 10
+early_stopping_enabled = false
+convergence_patience_generations = 3
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "rank_survivor"
+min_nodes = 10
+max_nodes = 10
+fixed_node_count = true
+edge_probability = 0.35
+seed = 310001
+
+[ga.quality_efficiency_objective]
+version = "quality_then_efficiency_v1"
+capability_exact_success_threshold = 0.5
+capability_minimum_semantic_score = 0.60
+capability_lower_tail_semantic_score = 0.65
+capability_mean_semantic_score = 0.75
+capability_confirmation_generations = 2
+capability_confirmation_mode = "same_evolution_suite_stability_v1"
+exact_success_retention_tolerance = 0.0
+semantic_quality_resolution = 0.01
+semantic_quality_retention_tolerance = 0.0
+lower_tail_fraction = 0.25
+max_parse_failure_rate = 0.25
+max_false_positive_rate = 0.0
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 100000
+transitive_visibility = true
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 6
+worker_concurrency_limit = 10
+seed = 310001
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 100000
+comparable = true
+matching_strategy = "equal_predeclared_ceiling"
+seed = 310001

@@ -1,0 +1,4 @@
+Coordinate only through the typed coordination fields and visible blackboard
+records. Treat every non-certified coloring and every coordination intent as
+fallible. Select actions yourself under the configured V11 arm; never claim
+that a coloring is correct unless deterministic verification certifies it.

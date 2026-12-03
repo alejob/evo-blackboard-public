@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evo-blackboard"
+version = "0.1.0"
+description = "Division of labor and cultural selection in groups of fixed LLM agents (Pin Factory paper code)."
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.0",
+  "PyYAML>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/alejob/evo-blackboard-public"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+analysis = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "evo_blackboard/tests"]
+markers = [
+  "live_api: tests that call a live remote model API and require credentials",
+  "live_ollama: tests that call a live local Ollama provider and require a local model",
+]
+
+[tool.setuptools.package-data]
+"evo_blackboard" = [
+  "configs/*.toml",
+  "configs/board_rules/*.toml",
+  "configs/board_rules/*.json",
+  "configs/cooperation/*.toml",
+  "configs/token_confirmation/*.toml",
+  "configs/token_confirmation/*.json",
+  "configs/diagnostics/*.toml",
+  "configs/prompts/*.txt",
+  "configs/studies/*.toml",
+]
+"evo_blackboard.agents" = ["prompts/*.txt", "prompts/board_rules_v*.json", "prompts/arc_token_confirmation_v*.json"]
+"evo_blackboard.benchmarks" = ["prompts/*.txt"]
+
+[tool.setuptools.packages.find]
+include = ["evo_blackboard*"]
+exclude = ["runs*", "docs*", "scripts*"]

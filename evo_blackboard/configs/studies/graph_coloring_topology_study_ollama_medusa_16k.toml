@@ -1,0 +1,14 @@
+study_id = "gc_topology_vs_solo_ollama_medusa_7gpu_16k_v1"
+provider_condition_id = "ollama.gemma3-4b.medusa-7xrtx2070s.2parallel.budget16384.v1"
+design_tier = "confirmatory"
+experiment_config = "../graph_coloring_topology_experiment_ollama_medusa_16k.toml"
+output_dir = "runs/gc_topology_vs_solo_ollama_medusa_7gpu_16k_v1"
+replicate_seeds = [81001, 82001, 83001, 84001, 85001, 86001, 87001, 88001, 89001, 90001]
+
+[analysis]
+primary_endpoint = "paired_exact_verified_accuracy_difference"
+confidence_level = 0.95
+bootstrap_samples = 10000
+bootstrap_seed = 390210
+minimum_meaningful_accuracy_difference = 0.05
+decision_rule = "ci_lower_above_zero_and_point_estimate_meets_minimum_effect"

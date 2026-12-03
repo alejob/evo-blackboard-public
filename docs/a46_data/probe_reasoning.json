@@ -1,0 +1,186 @@
+{
+ "luna": {
+  "turn1_usage": {
+   "prompt_tokens": 36,
+   "completion_tokens": 746,
+   "total_tokens": 782,
+   "cost": 0.0001883,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0001883,
+    "upstream_inference_prompt_cost": 1.8e-06,
+    "upstream_inference_completions_cost": 0.0001865
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 739,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "message_keys": [
+   "content",
+   "reasoning",
+   "reasoning_details",
+   "refusal",
+   "role"
+  ],
+  "reasoning_text_chars": 0,
+  "reasoning_details": [
+   {
+    "type": "reasoning.encrypted",
+    "format": "openai-responses-v1",
+    "keys": [
+     "data",
+     "format",
+     "id",
+     "index",
+     "type"
+    ],
+    "chars": 6167
+   },
+   {
+    "type": "reasoning.encrypted",
+    "format": "openai-responses-v1",
+    "keys": [
+     "data",
+     "format",
+     "id",
+     "index",
+     "type"
+    ],
+    "chars": 3435
+   }
+  ],
+  "visible_only": {
+   "usage": null
+  },
+  "with_reasoning_details": {
+   "usage": {
+    "prompt_tokens": 802,
+    "completion_tokens": 77,
+    "total_tokens": 879,
+    "cost": 5.935e-05,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 5.935e-05,
+     "upstream_inference_prompt_cost": 4.01e-05,
+     "upstream_inference_completions_cost": 1.925e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 70,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ },
+ "haiku": {
+  "turn1_usage": {
+   "prompt_tokens": 48,
+   "completion_tokens": 705,
+   "total_tokens": 753,
+   "cost": 0.0003573,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.0003573,
+    "upstream_inference_prompt_cost": 4.8e-06,
+    "upstream_inference_completions_cost": 0.0003525
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 700,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  },
+  "message_keys": [
+   "content",
+   "reasoning",
+   "reasoning_details",
+   "refusal",
+   "role"
+  ],
+  "reasoning_text_chars": 651,
+  "reasoning_details": [
+   {
+    "type": "reasoning.text",
+    "format": "anthropic-claude-v1",
+    "keys": [
+     "format",
+     "index",
+     "signature",
+     "text",
+     "type"
+    ],
+    "chars": 3234
+   }
+  ],
+  "visible_only": {
+   "usage": {
+    "prompt_tokens": 75,
+    "completion_tokens": 494,
+    "total_tokens": 569,
+    "cost": 0.0002545,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0002545,
+     "upstream_inference_prompt_cost": 7.5e-06,
+     "upstream_inference_completions_cost": 0.000247
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 489,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  },
+  "with_reasoning_details": {
+   "usage": {
+    "prompt_tokens": 777,
+    "completion_tokens": 429,
+    "total_tokens": 1206,
+    "cost": 0.0002922,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0002922,
+     "upstream_inference_prompt_cost": 7.77e-05,
+     "upstream_inference_completions_cost": 0.0002145
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 426,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   }
+  }
+ }
+}

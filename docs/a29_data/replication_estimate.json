@@ -1,0 +1,36 @@
+{
+ "basis": "Luna 6 stage tokens (docs/a20_data/projection.json luna_stages) x Haiku 5.5 ratios on the 40 screen tasks (input 1.088, output 1.431) at $0.10/$0.50; pin-factory experiments from reported Luna list costs x 1.33; batch = half",
+ "rows_usd": {
+  "10_25_agents": {
+   "luna": 1003.6,
+   "haiku_list": 1353.0,
+   "haiku_batch": 676.4
+  },
+  "50_agents": {
+   "luna": 1799.3,
+   "haiku_list": 2374.0,
+   "haiku_batch": 1187.0
+  },
+  "pin_factory_A17_A28": {
+   "luna": 1147.0,
+   "haiku_list": 1525.2,
+   "haiku_batch": 762.6
+  },
+  "advocate_line": {
+   "luna": 819.9,
+   "haiku_list": 1090.2,
+   "haiku_batch": 545.1
+  },
+  "everything": {
+   "luna": 3949.9,
+   "haiku_list": 5252.2,
+   "haiku_batch": 2626.1
+  }
+ },
+ "batch_probe": {
+  "requests": 4,
+  "minutes": 6.5,
+  "billed_usd": 0.00702825,
+  "list_usd": 0.0140565
+ }
+}

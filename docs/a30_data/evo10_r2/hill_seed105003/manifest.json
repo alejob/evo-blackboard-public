@@ -1,0 +1,41 @@
+{
+  "protocol_version": "group_structure_a3_v1",
+  "mode": "live",
+  "model": "anthropic/claude-haiku-5.5",
+  "effort": "medium",
+  "budget_calls": 10,
+  "population": 12,
+  "generations": 8,
+  "reps_per_task": 2,
+  "tasks": [
+    "1ae2feb7_00",
+    "247ef758_00",
+    "71e489b6_00",
+    "7ed72f31_00",
+    "8f215267_00",
+    "b99e7126_00",
+    "db695cfb_00"
+  ],
+  "replicate_seed": 105003,
+  "arms": [
+    "selection",
+    "random_parents"
+  ],
+  "fitness": "pooled accuracy over all evaluations of the genotype in the arm; no token penalty",
+  "initial": "voters",
+  "ranking": "current_generation",
+  "data_root": "data/arc_agi_2",
+  "temperature": 1.0,
+  "extra_body": {
+    "top_p": null,
+    "seed": null
+  },
+  "batch": {
+    "provider": "anthropic",
+    "max_requests": 1000,
+    "ledger": "runs/a30/evo10_r2/hill_seed105003/batch_ledger.jsonl",
+    "cache": "runs/a30/evo10_r2/hill_seed105003/cache",
+    "sync_below": 200
+  },
+  "defer_waves": true
+}

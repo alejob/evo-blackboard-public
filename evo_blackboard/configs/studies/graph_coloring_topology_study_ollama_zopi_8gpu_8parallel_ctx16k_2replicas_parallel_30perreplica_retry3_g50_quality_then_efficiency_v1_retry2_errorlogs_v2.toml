@@ -1,0 +1,18 @@
+# Locked full-study retry after the first two-replica attempt was stopped.
+# Provider/model/prompts/decoding/workload/seeds remain unchanged. The only
+# implementation delta is sanitized exception-message and traceback logging.
+study_id = "gc_topology_quality_then_efficiency_ollama_zopi_8gpu_8parallel_ctx16k_2replicas_parallel_30perreplica_retry3_100k_prompt_v3_n10_g50_pilot_retry2_errorlogs_v2"
+provider_condition_id = "ollama.gemma3-4b.zopi-8xrtxpro6000-blackwell.8parallel-per-gpu.64pool-cap.2replicas-parallel.30per-replica.60study-cap.ctx16384.retry3-backoff1s.budget100000.graph-prompt-v3.fixed-n10.g50.quality-then-efficiency-v1"
+design_tier = "pilot"
+experiment_config = "../graph_coloring_topology_experiment_ollama_zopi_8gpu_8parallel_ctx16k_30perreplica_retry3_g50_quality_then_efficiency_v1.toml"
+output_dir = "runs/gc_topology_quality_then_efficiency_ollama_zopi_8gpu_8parallel_ctx16k_2replicas_parallel_30perreplica_retry3_100k_prompt_v3_n10_g50_pilot_retry2_errorlogs_v2"
+replicate_seeds = [510001, 520001]
+replicate_concurrency_limit = 2
+
+[analysis]
+primary_endpoint = "paired_exact_verified_accuracy_difference"
+confidence_level = 0.95
+bootstrap_samples = 10000
+bootstrap_seed = 990410
+minimum_meaningful_accuracy_difference = 0.05
+decision_rule = "ci_lower_above_zero_and_point_estimate_meets_minimum_effect"

@@ -1,0 +1,82 @@
+{
+ "model_set": "luna",
+ "model": "openai/gpt-6-luna",
+ "cell": "HILL-12, ARC-AGI-1 (A10, A11)",
+ "effort": "medium",
+ "max_tokens": 32768,
+ "salt": "a48",
+ "mode": "live",
+ "provider_routing": {
+  "order": [
+   "openai"
+  ],
+  "allow_fallbacks": false
+ },
+ "price_per_million": [
+  0.1,
+  0.5
+ ],
+ "pools_planned": 120,
+ "pools_run": 120,
+ "pools_skipped": 0,
+ "why_stopped": null,
+ "pool_concurrency": 8,
+ "calls_final": 2760,
+ "failed_after_retry": 0,
+ "attempts": 2760,
+ "attempts_failed": 0,
+ "api_attempts_over_1": 0,
+ "spend_reported_usd": 6.900431,
+ "spend_estimated_usd_unpriced": 0,
+ "spend_by_arm_usd": {
+  "solver": 3.231378,
+  "deliberator": 1.981547,
+  "conversation": 1.687505
+ },
+ "providers": {
+  "solver": {
+   "OpenAI": 1200
+  },
+  "deliberator": {
+   "OpenAI": 600
+  },
+  "conversation": {
+   "OpenAI": 960
+  }
+ },
+ "service_tiers": {
+  "solver": {
+   "default": 1200
+  },
+  "deliberator": {
+   "default": 600
+  },
+  "conversation": {
+   "default": 960
+  }
+ },
+ "accuracy": {
+  "v_correct": 0.4,
+  "b_correct": 0.7167,
+  "c_correct": 0.55,
+  "s_correct": 0.225
+ },
+ "T_mean_s": {
+  "T_V": 66.39,
+  "T_B": 112.85,
+  "T_C": 180.21,
+  "T_S": 48.91,
+  "T_P": 61.77
+ },
+ "R_CB_point": 1.5968,
+ "R_BV_point": 1.6998,
+ "pools_without_answered_round": 0,
+ "c_stopped": {
+  "max_turns": 120
+ },
+ "c_rounds_discarded": 0,
+ "solver_dispatch_skew_max_s": 0.04566370928660035,
+ "c_offset_max_s": 0.045454458333551884,
+ "deliberator_start_after_proposers_max_s": 0.0109414579346776,
+ "elapsed_minutes": 46.72
+}

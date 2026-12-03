@@ -1,0 +1,402 @@
+{
+ "haiku": {
+  "natural": {
+   "boards": 447,
+   "split_boards": 290,
+   "tasks": 39,
+   "setting": "high",
+   "accuracy": {
+    "five": 0.7315,
+    "second": 0.7696,
+    "ten": 0.7494,
+    "chair": 0.7427,
+    "some_judge_right": 0.8971
+   },
+   "second_minus_five": {
+    "mean": 0.038,
+    "ci95": [
+     -0.0087,
+     0.0835
+    ],
+    "tasks_positive": 15,
+    "tasks_negative": 7
+   },
+   "second_minus_ten": {
+    "mean": 0.0201,
+    "ci95": [
+     -0.0317,
+     0.0713
+    ],
+    "tasks_positive": 15,
+    "tasks_negative": 8
+   },
+   "ten_minus_five": {
+    "mean": 0.0179,
+    "ci95": [
+     -0.0131,
+     0.0503
+    ],
+    "tasks_positive": 9,
+    "tasks_negative": 7
+   },
+   "chair_minus_five": {
+    "mean": 0.0112,
+    "ci95": [
+     -0.047,
+     0.0681
+    ],
+    "tasks_positive": 13,
+    "tasks_negative": 11
+   },
+   "gap_recovered": {
+    "second": 0.23,
+    "ten": 0.108,
+    "chair": 0.068
+   },
+   "split_only": {
+    "accuracy": {
+     "five": 0.6379,
+     "second": 0.6966,
+     "ten": 0.6655,
+     "chair": 0.6552
+    },
+    "second_minus_five": {
+     "mean": 0.0586,
+     "ci95": [
+      -0.0126,
+      0.127
+     ],
+     "tasks_positive": 15,
+     "tasks_negative": 7
+    },
+    "second_minus_ten": {
+     "mean": 0.031,
+     "ci95": [
+      -0.0484,
+      0.1087
+     ],
+     "tasks_positive": 15,
+     "tasks_negative": 8
+    },
+    "ten_minus_five": {
+     "mean": 0.0276,
+     "ci95": [
+      -0.0201,
+      0.0765
+     ],
+     "tasks_positive": 9,
+     "tasks_negative": 7
+    },
+    "chair_minus_five": {
+     "mean": 0.0172,
+     "ci95": [
+      -0.0714,
+      0.1044
+     ],
+     "tasks_positive": 13,
+     "tasks_negative": 11
+    }
+   },
+   "swaps_on_split_boards": {
+    "second": {
+     "rescues": 36,
+     "losses": 19
+    },
+    "ten": {
+     "rescues": 27,
+     "losses": 19
+    },
+    "chair": {
+     "rescues": 39,
+     "losses": 34
+    }
+   },
+   "second_round": {
+    "distinct_answers_first": 2.6655,
+    "distinct_answers_second": 1.8966,
+    "new_answers_per_board": 0.4966,
+    "vote_is_new_answer": 0.0345
+   },
+   "output_tokens_per_split_board": {
+    "second_round": {
+     "prompt": 47031.8966,
+     "completion": 64578.2931
+    },
+    "extra_judge": {
+     "prompt": 46840.6897,
+     "completion": 70435.6966
+    }
+   },
+   "failed_calls": {
+    "second_round": 0,
+    "extra_judge": 0
+   }
+  }
+ },
+ "luna": {
+  "natural": {
+   "boards": 565,
+   "split_boards": 366,
+   "tasks": 60,
+   "setting": "xhigh",
+   "accuracy": {
+    "five": 0.7575,
+    "second": 0.7841,
+    "ten": 0.7894,
+    "chair": 0.7204,
+    "some_judge_right": 0.8832
+   },
+   "second_minus_five": {
+    "mean": 0.0265,
+    "ci95": [
+     -0.0072,
+     0.0617
+    ],
+    "tasks_positive": 14,
+    "tasks_negative": 7
+   },
+   "second_minus_ten": {
+    "mean": -0.0053,
+    "ci95": [
+     -0.0394,
+     0.0286
+    ],
+    "tasks_positive": 14,
+    "tasks_negative": 15
+   },
+   "ten_minus_five": {
+    "mean": 0.0319,
+    "ci95": [
+     0.0071,
+     0.0587
+    ],
+    "tasks_positive": 16,
+    "tasks_negative": 6
+   },
+   "chair_minus_five": {
+    "mean": -0.0372,
+    "ci95": [
+     -0.078,
+     0.0018
+    ],
+    "tasks_positive": 13,
+    "tasks_negative": 18
+   },
+   "gap_recovered": {
+    "second": 0.212,
+    "ten": 0.254,
+    "chair": -0.295
+   },
+   "split_only": {
+    "accuracy": {
+     "five": 0.6749,
+     "second": 0.7158,
+     "ten": 0.724,
+     "chair": 0.6175
+    },
+    "second_minus_five": {
+     "mean": 0.041,
+     "ci95": [
+      -0.0116,
+      0.0928
+     ],
+     "tasks_positive": 14,
+     "tasks_negative": 7
+    },
+    "second_minus_ten": {
+     "mean": -0.0082,
+     "ci95": [
+      -0.0603,
+      0.0443
+     ],
+     "tasks_positive": 14,
+     "tasks_negative": 15
+    },
+    "ten_minus_five": {
+     "mean": 0.0492,
+     "ci95": [
+      0.0115,
+      0.0888
+     ],
+     "tasks_positive": 16,
+     "tasks_negative": 6
+    },
+    "chair_minus_five": {
+     "mean": -0.0574,
+     "ci95": [
+      -0.12,
+      0.0026
+     ],
+     "tasks_positive": 13,
+     "tasks_negative": 18
+    }
+   },
+   "swaps_on_split_boards": {
+    "second": {
+     "rescues": 41,
+     "losses": 26
+    },
+    "ten": {
+     "rescues": 32,
+     "losses": 14
+    },
+    "chair": {
+     "rescues": 40,
+     "losses": 61
+    }
+   },
+   "second_round": {
+    "distinct_answers_first": 2.765,
+    "distinct_answers_second": 2.0082,
+    "new_answers_per_board": 0.724,
+    "vote_is_new_answer": 0.0656
+   },
+   "output_tokens_per_split_board": {
+    "second_round": {
+     "prompt": 43188.2623,
+     "completion": 36650.1202
+    },
+    "extra_judge": {
+     "prompt": 43218.6393,
+     "completion": 49985.1967
+    }
+   },
+   "failed_calls": {
+    "second_round": 1,
+    "extra_judge": 4
+   }
+  },
+  "planted": {
+   "boards": 157,
+   "split_boards": 118,
+   "tasks": 56,
+   "setting": "xhigh",
+   "accuracy": {
+    "five": 0.7643,
+    "second": 0.8344,
+    "ten": 0.828,
+    "chair": 0.7452,
+    "some_judge_right": 0.9427
+   },
+   "second_minus_five": {
+    "mean": 0.0701,
+    "ci95": [
+     0.0067,
+     0.1313
+    ],
+    "tasks_positive": 12,
+    "tasks_negative": 3
+   },
+   "second_minus_ten": {
+    "mean": 0.0064,
+    "ci95": [
+     -0.0516,
+     0.0658
+    ],
+    "tasks_positive": 7,
+    "tasks_negative": 7
+   },
+   "ten_minus_five": {
+    "mean": 0.0637,
+    "ci95": [
+     0.0261,
+     0.1056
+    ],
+    "tasks_positive": 9,
+    "tasks_negative": 0
+   },
+   "chair_minus_five": {
+    "mean": -0.0191,
+    "ci95": [
+     -0.1,
+     0.057
+    ],
+    "tasks_positive": 10,
+    "tasks_negative": 12
+   },
+   "gap_recovered": {
+    "second": 0.393,
+    "ten": 0.357,
+    "chair": -0.107
+   },
+   "split_only": {
+    "accuracy": {
+     "five": 0.7034,
+     "second": 0.7966,
+     "ten": 0.7881,
+     "chair": 0.678
+    },
+    "second_minus_five": {
+     "mean": 0.0932,
+     "ci95": [
+      0.0159,
+      0.1736
+     ],
+     "tasks_positive": 12,
+     "tasks_negative": 3
+    },
+    "second_minus_ten": {
+     "mean": 0.0085,
+     "ci95": [
+      -0.0702,
+      0.088
+     ],
+     "tasks_positive": 7,
+     "tasks_negative": 7
+    },
+    "ten_minus_five": {
+     "mean": 0.0847,
+     "ci95": [
+      0.0357,
+      0.1393
+     ],
+     "tasks_positive": 9,
+     "tasks_negative": 0
+    },
+    "chair_minus_five": {
+     "mean": -0.0254,
+     "ci95": [
+      -0.1304,
+      0.0763
+     ],
+     "tasks_positive": 10,
+     "tasks_negative": 12
+    }
+   },
+   "swaps_on_split_boards": {
+    "second": {
+     "rescues": 17,
+     "losses": 6
+    },
+    "ten": {
+     "rescues": 11,
+     "losses": 1
+    },
+    "chair": {
+     "rescues": 14,
+     "losses": 17
+    }
+   },
+   "second_round": {
+    "distinct_answers_first": 2.5508,
+    "distinct_answers_second": 1.8898,
+    "new_answers_per_board": 0.6186,
+    "vote_is_new_answer": 0.0339
+   },
+   "output_tokens_per_split_board": {
+    "second_round": {
+     "prompt": 42510.5508,
+     "completion": 34258.0339
+    },
+    "extra_judge": {
+     "prompt": 42680.5508,
+     "completion": 47995.7966
+    }
+   },
+   "failed_calls": {
+    "second_round": 0,
+    "extra_judge": 0
+   }
+  }
+ }
+}

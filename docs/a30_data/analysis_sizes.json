@@ -1,0 +1,769 @@
+{
+ "note": "A30: premium at 25 agents minus premium at 10, same tasks",
+ "sizes": {
+  "arc1": {
+   "all": {
+    "tasks": 99,
+    "arms": {
+     "half_all": {
+      "premium_small": -0.0034,
+      "premium_large": 0.0303,
+      "change": [
+       0.0337,
+       -0.0034,
+       0.0741
+      ]
+     },
+     "half_two": {
+      "premium_small": -0.0034,
+      "premium_large": 0.0303,
+      "change": [
+       0.0337,
+       0.0,
+       0.0707
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0168,
+      "premium_large": 0.0202,
+      "change": [
+       0.0034,
+       -0.0337,
+       0.0404
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0168,
+      "premium_large": 0.0303,
+      "change": [
+       0.0135,
+       -0.0337,
+       0.0572
+      ]
+     },
+     "eighty_all": {
+      "premium_small": -0.0236,
+      "premium_large": -0.0034,
+      "change": [
+       0.0202,
+       -0.0202,
+       0.0606
+      ]
+     },
+     "no_peer": {
+      "premium_small": -0.0168,
+      "premium_large": 0.0101,
+      "change": [
+       0.0269,
+       -0.0236,
+       0.0808
+      ]
+     },
+     "blind_grid": {
+      "premium_small": -0.0269,
+      "premium_large": -0.0034,
+      "change": [
+       0.0236,
+       -0.0337,
+       0.0774
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": -0.0034,
+      "premium_large": 0.0202,
+      "change": [
+       0.0236,
+       -0.0101,
+       0.0572
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0034,
+      "premium_large": 0.0303,
+      "change": [
+       0.0269,
+       -0.0101,
+       0.0606
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0202,
+      "premium_large": 0.0168,
+      "change": [
+       -0.0034,
+       -0.0269,
+       0.0202
+      ]
+     }
+    }
+   },
+   "0 to 5%": {
+    "tasks": 21,
+    "arms": {
+     "half_all": {
+      "premium_small": 0.0,
+      "premium_large": 0.0476,
+      "change": [
+       0.0476,
+       0.0,
+       0.127
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0,
+      "premium_large": 0.0635,
+      "change": [
+       0.0635,
+       0.0159,
+       0.127
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0159,
+      "premium_large": 0.0794,
+      "change": [
+       0.0635,
+       0.0,
+       0.1429
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0,
+      "premium_large": 0.0476,
+      "change": [
+       0.0476,
+       0.0,
+       0.0952
+      ]
+     },
+     "eighty_all": {
+      "premium_small": 0.0,
+      "premium_large": 0.0317,
+      "change": [
+       0.0317,
+       0.0,
+       0.0794
+      ]
+     },
+     "no_peer": {
+      "premium_small": 0.0476,
+      "premium_large": 0.0317,
+      "change": [
+       -0.0159,
+       -0.0794,
+       0.0317
+      ]
+     },
+     "blind_grid": {
+      "premium_small": 0.0476,
+      "premium_large": 0.0317,
+      "change": [
+       -0.0159,
+       -0.0635,
+       0.0317
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": 0.0,
+      "premium_large": 0.0317,
+      "change": [
+       0.0317,
+       0.0,
+       0.0952
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0,
+      "premium_large": 0.0317,
+      "change": [
+       0.0317,
+       0.0,
+       0.0794
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0159,
+      "premium_large": 0.0159,
+      "change": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "5 to 50%": {
+    "tasks": 24,
+    "arms": {
+     "half_all": {
+      "premium_small": 0.0417,
+      "premium_large": 0.0833,
+      "change": [
+       0.0417,
+       -0.0694,
+       0.1667
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0139,
+      "premium_large": 0.0556,
+      "change": [
+       0.0417,
+       -0.0694,
+       0.1667
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0417,
+      "premium_large": 0.0417,
+      "change": [
+       0.0,
+       -0.125,
+       0.1389
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0833,
+      "premium_large": 0.0556,
+      "change": [
+       -0.0278,
+       -0.1944,
+       0.125
+      ]
+     },
+     "eighty_all": {
+      "premium_small": 0.0,
+      "premium_large": 0.0,
+      "change": [
+       0.0,
+       -0.125,
+       0.1389
+      ]
+     },
+     "no_peer": {
+      "premium_small": 0.0,
+      "premium_large": 0.0139,
+      "change": [
+       0.0139,
+       -0.1806,
+       0.2083
+      ]
+     },
+     "blind_grid": {
+      "premium_small": -0.0278,
+      "premium_large": 0.0556,
+      "change": [
+       0.0833,
+       -0.125,
+       0.2778
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": 0.0139,
+      "premium_large": 0.0556,
+      "change": [
+       0.0417,
+       -0.0694,
+       0.1528
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0278,
+      "premium_large": 0.0694,
+      "change": [
+       0.0417,
+       -0.0972,
+       0.1667
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0556,
+      "premium_large": 0.0417,
+      "change": [
+       -0.0139,
+       -0.0833,
+       0.0556
+      ]
+     }
+    }
+   },
+   "over 50%": {
+    "tasks": 54,
+    "arms": {
+     "half_all": {
+      "premium_small": -0.0247,
+      "premium_large": 0.0,
+      "change": [
+       0.0247,
+       -0.0123,
+       0.0679
+      ]
+     },
+     "half_two": {
+      "premium_small": -0.0123,
+      "premium_large": 0.0062,
+      "change": [
+       0.0185,
+       -0.0062,
+       0.0432
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0062,
+      "premium_large": -0.0123,
+      "change": [
+       -0.0185,
+       -0.0432,
+       0.0
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": -0.0062,
+      "premium_large": 0.0123,
+      "change": [
+       0.0185,
+       -0.0123,
+       0.0556
+      ]
+     },
+     "eighty_all": {
+      "premium_small": -0.0432,
+      "premium_large": -0.0185,
+      "change": [
+       0.0247,
+       -0.0185,
+       0.0679
+      ]
+     },
+     "no_peer": {
+      "premium_small": -0.0494,
+      "premium_large": 0.0,
+      "change": [
+       0.0494,
+       0.0123,
+       0.0926
+      ]
+     },
+     "blind_grid": {
+      "premium_small": -0.0556,
+      "premium_large": -0.0432,
+      "change": [
+       0.0123,
+       -0.0309,
+       0.0556
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": -0.0123,
+      "premium_large": 0.0,
+      "change": [
+       0.0123,
+       -0.0185,
+       0.0432
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": -0.0062,
+      "premium_large": 0.0123,
+      "change": [
+       0.0185,
+       -0.0062,
+       0.0494
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0062,
+      "premium_large": 0.0062,
+      "change": [
+       0.0,
+       -0.0247,
+       0.0247
+      ]
+     }
+    }
+   }
+  },
+  "arc2": {
+   "all": {
+    "tasks": 59,
+    "arms": {
+     "half_all": {
+      "premium_small": 0.0113,
+      "premium_large": 0.0,
+      "change": [
+       -0.0113,
+       -0.0678,
+       0.0508
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0169,
+      "premium_large": 0.0565,
+      "change": [
+       0.0395,
+       0.0056,
+       0.0791
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0508,
+      "premium_large": 0.0452,
+      "change": [
+       -0.0056,
+       -0.0565,
+       0.0452
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0339,
+      "premium_large": 0.0395,
+      "change": [
+       0.0056,
+       -0.0565,
+       0.0678
+      ]
+     },
+     "eighty_all": {
+      "premium_small": -0.0056,
+      "premium_large": -0.0056,
+      "change": [
+       0.0,
+       -0.0734,
+       0.0734
+      ]
+     },
+     "no_peer": {
+      "premium_small": -0.0113,
+      "premium_large": -0.0169,
+      "change": [
+       -0.0056,
+       -0.1017,
+       0.096
+      ]
+     },
+     "blind_grid": {
+      "premium_small": 0.0113,
+      "premium_large": 0.0056,
+      "change": [
+       -0.0056,
+       -0.0791,
+       0.0734
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": -0.0056,
+      "premium_large": 0.0056,
+      "change": [
+       0.0113,
+       -0.0508,
+       0.0791
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0395,
+      "premium_large": 0.0226,
+      "change": [
+       -0.0169,
+       -0.0734,
+       0.0452
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0,
+      "premium_large": 0.0113,
+      "change": [
+       0.0113,
+       -0.0395,
+       0.0621
+      ]
+     }
+    }
+   },
+   "0 to 5%": {
+    "tasks": 36,
+    "arms": {
+     "half_all": {
+      "premium_small": 0.0463,
+      "premium_large": -0.0093,
+      "change": [
+       -0.0556,
+       -0.1111,
+       -0.0093
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0093,
+      "premium_large": 0.0,
+      "change": [
+       -0.0093,
+       -0.0278,
+       0.0
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0556,
+      "premium_large": 0.0,
+      "change": [
+       -0.0556,
+       -0.1204,
+       -0.0093
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.037,
+      "premium_large": 0.0,
+      "change": [
+       -0.037,
+       -0.0926,
+       0.0093
+      ]
+     },
+     "eighty_all": {
+      "premium_small": 0.037,
+      "premium_large": 0.0278,
+      "change": [
+       -0.0093,
+       -0.0648,
+       0.037
+      ]
+     },
+     "no_peer": {
+      "premium_small": 0.0463,
+      "premium_large": -0.0278,
+      "change": [
+       -0.0741,
+       -0.1574,
+       -0.0093
+      ]
+     },
+     "blind_grid": {
+      "premium_small": 0.0463,
+      "premium_large": 0.0093,
+      "change": [
+       -0.037,
+       -0.1019,
+       0.0093
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": 0.0463,
+      "premium_large": -0.0185,
+      "change": [
+       -0.0648,
+       -0.1296,
+       -0.0185
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0463,
+      "premium_large": -0.0093,
+      "change": [
+       -0.0556,
+       -0.1111,
+       -0.0093
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0093,
+      "premium_large": 0.0,
+      "change": [
+       -0.0093,
+       -0.0278,
+       0.0
+      ]
+     }
+    }
+   },
+   "5 to 50%": {
+    "tasks": 15,
+    "arms": {
+     "half_all": {
+      "premium_small": -0.0222,
+      "premium_large": -0.0222,
+      "change": [
+       0.0,
+       -0.1111,
+       0.1111
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0444,
+      "premium_large": 0.2,
+      "change": [
+       0.1556,
+       0.0667,
+       0.2667
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0667,
+      "premium_large": 0.1333,
+      "change": [
+       0.0667,
+       -0.0444,
+       0.2
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0444,
+      "premium_large": 0.1111,
+      "change": [
+       0.0667,
+       -0.1333,
+       0.2444
+      ]
+     },
+     "eighty_all": {
+      "premium_small": -0.0667,
+      "premium_large": -0.1111,
+      "change": [
+       -0.0444,
+       -0.2889,
+       0.2
+      ]
+     },
+     "no_peer": {
+      "premium_small": -0.0667,
+      "premium_large": -0.0222,
+      "change": [
+       0.0444,
+       -0.2,
+       0.2444
+      ]
+     },
+     "blind_grid": {
+      "premium_small": 0.0,
+      "premium_large": -0.0222,
+      "change": [
+       -0.0222,
+       -0.2444,
+       0.2
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": -0.0889,
+      "premium_large": 0.0222,
+      "change": [
+       0.1111,
+       -0.0222,
+       0.2667
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0444,
+      "premium_large": 0.0667,
+      "change": [
+       0.0222,
+       -0.1556,
+       0.2
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": -0.0222,
+      "premium_large": 0.0,
+      "change": [
+       0.0222,
+       -0.1556,
+       0.1778
+      ]
+     }
+    }
+   },
+   "over 50%": {
+    "tasks": 8,
+    "arms": {
+     "half_all": {
+      "premium_small": -0.0833,
+      "premium_large": 0.0833,
+      "change": [
+       0.1667,
+       0.0,
+       0.4167
+      ]
+     },
+     "half_two": {
+      "premium_small": 0.0,
+      "premium_large": 0.0417,
+      "change": [
+       0.0417,
+       0.0,
+       0.125
+      ]
+     },
+     "half_all_verify": {
+      "premium_small": 0.0,
+      "premium_large": 0.0833,
+      "change": [
+       0.0833,
+       0.0,
+       0.25
+      ]
+     },
+     "half_all_prc": {
+      "premium_small": 0.0,
+      "premium_large": 0.0833,
+      "change": [
+       0.0833,
+       0.0,
+       0.25
+      ]
+     },
+     "eighty_all": {
+      "premium_small": -0.0833,
+      "premium_large": 0.0417,
+      "change": [
+       0.125,
+       -0.0833,
+       0.3333
+      ]
+     },
+     "no_peer": {
+      "premium_small": -0.1667,
+      "premium_large": 0.0417,
+      "change": [
+       0.2083,
+       -0.0833,
+       0.6667
+      ]
+     },
+     "blind_grid": {
+      "premium_small": -0.125,
+      "premium_large": 0.0417,
+      "change": [
+       0.1667,
+       0.0,
+       0.4167
+      ]
+     },
+     "half_all|everyone": {
+      "premium_small": -0.0833,
+      "premium_large": 0.0833,
+      "change": [
+       0.1667,
+       0.0,
+       0.4167
+      ]
+     },
+     "half_all_prc|everyone": {
+      "premium_small": 0.0,
+      "premium_large": 0.0833,
+      "change": [
+       0.0833,
+       0.0,
+       0.25
+      ]
+     },
+     "eighty_all|everyone": {
+      "premium_small": 0.0,
+      "premium_large": 0.0833,
+      "change": [
+       0.0833,
+       0.0,
+       0.25
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "test": "advocate",
+ "model_set": "luna",
+ "model": "openai/gpt-6-luna",
+ "mode": "live",
+ "seed": 142001,
+ "boards": 423,
+ "tasks": 69,
+ "calls": 4230,
+ "calls_by_role": {
+  "advocate": 423,
+  "decider": 1692,
+  "self_advocate": 2115
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_completion_by_role": {
+  "advocate": 2520,
+  "decider": 3209,
+  "self_advocate": 4238
+ },
+ "cost_usd_incl_length_outs": 5.5728,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "provider_json": "{\"order\":[\"openai/flex\"],\"allow_fallbacks\":false}",
+ "elapsed_minutes": 50.4
+}

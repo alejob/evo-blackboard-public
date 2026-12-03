@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-5.6-luna",
+ "pools": 30,
+ "calls": 660,
+ "expected": 660,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "parse_errors": 16,
+ "blind_worker_accuracy": 0.273,
+ "accuracy": {
+  "pure_sampling_10": 0.333,
+  "5+5_grid": 0.433,
+  "5+5_prc": 0.4,
+  "8+2_everyone_prc": 0.367
+ },
+ "cost_usd": 3.43
+}

@@ -1,0 +1,19 @@
+{
+ "note": "A27 (computed before any live call): the null threshold and power for the 24-seed primary, replayed from A25's",
+ "T_null_95": 0.1637,
+ "power_bank": 1.0,
+ "power_half": 0.908,
+ "mean_primary": {
+  "null": 0.0004,
+  "bank": 0.438,
+  "half": 0.2876
+ },
+ "mean_S": {
+  "null/Trap": 0.5,
+  "null/Reliable": 0.499,
+  "bank/Trap": 0.887,
+  "bank/Reliable": 0.447,
+  "half/Trap": 0.762,
+  "half/Reliable": 0.473
+ }
+}

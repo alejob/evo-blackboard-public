@@ -1,0 +1,72 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "agents": 10,
+ "extra_body_json": "{\"top_p\":null,\"seed\":null}",
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a30/smoke_curve/batch_ledger.jsonl\"}",
+ "temperature": 1.0,
+ "arms": {
+  "half_all": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   5,
+   5,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   5,
+   5,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   8,
+   2,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 2,
+ "calls": 84,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "accuracy": {
+  "voting": 1.0,
+  "half_all": 1.0,
+  "half_all|everyone": 1.0,
+  "half_two": 1.0,
+  "half_all_verify": 1.0,
+  "half_all_prc": 1.0,
+  "half_all_prc|everyone": 1.0,
+  "eighty_all": 1.0,
+  "eighty_all|everyone": 1.0,
+  "no_peer": 0.5,
+  "blind_grid": 1.0,
+  "solo_rate": 0.9
+ },
+ "cost_usd_incl_length_outs": 0.1
+}

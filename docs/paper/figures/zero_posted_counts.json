@@ -1,0 +1,18 @@
+{
+ "Luna 6 ARC-AGI-1": {
+  "pools_none_posted_right": 45,
+  "board_right": 7
+ },
+ "Luna 6 ARC-AGI-2": {
+  "pools_none_posted_right": 32,
+  "board_right": 8
+ },
+ "DeepSeek ARC-AGI-1": {
+  "pools_none_posted_right": 12,
+  "board_right": 0
+ },
+ "DeepSeek ARC-AGI-2": {
+  "pools_none_posted_right": 8,
+  "board_right": 0
+ }
+}

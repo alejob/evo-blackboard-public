@@ -1,0 +1,61 @@
+{
+ "seeds": 8,
+ "min_positive": 5,
+ "simulated_seeds": 4000,
+ "groups": 500,
+ "D": {
+  "threshold": 0.1473,
+  "null_mean": -0.0078,
+  "false_positive_rate": 0.048,
+  "power": {
+   "premium x1": {
+    "power": 0.47,
+    "mean": 0.1473
+   },
+   "premium x0.5": {
+    "power": 0.202,
+    "mean": 0.0695
+   }
+  }
+ },
+ "C": {
+  "threshold": 0.0115,
+  "null_mean": 0.0001,
+  "false_positive_rate": 0.048,
+  "power": {
+   "premium x1": {
+    "power": 0.608,
+    "mean": 0.0171
+   },
+   "premium x0.5": {
+    "power": 0.192,
+    "mean": 0.0039
+   }
+  }
+ },
+ "final_board_share_selection": {
+  "premium x1": {
+   "hill": 0.753,
+   "noreward": 0.487
+  },
+  "premium x0.5": {
+   "hill": 0.615,
+   "noreward": 0.487
+  }
+ },
+ "design": {
+  "source": "arc1",
+  "tasks_per_cell": 12,
+  "pools_per_task_per_generation": 1
+ },
+ "cells": {
+  "hill": {
+   "mean_voting": 0.378,
+   "mean_h_eb": 0.124
+  },
+  "noreward": {
+   "mean_voting": 0.506,
+   "mean_h_eb": -0.094
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "note": "EXPLORATORY (2026-09-29), chosen AFTER the post hoc run-level test (evidence_vs_adoption.py) came out null.",
+ "transitions": 87,
+ "rho": 0.671,
+ "p_within_run_perm": 0.0001,
+ "boards_led": {
+  "n": 37,
+  "mean_change": 0.239,
+  "share_rose": 0.89
+ },
+ "voters_led": {
+  "n": 39,
+  "mean_change": -0.06,
+  "share_rose": 0.23
+ },
+ "tied": {
+  "n": 11,
+  "mean_change": -0.045
+ },
+ "size_10": {
+  "n": 35,
+  "rho": 0.765,
+  "mean_change_after_boards_led": 0.278,
+  "mean_change_after_voters_led": -0.064
+ },
+ "size_25": {
+  "n": 35,
+  "rho": 0.35,
+  "mean_change_after_boards_led": 0.192,
+  "mean_change_after_voters_led": -0.079
+ },
+ "size_50": {
+  "n": 17,
+  "rho": 0.565,
+  "mean_change_after_boards_led": 0.181,
+  "mean_change_after_voters_led": 0.0
+ }
+}

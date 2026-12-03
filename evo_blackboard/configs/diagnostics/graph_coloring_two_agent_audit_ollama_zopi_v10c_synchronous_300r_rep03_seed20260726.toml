@@ -1,0 +1,59 @@
+experiment_type = "graph_coloring_two_agent_audit"
+seed = 20260726
+output_dir = "/home/tperezacle/evo_blackboard_zopi_quality_v1/runs/two_agent_graph_coloring_audit_zopi_v10c_synchronous_300r_rep03_seed20260726"
+input_prompt_file = "../prompts/two_agent_graph_coloring_input_v1.txt"
+worker_count = 2
+continue_after_verified = true
+context_policy = "global_best_valid_proposal_v10c_hybrid_escalation_v1"
+no_change_retry_limit = 2
+same_parent_stall_exhaustion_limit = 4
+terminate_on_stalled_parents = false
+restart_equal_conflict_min_hamming_distance = 5
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260726
+problem_count = 1
+partition = "held_out"
+
+[benchmark.graph_generator]
+version = "two_agent_audit_v1"
+min_nodes = 20
+max_nodes = 20
+color_count = 3
+cross_color_edge_probability = 0.28
+ensure_chromatic_clique = true
+problem_token_budget = 150000000
+problem_max_steps = 300
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 2
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 600
+num_predict = 2048
+num_ctx = 131072
+max_call_attempts = 3
+retry_backoff_seconds = 2.0
+structured_output_policy = "graph_coloring_v10c_hybrid_escalation_v1"
+seed = 20260726
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 300
+max_tokens = 150000000
+transitive_visibility = false
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 1
+worker_concurrency_limit = 2
+seed = 20260726
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 150000000
+comparable = true
+matching_strategy = "concrete_consumed_target"
+seed = 20260726

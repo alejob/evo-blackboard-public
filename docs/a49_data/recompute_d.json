@@ -1,0 +1,36 @@
+{
+ "luna": {
+  "pools": 100,
+  "board_acc": 0.5,
+  "c_at_T_B_acc": 0.43,
+  "pools_without_round_by_T_B": 0,
+  "recomputed": {
+   "D": 0.07,
+   "D_excluding_no_answer": 0.07,
+   "R_CB": 1.1186
+  },
+  "analysis": {
+   "D": 0.07,
+   "D_excluding_no_answer": 0.07,
+   "R_CB": 1.1186
+  },
+  "agree_to_4_decimals": true
+ },
+ "haiku": {
+  "pools": 64,
+  "board_acc": 0.625,
+  "c_at_T_B_acc": 0.4844,
+  "pools_without_round_by_T_B": 0,
+  "recomputed": {
+   "D": 0.1406,
+   "D_excluding_no_answer": 0.1406,
+   "R_CB": 0.9905
+  },
+  "analysis": {
+   "D": 0.1406,
+   "D_excluding_no_answer": 0.1406,
+   "R_CB": 0.9905
+  },
+  "agree_to_4_decimals": true
+ }
+}

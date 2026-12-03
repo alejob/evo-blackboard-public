@@ -1,0 +1,125 @@
+{
+ "note": "A23 extension analysis (registered with the extension in docs/exploratory_a23_advocate_evolution_2026-10-03.md,",
+ "E1_new_seeds": {
+  "seeds": [
+   123109,
+   123110,
+   123111,
+   123112,
+   123113,
+   123114,
+   123115,
+   123116
+  ],
+  "mean_D_Hi_minus_Lo": 0.0893,
+  "threshold": 0.2068,
+  "met": false,
+  "seeds_with_Hi_above_Lo": 5,
+  "Lo": {
+   "mean_D": -0.0045,
+   "D_seed_bootstrap_95": [
+    -0.128,
+    0.1414
+   ],
+   "late_selection_share": 0.284,
+   "late_control_share": 0.331,
+   "final_fixed": 1
+  },
+  "Hi": {
+   "mean_D": 0.0848,
+   "D_seed_bootstrap_95": [
+    -0.1071,
+    0.2589
+   ],
+   "late_selection_share": 0.456,
+   "late_control_share": 0.32,
+   "final_fixed": 4
+  },
+  "late_selection_Hi_above_Lo": 5,
+  "late_control_Hi_above_Lo": 4
+ },
+ "E2_all_seeds": {
+  "seeds": [
+   123101,
+   123102,
+   123103,
+   123104,
+   123105,
+   123106,
+   123107,
+   123108,
+   123109,
+   123110,
+   123111,
+   123112,
+   123113,
+   123114,
+   123115,
+   123116
+  ],
+  "mean_D_Hi_minus_Lo": 0.1198,
+  "threshold": 0.1429,
+  "met": false,
+  "seeds_with_Hi_above_Lo": 9,
+  "Lo": {
+   "mean_D": -0.0417,
+   "D_seed_bootstrap_95": [
+    -0.154,
+    0.0737
+   ],
+   "late_selection_share": 0.204,
+   "late_control_share": 0.315,
+   "final_fixed": 1
+  },
+  "Hi": {
+   "mean_D": 0.0781,
+   "D_seed_bootstrap_95": [
+    -0.029,
+    0.1778
+   ],
+   "late_selection_share": 0.469,
+   "late_control_share": 0.337,
+   "final_fixed": 7
+  },
+  "late_selection_Hi_above_Lo": 13,
+  "late_control_Hi_above_Lo": 9
+ },
+ "original_seeds": {
+  "seeds": [
+   123101,
+   123102,
+   123103,
+   123104,
+   123105,
+   123106,
+   123107,
+   123108
+  ],
+  "mean_D_Hi_minus_Lo": 0.1503,
+  "threshold": 0.2068,
+  "met": false,
+  "seeds_with_Hi_above_Lo": 4,
+  "Lo": {
+   "mean_D": -0.0789,
+   "D_seed_bootstrap_95": [
+    -0.253,
+    0.1116
+   ],
+   "late_selection_share": 0.125,
+   "late_control_share": 0.299,
+   "final_fixed": 0
+  },
+  "Hi": {
+   "mean_D": 0.0714,
+   "D_seed_bootstrap_95": [
+    -0.0164,
+    0.1756
+   ],
+   "late_selection_share": 0.482,
+   "late_control_share": 0.354,
+   "final_fixed": 3
+  },
+  "late_selection_Hi_above_Lo": 8,
+  "late_control_Hi_above_Lo": 5
+ }
+}

@@ -1,0 +1,48 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Objective:
+Construct a valid coloring while coordinating through typed blackboard fields.
+Python supplies at most one PRIMARY_PARENT and one diversity alternative, but
+you choose whether to apply moves or submit a complete restart, the number of
+moves, every node, and every color.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; adjacent nodes must differ.
+2. Return one coordination object and one action object. This is typed
+   blackboard coordination, not a direct message to another worker.
+3. coordination.parent_record_id must equal the visible PRIMARY_PARENT record
+   ID for moves, or null when no parent exists. A restart may retain that ID as
+   lineage.
+4. action.kind is moves or restart. moves applies 1 through
+   {agent_action_max_moves} distinct-node recolorings to PRIMARY_PARENT;
+   restart supplies a complete coloring.
+5. The provider schema checks only structure, aliases, color range, and static
+   action bounds. It does not require a conflict endpoint, remove attempted
+   moves, or select a search stage.
+6. Python rejects malformed, unchanged, repeated, or conflict-worsening
+   proposals and records them as negative evidence. It never repairs an action.
+7. FORMAT_VALID and PLAUSIBLE are not proof. Only the deterministic graph
+   checker can create VERIFIED_CERTIFIED evidence.
+8. Do not output prose, Markdown, reasoning, work logs, or extra keys.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Visible typed records: {visible_records}
+
+Required output:
+Return strict JSON with exactly coordination and action. coordination must
+contain exactly branch_id, parent_record_id, focus_nodes, avoid_moves,
+negative_evidence_record_ids, requested_action, branch_objective, confidence,
+and dependency_record_ids. action is exactly either
+{{"kind":"moves","moves":[...]}} or
+{{"kind":"restart","colors":{{...all aliases...}}}}.

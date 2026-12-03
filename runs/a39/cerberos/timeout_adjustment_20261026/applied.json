@@ -1,0 +1,14 @@
+{
+  "applied_unix": 1793019447.1619942,
+  "transport_timeout_seconds": null,
+  "batch_sha256": "69f57480ea0bda36ade0e3c5d28814c355162b1aba4812a982b8a353f9a72e7c",
+  "runner_sha256": "d13910b07c322e107e9d5a4fddbc0e864ace3d39d88e078ddfca0ce14d421070",
+  "parent_manifest_unchanged": true,
+  "parent_source_unchanged": true,
+  "durable_requests": 898,
+  "durable_responses": 895,
+  "unknown_outcomes": 3,
+  "jobs_submitted": 0,
+  "inference_calls": 0,
+  "local_tests": "36 passed, 1 dataset-dependent test skipped"
+}

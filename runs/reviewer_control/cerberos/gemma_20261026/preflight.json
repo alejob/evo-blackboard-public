@@ -1,0 +1,12 @@
+{
+  "dynamic_context_guard": "Exact input+output admission before every sequential request.",
+  "fixed_calls_checked": 2220,
+  "max_model_len": 65536,
+  "max_output_tokens": 32768,
+  "max_prompt_tokens": 22018,
+  "overflows": [],
+  "plan_sha256": "989aad52a6f7a075aea3cdd17abf0e57174f80c3f7dc162a60cbc0f479aba350",
+  "planned_calls": 3700,
+  "pools": 370,
+  "tasks": 37
+}

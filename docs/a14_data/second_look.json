@@ -1,0 +1,72 @@
+{
+ "note": "A14 second look (amendment 2), written and fake-tested before any second-look call was made (2026-09-28).",
+ "cells": {
+  "HILL-12": {
+   "tasks": 12,
+   "pools_second": 120,
+   "voting_second": [
+    0.467
+   ],
+   "board_second": [
+    0.925
+   ],
+   "premium_second": [
+    0.458,
+    0.217,
+    0.7
+   ],
+   "rule": "premium >= +0.15 and lower end > 0",
+   "passes": true,
+   "board_everyone_prem_second": [
+    0.367,
+    0.142,
+    0.6
+   ],
+   "premium_first_look": [
+    0.444,
+    0.139,
+    0.722
+   ],
+   "premium_combined_descriptive": [
+    0.455,
+    0.205,
+    0.699
+   ],
+   "pools_combined": 156
+  },
+  "NO-REWARD-12": {
+   "tasks": 12,
+   "pools_second": 120,
+   "voting_second": [
+    0.583
+   ],
+   "board_second": [
+    0.575
+   ],
+   "premium_second": [
+    -0.008,
+    -0.142,
+    0.092
+   ],
+   "rule": "premium <= +0.075 and upper end <= +0.25",
+   "passes": true,
+   "board_everyone_prem_second": [
+    0.05,
+    -0.033,
+    0.142
+   ],
+   "premium_first_look": [
+    0.056,
+    -0.111,
+    0.222
+   ],
+   "premium_combined_descriptive": [
+    0.006,
+    -0.135,
+    0.122
+   ],
+   "pools_combined": 156
+  }
+ },
+ "verdict": "ELIGIBLE: A15 may run on these cells after its power amendment, Kevin's go and the money"
+}

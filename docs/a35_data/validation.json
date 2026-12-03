@@ -1,0 +1,188 @@
+{
+ "constants": {
+  "luna": {
+   "k_keep": {
+    "rate": 0.9553607416364369,
+    "n": 9924
+   },
+   "k_post": {
+    "rate": 0.5565247732030705,
+    "n": 2866
+   },
+   "k_none": {
+    "rate": 0.07513972262471538,
+    "n": 4831
+   },
+   "a_lead_right": {
+    "rate": 0.9794376835921108,
+    "n": 4766
+   },
+   "b_lead_right": {
+    "rate": 0.9616030214015946,
+    "n": 4766
+   },
+   "a_lead_wrong_posted": {
+    "rate": 0.7404580152671756,
+    "n": 1572
+   },
+   "b_lead_wrong_posted": {
+    "rate": 0.5260814249363868,
+    "n": 1572
+   },
+   "a_lead_wrong_none": {
+    "rate": 0.12284069097888675,
+    "n": 2605
+   },
+   "b_lead_wrong_none": {
+    "rate": 0.08867562380038388,
+    "n": 2605
+   }
+  },
+  "haiku": {
+   "k_keep": {
+    "rate": 0.9751018033740547,
+    "n": 8595
+   },
+   "k_post": {
+    "rate": 0.5741626794258373,
+    "n": 1254
+   },
+   "k_none": {
+    "rate": 0.015169821452543966,
+    "n": 7449
+   },
+   "a_lead_right": {
+    "rate": 0.9896036387264457,
+    "n": 4617
+   },
+   "b_lead_right": {
+    "rate": 0.9889538661468485,
+    "n": 4617
+   },
+   "a_lead_wrong_posted": {
+    "rate": 0.5742753623188406,
+    "n": 552
+   },
+   "b_lead_wrong_posted": {
+    "rate": 0.5833333333333334,
+    "n": 552
+   },
+   "a_lead_wrong_none": {
+    "rate": 0.022502744237102086,
+    "n": 3644
+   },
+   "b_lead_wrong_none": {
+    "rate": 0.01783754116355653,
+    "n": 3644
+   }
+  }
+ },
+ "transfer": {
+  "luna_constants_on_haiku": {
+   "Easy": {
+    "tasks": 61,
+    "boards": 8179,
+    "board_premium_predicted": -0.0328,
+    "board_premium_measured": 0.002,
+    "board_error": -0.0348,
+    "advocate_gain_predicted": 0.0206,
+    "advocate_gain_measured": -0.002,
+    "per_task_spearman_board": 0.346,
+    "per_task_mae_board": 0.0488,
+    "tasks_in_per_task": 61
+   },
+   "Trap": {
+    "tasks": 35,
+    "boards": 9119,
+    "board_premium_predicted": 0.1242,
+    "board_premium_measured": 0.0661,
+    "board_error": 0.058,
+    "advocate_gain_predicted": 0.0374,
+    "advocate_gain_measured": 0.0055,
+    "per_task_spearman_board": 0.714,
+    "per_task_mae_board": 0.09,
+    "tasks_in_per_task": 35
+   }
+  },
+  "haiku_constants_on_luna": {
+   "Easy": {
+    "tasks": 49,
+    "boards": 8614,
+    "board_premium_predicted": -0.0189,
+    "board_premium_measured": 0.0039,
+    "board_error": -0.0228,
+    "advocate_gain_predicted": 0.0005,
+    "advocate_gain_measured": -0.0025,
+    "per_task_spearman_board": 0.319,
+    "per_task_mae_board": 0.0274,
+    "tasks_in_per_task": 49
+   },
+   "Trap": {
+    "tasks": 13,
+    "boards": 9007,
+    "board_premium_predicted": 0.181,
+    "board_premium_measured": 0.1644,
+    "board_error": 0.0165,
+    "advocate_gain_predicted": -0.0005,
+    "advocate_gain_measured": 0.1042,
+    "per_task_spearman_board": 0.762,
+    "per_task_mae_board": 0.1123,
+    "tasks_in_per_task": 13
+   }
+  }
+ },
+ "own": {
+  "luna": {
+   "Easy": {
+    "tasks": 49,
+    "boards": 8614,
+    "board_premium_predicted": -0.0385,
+    "board_premium_measured": 0.0039,
+    "board_error": -0.0424,
+    "advocate_gain_predicted": 0.0178,
+    "advocate_gain_measured": -0.0025,
+    "per_task_spearman_board": 0.324,
+    "per_task_mae_board": 0.0456,
+    "tasks_in_per_task": 49
+   },
+   "Trap": {
+    "tasks": 13,
+    "boards": 9007,
+    "board_premium_predicted": 0.2044,
+    "board_premium_measured": 0.1644,
+    "board_error": 0.04,
+    "advocate_gain_predicted": 0.0663,
+    "advocate_gain_measured": 0.1042,
+    "per_task_spearman_board": 0.745,
+    "per_task_mae_board": 0.1351,
+    "tasks_in_per_task": 13
+   }
+  },
+  "haiku": {
+   "Easy": {
+    "tasks": 61,
+    "boards": 8179,
+    "board_premium_predicted": -0.0132,
+    "board_premium_measured": 0.002,
+    "board_error": -0.0152,
+    "advocate_gain_predicted": 0.0004,
+    "advocate_gain_measured": -0.002,
+    "per_task_spearman_board": 0.35,
+    "per_task_mae_board": 0.0325,
+    "tasks_in_per_task": 61
+   },
+   "Trap": {
+    "tasks": 35,
+    "boards": 9119,
+    "board_premium_predicted": 0.0785,
+    "board_premium_measured": 0.0661,
+    "board_error": 0.0124,
+    "advocate_gain_predicted": 0.0022,
+    "advocate_gain_measured": 0.0055,
+    "per_task_spearman_board": 0.719,
+    "per_task_mae_board": 0.0469,
+    "tasks_in_per_task": 35
+   }
+  }
+ }
+}

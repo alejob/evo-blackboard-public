@@ -1,0 +1,22 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "offline_tests": {
+    "passed": 70,
+    "skipped": 1
+  },
+  "independent_static_review": "passed after time-aware six-GPU resume regression",
+  "native_model_context": 262144,
+  "serving_context": 90112,
+  "max_output_tokens": 65536,
+  "exact_preflight_calls": 1184,
+  "max_prompt_tokens": 22062,
+  "context_overflows": 0,
+  "comparison_gate": "Exact A40 baseline remains pending; no A40 inference performed",
+  "privacy": "Full proposal bank/boards/raw completions/checkpoints remain on source host",
+  "verified_healthy_replicas": 7,
+  "actual_kv_tokens_per_replica": 108044,
+  "initial_durable_request_intents": 112,
+  "initial_generation_counters_increasing": true,
+  "night_scheduler_end": "2026-10-28T06:58:29-03:00"
+}

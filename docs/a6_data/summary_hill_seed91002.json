@@ -1,0 +1,35 @@
+{
+  "protocol_version": "group_structure_a3_v1",
+  "mode": "live",
+  "model": "openai/gpt-5.6-luna",
+  "effort": "medium",
+  "budget_calls": 10,
+  "population": 12,
+  "generations": 8,
+  "reps_per_task": 1,
+  "tasks": [
+    "73c3b0d8_00",
+    "50f325b5_00",
+    "c87289bb_00",
+    "845d6e51_00",
+    "9bebae7a_00",
+    "40f6cd08_00",
+    "456873bc_00",
+    "3391f8c0_00",
+    "c6e1b8da_00",
+    "ac2e8ecf_00",
+    "a57f2f04_00",
+    "f5aa3634_00"
+  ],
+  "replicate_seed": 91002,
+  "arms": [
+    "selection",
+    "random_parents"
+  ],
+  "fitness": "pooled accuracy over all evaluations of the genotype in the arm; no token penalty",
+  "generations_completed": 8,
+  "prompt_tokens": 59314631,
+  "completion_tokens": 32551900,
+  "cost_usd_at_luna_list_price": 50.93,
+  "elapsed_seconds": 17304.3
+}

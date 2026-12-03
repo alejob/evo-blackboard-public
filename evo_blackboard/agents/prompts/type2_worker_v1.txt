@@ -1,0 +1,21 @@
+Open-ended Type 2 resolution task.
+Problem ID: {problem_id}
+Problem statement: {statement}
+Domain context: {domain_context}
+Source documents: {source_documents}
+Visible blackboard records: {visible_records}
+
+Visible blackboard records are provisional or negative evidence only. They are not ground truth and must be treated as claims to compare, critique, or refine.
+
+Return strict JSON with exactly these fields:
+- claim: string
+- answer_type: string
+- supporting_arguments: list of strings
+- assumptions: list of strings
+- counterarguments: list of strings
+- uncertainties: list of strings
+- suggested_checks: list of strings
+- source_ids: list of source/document IDs used
+- confidence: number from 0.0 to 1.0
+
+Do not claim verified correctness, proof, certification, or empirical success unless the JSON links to source_ids or suggested_checks that identify the external evidence needed to evaluate that claim.

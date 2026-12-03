@@ -1,0 +1,337 @@
+{
+ "note": "A45 step 2 (offline replay, no calls; 27 October 2026): does a market between two firms change what selection picks?",
+ "arms": [
+  {
+   "focal": "luna",
+   "rival": null,
+   "rule": "isolated",
+   "rival_mode": null,
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1458,
+   "D_mean": 0.2669,
+   "D_seed_sd": 0.25,
+   "power": 0.89,
+   "false_positive_rate": 0.048,
+   "final_board_share": {
+    "hill": 0.899,
+    "noreward": 0.471
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "haiku",
+   "rule": "split",
+   "rival_mode": "frozen",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1503,
+   "D_mean": 0.2432,
+   "D_seed_sd": 0.2458,
+   "power": 0.824,
+   "false_positive_rate": 0.05,
+   "final_board_share": {
+    "hill": 0.909,
+    "noreward": 0.534
+   },
+   "focal_market_share": {
+    "hill": 0.375,
+    "noreward": 0.455
+   },
+   "D_minus_isolated": {
+    "mean": -0.0236,
+    "se": 0.0028,
+    "eight_seed_sd": 0.0631
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "haiku",
+   "rule": "split",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1354,
+   "D_mean": 0.2226,
+   "D_seed_sd": 0.2402,
+   "power": 0.804,
+   "false_positive_rate": 0.048,
+   "final_board_share": {
+    "hill": 0.923,
+    "noreward": 0.6
+   },
+   "focal_market_share": {
+    "hill": 0.376,
+    "noreward": 0.453
+   },
+   "D_minus_isolated": {
+    "mean": -0.0442,
+    "se": 0.003,
+    "eight_seed_sd": 0.0668
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "second luna population",
+   "rule": "split",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1518,
+   "D_mean": 0.2279,
+   "D_seed_sd": 0.2385,
+   "power": 0.8,
+   "false_positive_rate": 0.05,
+   "final_board_share": {
+    "hill": 0.935,
+    "noreward": 0.607
+   },
+   "focal_market_share": {
+    "hill": 0.5,
+    "noreward": 0.499
+   },
+   "D_minus_isolated": {
+    "mean": -0.039,
+    "se": 0.0031,
+    "eight_seed_sd": 0.0683
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "haiku",
+   "rule": "exclusive",
+   "rival_mode": "frozen",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1369,
+   "D_mean": 0.2177,
+   "D_seed_sd": 0.2668,
+   "power": 0.754,
+   "false_positive_rate": 0.046,
+   "final_board_share": {
+    "hill": 0.752,
+    "noreward": 0.356
+   },
+   "focal_market_share": {
+    "hill": 0.31,
+    "noreward": 0.422
+   },
+   "D_minus_isolated": {
+    "mean": -0.0492,
+    "se": 0.0047,
+    "eight_seed_sd": 0.1055
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "haiku",
+   "rule": "exclusive",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.131,
+   "D_mean": 0.1792,
+   "D_seed_sd": 0.2676,
+   "power": 0.676,
+   "false_positive_rate": 0.042,
+   "final_board_share": {
+    "hill": 0.812,
+    "noreward": 0.51
+   },
+   "focal_market_share": {
+    "hill": 0.314,
+    "noreward": 0.419
+   },
+   "D_minus_isolated": {
+    "mean": -0.0876,
+    "se": 0.0047,
+    "eight_seed_sd": 0.1056
+   }
+  },
+  {
+   "focal": "luna",
+   "rival": "second luna population",
+   "rule": "exclusive",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1682,
+   "D_mean": 0.2485,
+   "D_seed_sd": 0.2458,
+   "power": 0.81,
+   "false_positive_rate": 0.046,
+   "final_board_share": {
+    "hill": 0.917,
+    "noreward": 0.541
+   },
+   "focal_market_share": {
+    "hill": 0.499,
+    "noreward": 0.498
+   },
+   "D_minus_isolated": {
+    "mean": -0.0184,
+    "se": 0.0039,
+    "eight_seed_sd": 0.0876
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": null,
+   "rule": "isolated",
+   "rival_mode": null,
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1726,
+   "D_mean": 0.0876,
+   "D_seed_sd": 0.2624,
+   "power": 0.174,
+   "false_positive_rate": 0.046,
+   "final_board_share": {
+    "hill": 0.584,
+    "noreward": 0.415
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "luna",
+   "rule": "split",
+   "rival_mode": "frozen",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.2083,
+   "D_mean": 0.0999,
+   "D_seed_sd": 0.271,
+   "power": 0.128,
+   "false_positive_rate": 0.05,
+   "final_board_share": {
+    "hill": 0.655,
+    "noreward": 0.469
+   },
+   "focal_market_share": {
+    "hill": 0.432,
+    "noreward": 0.525
+   },
+   "D_minus_isolated": {
+    "mean": 0.0123,
+    "se": 0.0029,
+    "eight_seed_sd": 0.0659
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "luna",
+   "rule": "split",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1875,
+   "D_mean": 0.0958,
+   "D_seed_sd": 0.2757,
+   "power": 0.158,
+   "false_positive_rate": 0.048,
+   "final_board_share": {
+    "hill": 0.715,
+    "noreward": 0.545
+   },
+   "focal_market_share": {
+    "hill": 0.418,
+    "noreward": 0.513
+   },
+   "D_minus_isolated": {
+    "mean": 0.0082,
+    "se": 0.0034,
+    "eight_seed_sd": 0.075
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "second haiku population",
+   "rule": "split",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1756,
+   "D_mean": 0.0962,
+   "D_seed_sd": 0.268,
+   "power": 0.196,
+   "false_positive_rate": 0.05,
+   "final_board_share": {
+    "hill": 0.724,
+    "noreward": 0.554
+   },
+   "focal_market_share": {
+    "hill": 0.5,
+    "noreward": 0.5
+   },
+   "D_minus_isolated": {
+    "mean": 0.0086,
+    "se": 0.0034,
+    "eight_seed_sd": 0.0755
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "luna",
+   "rule": "exclusive",
+   "rival_mode": "frozen",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.2158,
+   "D_mean": 0.1275,
+   "D_seed_sd": 0.2554,
+   "power": 0.166,
+   "false_positive_rate": 0.052,
+   "final_board_share": {
+    "hill": 0.526,
+    "noreward": 0.273
+   },
+   "focal_market_share": {
+    "hill": 0.406,
+    "noreward": 0.543
+   },
+   "D_minus_isolated": {
+    "mean": 0.0399,
+    "se": 0.0045,
+    "eight_seed_sd": 0.1001
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "luna",
+   "rule": "exclusive",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.2113,
+   "D_mean": 0.1075,
+   "D_seed_sd": 0.2759,
+   "power": 0.138,
+   "false_positive_rate": 0.05,
+   "final_board_share": {
+    "hill": 0.639,
+    "noreward": 0.441
+   },
+   "focal_market_share": {
+    "hill": 0.39,
+    "noreward": 0.528
+   },
+   "D_minus_isolated": {
+    "mean": 0.0199,
+    "se": 0.0046,
+    "eight_seed_sd": 0.1031
+   }
+  },
+  {
+   "focal": "haiku",
+   "rival": "second haiku population",
+   "rule": "exclusive",
+   "rival_mode": "coevolve",
+   "simulated_seeds": 4000,
+   "D_threshold": 0.1905,
+   "D_mean": 0.1172,
+   "D_seed_sd": 0.2608,
+   "power": 0.188,
+   "false_positive_rate": 0.046,
+   "final_board_share": {
+    "hill": 0.665,
+    "noreward": 0.446
+   },
+   "focal_market_share": {
+    "hill": 0.501,
+    "noreward": 0.5
+   },
+   "D_minus_isolated": {
+    "mean": 0.0297,
+    "se": 0.0045,
+    "eight_seed_sd": 0.101
+   }
+  }
+ ]
+}

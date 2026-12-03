@@ -1,0 +1,165 @@
+{
+ "note": "A23 analysis (registration: docs/exploratory_a23_advocate_evolution_2026-10-03.md; fake-tested before any live call).",
+ "seed": 20261003,
+ "part1_bank_replay": {
+  "boards": {
+   "right": 666,
+   "wrong": 394
+  },
+  "draws_per_board": {
+   "plain": 3,
+   "advocate": 3
+  },
+  "bank_payoff": {
+   "gain_if_wrong": 0.0871,
+   "cost_if_right": 0.0345,
+   "break_even_p": 0.2838
+  },
+  "replay": {
+   "p0.11": {
+    "mean_D": -0.047,
+    "final_selection_share": 0.21,
+    "late_selection_share": 0.195,
+    "eight_seed_mean_D_5_95": [
+     -0.1682,
+     0.0804
+    ]
+   },
+   "p0.25": {
+    "mean_D": -0.0049,
+    "final_selection_share": 0.305,
+    "late_selection_share": 0.268,
+    "eight_seed_mean_D_5_95": [
+     -0.1384,
+     0.1384
+    ]
+   },
+   "p0.50": {
+    "mean_D": 0.1144,
+    "final_selection_share": 0.499,
+    "late_selection_share": 0.434,
+    "eight_seed_mean_D_5_95": [
+     -0.0476,
+     0.2708
+    ]
+   },
+   "p0.75": {
+    "mean_D": 0.2133,
+    "final_selection_share": 0.674,
+    "late_selection_share": 0.582,
+    "eight_seed_mean_D_5_95": [
+     0.0476,
+     0.3705
+    ]
+   }
+  },
+  "null": {
+   "p0.11": {
+    "mean_D": 0.0045,
+    "final_selection_share": 0.302,
+    "late_selection_share": 0.267,
+    "eight_seed_mean_D_5_95": [
+     -0.1265,
+     0.1458
+    ]
+   },
+   "p0.25": {
+    "mean_D": -0.0026,
+    "final_selection_share": 0.297,
+    "late_selection_share": 0.261,
+    "eight_seed_mean_D_5_95": [
+     -0.1369,
+     0.1265
+    ]
+   },
+   "p0.50": {
+    "mean_D": 0.0101,
+    "final_selection_share": 0.296,
+    "late_selection_share": 0.273,
+    "eight_seed_mean_D_5_95": [
+     -0.131,
+     0.1518
+    ]
+   },
+   "p0.75": {
+    "mean_D": 0.0078,
+    "final_selection_share": 0.326,
+    "late_selection_share": 0.28,
+    "eight_seed_mean_D_5_95": [
+     -0.1339,
+     0.1533
+    ]
+   }
+  },
+  "T_null_95": 0.2068
+ },
+ "part2_live": {
+  "seeds": [
+   123101,
+   123102,
+   123103,
+   123104,
+   123105,
+   123106,
+   123107,
+   123108
+  ],
+  "per_seed": {
+   "Lo": {
+    "123101": -0.4524,
+    "123102": 0.0238,
+    "123103": -0.3452,
+    "123104": 0.0238,
+    "123105": 0.4048,
+    "123106": 0.0357,
+    "123107": -0.3095,
+    "123108": -0.0119
+   },
+   "Hi": {
+    "123101": 0.0714,
+    "123102": 0.0595,
+    "123103": 0.0119,
+    "123104": -0.0833,
+    "123105": 0.2619,
+    "123106": -0.0238,
+    "123107": 0.3333,
+    "123108": -0.0595
+   }
+  },
+  "Lo": {
+   "mean_D": -0.0789,
+   "D_seed_bootstrap_95": [
+    -0.253,
+    0.1116
+   ],
+   "final_selection_share": 0.083,
+   "final_control_share": 0.302,
+   "selection_minus_control_accuracy": 0.004
+  },
+  "Hi": {
+   "mean_D": 0.0714,
+   "D_seed_bootstrap_95": [
+    -0.0164,
+    0.1756
+   ],
+   "final_selection_share": 0.458,
+   "final_control_share": 0.458,
+   "selection_minus_control_accuracy": -0.0025
+  },
+  "primary": {
+   "rule": "8-seed mean of D(Hi) - D(Lo), seeds paired; met if it exceeds T (95th percentile under the bank null)",
+   "estimate": 0.1503,
+   "T": 0.2068,
+   "met": false,
+   "seeds_with_Hi_above_Lo": 4
+  },
+  "live_payoff": {
+   "paired_boards_wrong_leader": 1658,
+   "paired_boards_right_leader": 2086,
+   "gain_if_wrong": 0.0663,
+   "cost_if_right": 0.0244,
+   "break_even_p": 0.2693
+  },
+  "failed_calls": 0
+ }
+}

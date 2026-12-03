@@ -1,0 +1,35 @@
+{
+ "note": "A25 descriptive (not registered): how often each member's own answer is exact, the plain board's 5 deliberators against",
+ "trap": {
+  "lead_right": {
+   "boards": 48,
+   "plain_deliberators_exact": 0.558,
+   "advocate_board_deciders_exact": 0.802
+  },
+  "lead_wrong_right_answer_posted": {
+   "boards": 89,
+   "plain_deliberators_exact": 0.49,
+   "advocate_board_deciders_exact": 0.66
+  },
+  "lead_wrong_right_answer_absent": {
+   "boards": 188,
+   "plain_deliberators_exact": 0.095,
+   "advocate_board_deciders_exact": 0.106
+  }
+ },
+ "reliable": {
+  "lead_right": {
+   "boards": 333,
+   "plain_deliberators_exact": 0.938,
+   "advocate_board_deciders_exact": 0.951
+  },
+  "lead_wrong_right_answer_posted": {
+   "boards": 3,
+   "plain_deliberators_exact": 0.8,
+   "advocate_board_deciders_exact": 0.583
+  },
+  "lead_wrong_right_answer_absent": {
+   "boards": 0
+  }
+ }
+}

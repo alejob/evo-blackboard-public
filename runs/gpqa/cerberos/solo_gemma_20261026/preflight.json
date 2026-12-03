@@ -1,0 +1,10 @@
+{
+  "calls": 1584,
+  "dataset_sha256": "41d1213cd7a4998605a26c2798500652572007161b3a92817ba46b35befcd305",
+  "max_model_len": 65536,
+  "max_prompt_tokens": 2437,
+  "output_budget": 32768,
+  "overflows": 0,
+  "plan_sha256": "075d1256a89ebeb509b5d02a29228b90b82e4a5e95b8aa371f3bf82d3a9225c0",
+  "questions": 198
+}

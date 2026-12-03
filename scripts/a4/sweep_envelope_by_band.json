@@ -1,0 +1,74 @@
+{
+ "peak|evolution_pool|5+5_prc": [
+  0.056,
+  -0.12,
+  0.24,
+  0.34
+ ],
+ "peak|evolution_pool|5+5_grid": [
+  0.007,
+  -0.12,
+  0.14,
+  0.34
+ ],
+ "peak|evolution_pool|8+2_everyone_prc": [
+  0.167,
+  0.01,
+  0.32,
+  0.34
+ ],
+ "peak|held_out|5+5_prc": [
+  0.467,
+  0.2,
+  0.67,
+  0.2
+ ],
+ "peak|held_out|5+5_grid": [
+  0.2,
+  0.07,
+  0.33,
+  0.2
+ ],
+ "peak|held_out|8+2_everyone_prc": [
+  0.133,
+  0.0,
+  0.27,
+  0.2
+ ],
+ "flat|evolution_pool|5+5_prc": [
+  0.014,
+  -0.15,
+  0.16,
+  0.74
+ ],
+ "flat|evolution_pool|5+5_grid": [
+  0.076,
+  -0.08,
+  0.24,
+  0.74
+ ],
+ "flat|evolution_pool|8+2_everyone_prc": [
+  0.125,
+  -0.06,
+  0.29,
+  0.74
+ ],
+ "flat|held_out|5+5_prc": [
+  0.1,
+  -0.07,
+  0.27,
+  0.8
+ ],
+ "flat|held_out|5+5_grid": [
+  0.042,
+  -0.09,
+  0.18,
+  0.8
+ ],
+ "flat|held_out|8+2_everyone_prc": [
+  0.067,
+  0.0,
+  0.17,
+  0.8
+ ]
+}

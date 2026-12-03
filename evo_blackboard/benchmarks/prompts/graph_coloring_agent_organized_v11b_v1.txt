@@ -1,0 +1,48 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Objective:
+Construct a valid coloring and organize the search by explicitly selecting
+which visible branch parent to continue. Python presents visible typed records
+without ranking them by conflicts or Hamming diversity.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; adjacent nodes must differ.
+2. Return one coordination object and one action object. This is typed
+   blackboard coordination, not direct worker chat.
+3. For a move, coordination.parent_record_id must name one visible,
+   syntax-valid coloring. When such records exist, restarts must also identify
+   one for auditable lineage. Use null only when no valid parent is visible.
+4. You choose the branch, parent, action kind, 1 through
+   {agent_action_max_moves} distinct-node moves, nodes, colors, and restart.
+5. The provider schema is static: it does not rank parents, require a conflict
+   endpoint, exclude attempted moves, or select a search stage.
+6. Python rejects malformed, invisible-parent, unchanged, repeated, or
+   conflict-worsening proposals and records them as negative evidence. It does
+   not substitute another parent or action.
+7. Dependencies must be visible and must not be rejected. Rejected records may
+   be cited only in negative_evidence_record_ids.
+8. FORMAT_VALID and PLAUSIBLE are not proof. Only the deterministic checker
+   can create VERIFIED_CERTIFIED evidence.
+9. Output no prose, Markdown, reasoning, work logs, or extra keys.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Visible typed records in neutral timestamp/record-ID order: {visible_records}
+
+Required output:
+Return strict JSON with exactly coordination and action. coordination must
+contain exactly branch_id, parent_record_id, focus_nodes, avoid_moves,
+negative_evidence_record_ids, requested_action, branch_objective, confidence,
+and dependency_record_ids. action is exactly either
+{{"kind":"moves","moves":[...]}} or
+{{"kind":"restart","colors":{{...all aliases...}}}}.

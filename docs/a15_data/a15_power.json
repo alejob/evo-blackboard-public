@@ -1,0 +1,35 @@
+{
+ "hill_premium_25": 0.528,
+ "hill_premium_50": 0.455,
+ "adoption D|hill x1.0": {
+  "power_registered_rule": 0.94,
+  "false_positive": 0.04,
+  "null_q95_8seed": 0.116,
+  "mean_single_seed": 0.301
+ },
+ "accuracy C|hill x1.0": {
+  "power_registered_rule": 1.0,
+  "false_positive": 0.0,
+  "null_q95_8seed": 0.011,
+  "mean_single_seed": 0.128
+ },
+ "adoption D|hill x0.5": {
+  "power_registered_rule": 0.66,
+  "false_positive": 0.04,
+  "null_q95_8seed": 0.116,
+  "mean_single_seed": 0.216
+ },
+ "accuracy C|hill x0.5": {
+  "power_registered_rule": 0.64,
+  "false_positive": 0.0,
+  "null_q95_8seed": 0.011,
+  "mean_single_seed": 0.044
+ },
+ "S1_proxy": {
+  "W_mean": 0.024,
+  "P_sharper_7of8": 0.0,
+  "P_weaker_7of8": 0.0,
+  "late_noreward_share_25": 0.393,
+  "late_noreward_share_50": 0.417
+ }
+}

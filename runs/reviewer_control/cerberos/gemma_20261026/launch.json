@@ -1,0 +1,17 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_reviewer_control_20261026_v1",
+  "jobs": [
+    "4504",
+    "4505",
+    "4506",
+    "4507",
+    "4508",
+    "4509"
+  ],
+  "master": "4509",
+  "planned_calls": 3700,
+  "submitted_unix": 1793059768.1303203,
+  "deadline": "2026-10-28T21:07:04.522210-03:00",
+  "gpu_count": 6
+}

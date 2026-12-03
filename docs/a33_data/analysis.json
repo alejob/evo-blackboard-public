@@ -1,0 +1,302 @@
+{
+ "note": "A33 analysis (registration: docs/exploratory_a33_haiku_three_role_evolution_2026-10-10.md; fake-tested before any",
+ "model": "anthropic/claude-haiku-5.5",
+ "seeds": [
+  133101,
+  133102,
+  133103,
+  133104,
+  133105,
+  133106,
+  133107,
+  133108,
+  133109,
+  133110,
+  133111,
+  133112,
+  133113,
+  133114,
+  133115,
+  133116,
+  133117,
+  133118,
+  133119,
+  133120,
+  133121,
+  133122,
+  133123,
+  133124
+ ],
+ "Easy": {
+  "S_board": [
+   0.2352,
+   0.154,
+   0.3308
+  ],
+  "S_adv_given_board": [
+   0.1409,
+   0.089,
+   0.201
+  ],
+  "seeds_with_any_board": 24,
+  "shares_by_generation": {
+   "selection": {
+    "V": [
+     1.0,
+     0.931,
+     0.924,
+     0.833,
+     0.781,
+     0.722,
+     0.753,
+     0.705,
+     0.691,
+     0.691,
+     0.67,
+     0.712
+    ],
+    "B": [
+     0.0,
+     0.066,
+     0.076,
+     0.156,
+     0.188,
+     0.222,
+     0.194,
+     0.226,
+     0.236,
+     0.191,
+     0.257,
+     0.25
+    ],
+    "A": [
+     0.0,
+     0.003,
+     0.0,
+     0.01,
+     0.031,
+     0.056,
+     0.052,
+     0.069,
+     0.073,
+     0.118,
+     0.073,
+     0.038
+    ]
+   },
+   "random_parents": {
+    "V": [
+     1.0,
+     0.951,
+     0.896,
+     0.823,
+     0.75,
+     0.747,
+     0.705,
+     0.705,
+     0.681,
+     0.635,
+     0.597,
+     0.573
+    ],
+    "B": [
+     0.0,
+     0.042,
+     0.08,
+     0.118,
+     0.146,
+     0.16,
+     0.17,
+     0.16,
+     0.167,
+     0.17,
+     0.184,
+     0.222
+    ],
+    "A": [
+     0.0,
+     0.007,
+     0.024,
+     0.059,
+     0.104,
+     0.094,
+     0.125,
+     0.135,
+     0.153,
+     0.194,
+     0.219,
+     0.205
+    ]
+   }
+  },
+  "final_board_at_or_above_75": 4,
+  "final_A_at_or_above_50": 1,
+  "sequence": {
+   "board_reaches_half": 12,
+   "median_generation_board_half": 5.0,
+   "advocate_reaches_half_of_boards": 15,
+   "median_generation_advocate_half": 5,
+   "board_before_advocate": 3,
+   "both_reached": 7
+  }
+ },
+ "Trap": {
+  "S_board": [
+   0.6783,
+   0.6171,
+   0.7352
+  ],
+  "S_adv_given_board": [
+   0.2873,
+   0.195,
+   0.3956
+  ],
+  "seeds_with_any_board": 24,
+  "shares_by_generation": {
+   "selection": {
+    "V": [
+     1.0,
+     0.924,
+     0.75,
+     0.545,
+     0.399,
+     0.285,
+     0.184,
+     0.142,
+     0.09,
+     0.08,
+     0.052,
+     0.087
+    ],
+    "B": [
+     0.0,
+     0.073,
+     0.222,
+     0.365,
+     0.434,
+     0.51,
+     0.573,
+     0.58,
+     0.639,
+     0.538,
+     0.542,
+     0.573
+    ],
+    "A": [
+     0.0,
+     0.003,
+     0.028,
+     0.09,
+     0.167,
+     0.205,
+     0.243,
+     0.278,
+     0.271,
+     0.382,
+     0.406,
+     0.34
+    ]
+   },
+   "random_parents": {
+    "V": [
+     1.0,
+     0.944,
+     0.899,
+     0.819,
+     0.743,
+     0.688,
+     0.681,
+     0.667,
+     0.58,
+     0.566,
+     0.556,
+     0.556
+    ],
+    "B": [
+     0.0,
+     0.052,
+     0.087,
+     0.153,
+     0.208,
+     0.198,
+     0.194,
+     0.201,
+     0.285,
+     0.281,
+     0.309,
+     0.309
+    ],
+    "A": [
+     0.0,
+     0.003,
+     0.014,
+     0.028,
+     0.049,
+     0.115,
+     0.125,
+     0.132,
+     0.135,
+     0.153,
+     0.135,
+     0.135
+    ]
+   }
+  },
+  "final_board_at_or_above_75": 23,
+  "final_A_at_or_above_50": 8,
+  "sequence": {
+   "board_reaches_half": 24,
+   "median_generation_board_half": 3.0,
+   "advocate_reaches_half_of_boards": 18,
+   "median_generation_advocate_half": 5.5,
+   "board_before_advocate": 13,
+   "both_reached": 18
+  }
+ },
+ "P1_board": {
+  "rule": "seed mean of S_board(Trap) - S_board(Easy); met if above 0.172 (null 97.5th percentile)",
+  "estimate": 0.4432,
+  "T": 0.172,
+  "met": true,
+  "seeds_Trap_above_Easy": 22
+ },
+ "P2_advocate_given_board": {
+  "rule": "mean over seeds (both defined) of S_adv(Trap) - S_adv(Easy); met if above 0.1949 (null 97.5th percentile)",
+  "estimate": 0.1464,
+  "T": 0.1949,
+  "met": false,
+  "seeds_used": 24,
+  "seeds_Trap_above_Easy": 15
+ },
+ "live_payoff": {
+  "Easy": {
+   "board_minus_voting": [
+    0.002,
+    -0.0103,
+    0.0141
+   ],
+   "advocate_minus_board_on_consensus": [
+    -0.002,
+    -0.0078,
+    0.0035
+   ],
+   "board_records": 10368,
+   "consensus_share": 0.916
+  },
+  "Trap": {
+   "board_minus_voting": [
+    0.0661,
+    0.0267,
+    0.1143
+   ],
+   "advocate_minus_board_on_consensus": [
+    0.0055,
+    -0.0101,
+    0.0252
+   ],
+   "board_records": 10368,
+   "consensus_share": 0.671
+  }
+ },
+ "failed_calls": 0
+}

@@ -1,0 +1,332 @@
+{
+ "note": "A45 step 1 (descriptive, no calls; 27 October 2026): is there a market for two firms? On the 158 ARC tasks both",
+ "source": "curve",
+ "pools": {
+  "luna": {
+   "3": 158
+  },
+  "haiku": {
+   "3": 158
+  }
+ },
+ "voting": {
+  "all": {
+   "tasks": 158,
+   "majority": {
+    "both": 59,
+    "neither": 66,
+    "only_haiku": 21,
+    "only_luna": 12
+   },
+   "expected": {
+    "both": 59.56,
+    "only_luna": 13.44,
+    "only_haiku": 20.78,
+    "neither": 64.22
+   },
+   "points": {
+    "luna": 43.22,
+    "haiku": 50.56
+   },
+   "luna_share": 0.461,
+   "haiku_only_tasks_majority": [
+    "103eff5b_00",
+    "136b0064_00",
+    "15663ba9_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "42a15761_00",
+    "58490d8a_00",
+    "58f5dbd5_00",
+    "67636eac_00",
+    "845d6e51_00",
+    "8f215267_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "ac3e2b04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "d35bdbdc_02",
+    "d47aa2ff_00",
+    "dc2aa30b_00"
+   ]
+  },
+  "arc1": {
+   "tasks": 99,
+   "majority": {
+    "both": 49,
+    "neither": 27,
+    "only_haiku": 14,
+    "only_luna": 9
+   },
+   "expected": {
+    "both": 49.0,
+    "only_luna": 9.33,
+    "only_haiku": 14.33,
+    "neither": 26.33
+   },
+   "points": {
+    "luna": 33.83,
+    "haiku": 38.83
+   },
+   "luna_share": 0.466,
+   "haiku_only_tasks_majority": [
+    "103eff5b_00",
+    "15663ba9_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "42a15761_00",
+    "67636eac_00",
+    "845d6e51_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "ac3e2b04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "d47aa2ff_00",
+    "dc2aa30b_00"
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "majority": {
+    "only_haiku": 7,
+    "neither": 39,
+    "only_luna": 3,
+    "both": 10
+   },
+   "expected": {
+    "both": 10.56,
+    "only_luna": 4.11,
+    "only_haiku": 6.44,
+    "neither": 37.89
+   },
+   "points": {
+    "luna": 9.39,
+    "haiku": 11.72
+   },
+   "luna_share": 0.445,
+   "haiku_only_tasks_majority": [
+    "136b0064_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "58490d8a_00",
+    "58f5dbd5_00",
+    "8f215267_00",
+    "d35bdbdc_02"
+   ]
+  }
+ },
+ "board": {
+  "all": {
+   "tasks": 158,
+   "majority": {
+    "both": 65,
+    "neither": 53,
+    "only_haiku": 21,
+    "only_luna": 19
+   },
+   "expected": {
+    "both": 63.67,
+    "only_luna": 20.33,
+    "only_haiku": 20.33,
+    "neither": 53.67
+   },
+   "points": {
+    "luna": 52.17,
+    "haiku": 52.17
+   },
+   "luna_share": 0.5,
+   "haiku_only_tasks_majority": [
+    "136b0064_00",
+    "15663ba9_00",
+    "18419cfa_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "45a5af55_00",
+    "58f5dbd5_00",
+    "65b59efc_01",
+    "67636eac_00",
+    "712bf12e_00",
+    "73c3b0d8_00",
+    "7d1f7ee8_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "dc2aa30b_00",
+    "df8cc377_00",
+    "e8686506_00"
+   ]
+  },
+  "arc1": {
+   "tasks": 99,
+   "majority": {
+    "both": 53,
+    "neither": 21,
+    "only_luna": 11,
+    "only_haiku": 14
+   },
+   "expected": {
+    "both": 51.56,
+    "only_luna": 12.78,
+    "only_haiku": 13.44,
+    "neither": 21.22
+   },
+   "points": {
+    "luna": 38.56,
+    "haiku": 39.22
+   },
+   "luna_share": 0.496,
+   "haiku_only_tasks_majority": [
+    "15663ba9_00",
+    "18419cfa_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "67636eac_00",
+    "712bf12e_00",
+    "73c3b0d8_00",
+    "7d1f7ee8_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "dc2aa30b_00",
+    "df8cc377_00"
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "majority": {
+    "only_haiku": 7,
+    "neither": 32,
+    "both": 12,
+    "only_luna": 8
+   },
+   "expected": {
+    "both": 12.11,
+    "only_luna": 7.56,
+    "only_haiku": 6.89,
+    "neither": 32.44
+   },
+   "points": {
+    "luna": 13.61,
+    "haiku": 12.94
+   },
+   "luna_share": 0.513,
+   "haiku_only_tasks_majority": [
+    "136b0064_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "45a5af55_00",
+    "58f5dbd5_00",
+    "65b59efc_01",
+    "e8686506_00"
+   ]
+  }
+ },
+ "best_of_two": {
+  "all": {
+   "tasks": 158,
+   "majority": {
+    "both": 70,
+    "neither": 52,
+    "only_haiku": 16,
+    "only_luna": 20
+   },
+   "expected": {
+    "both": 69.11,
+    "only_luna": 19.22,
+    "only_haiku": 17.56,
+    "neither": 52.11
+   },
+   "points": {
+    "luna": 53.78,
+    "haiku": 52.11
+   },
+   "luna_share": 0.508,
+   "haiku_only_tasks_majority": [
+    "136b0064_00",
+    "15663ba9_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "58f5dbd5_00",
+    "65b59efc_01",
+    "67636eac_00",
+    "712bf12e_00",
+    "73c3b0d8_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "dc2aa30b_00"
+   ]
+  },
+  "arc1": {
+   "tasks": 99,
+   "majority": {
+    "both": 56,
+    "neither": 21,
+    "only_luna": 11,
+    "only_haiku": 11
+   },
+   "expected": {
+    "both": 55.33,
+    "only_luna": 11.33,
+    "only_haiku": 12.0,
+    "neither": 20.33
+   },
+   "points": {
+    "luna": 39.0,
+    "haiku": 39.67
+   },
+   "luna_share": 0.496,
+   "haiku_only_tasks_majority": [
+    "15663ba9_00",
+    "3391f8c0_00",
+    "3490cc26_00",
+    "67636eac_00",
+    "712bf12e_00",
+    "73c3b0d8_00",
+    "9caba7c3_00",
+    "a57f2f04_00",
+    "aee291af_00",
+    "b20f7c8b_00",
+    "dc2aa30b_00"
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "majority": {
+    "only_haiku": 5,
+    "neither": 31,
+    "both": 14,
+    "only_luna": 9
+   },
+   "expected": {
+    "both": 13.78,
+    "only_luna": 7.89,
+    "only_haiku": 5.56,
+    "neither": 31.78
+   },
+   "points": {
+    "luna": 14.78,
+    "haiku": 12.44
+   },
+   "luna_share": 0.543,
+   "haiku_only_tasks_majority": [
+    "136b0064_00",
+    "1ae2feb7_01",
+    "247ef758_00",
+    "58f5dbd5_00",
+    "65b59efc_01"
+   ]
+  }
+ }
+}

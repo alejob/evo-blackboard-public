@@ -1,0 +1,55 @@
+# TASK-061 cell B: MODEL x SPLIT crossed design.
+# Template is the TASK-060 Luna config; ONLY model_tag and the six seed fields
+# vary across cells. Shape held fixed at p5/g10/5evo/5held to match the
+# gpt-4.1-mini condition shape. NOTE: the team's registered
+# graph_coloring_live_api_gemma.toml uses generations = 2; that shape is NOT
+# used here, because a 2-generation cell is not comparable to a 10-generation
+# one. Deviation recorded deliberately.
+experiment_type = "graph_coloring_evolution"
+seed = 20260707
+output_dir = "runs/gc_x_gemma_split20260707"
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260707
+evolution_count = 5
+held_out_count = 5
+
+[worker]
+backend = "api"
+model_tag = "google/gemma-3-4b-it"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 1
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+timeout = 120
+api_key_env = "OPENROUTER_API_KEY"
+seed = 20260707
+
+[ga]
+population_size = 5
+generations = 10
+max_generations = 10
+early_stopping_enabled = false
+convergence_patience_generations = 3
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "scalar"
+min_nodes = 1
+max_nodes = 6
+fixed_node_count = false
+edge_probability = 0.35
+seed = 20260707
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 4096
+transitive_visibility = false
+seed = 20260707
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 4096
+comparable = true
+seed = 20260707

@@ -1,0 +1,6046 @@
+{
+ "luna": {
+  "summary": {
+   "model_set": "luna",
+   "model": "openai/gpt-6-luna",
+   "mode": "live",
+   "salt": "a50screen",
+   "problems": 425,
+   "why_stopped": null,
+   "classes": {
+    "arc1": {
+     "below": 28,
+     "above_3of3": 59,
+     "above": 21,
+     "band": 43
+    },
+    "arc2t": {
+     "above_3of3": 56,
+     "band": 112,
+     "above": 30,
+     "below": 76
+    }
+   },
+   "classes_all": {
+    "below": 104,
+    "above_3of3": 115,
+    "band": 155,
+    "above": 51
+   },
+   "calls_final": 2205,
+   "failed_after_retry": 0,
+   "attempts": 2205,
+   "attempts_failed": 0,
+   "api_attempts_over_1": 29,
+   "spend_reported_usd": 5.097173,
+   "spend_estimated_usd_unpriced": 0,
+   "cost_per_call_usd": 0.002312,
+   "providers": {
+    "OpenAI": 2205
+   },
+   "service_tiers": {
+    "default": 2205
+   },
+   "elapsed_minutes": 34.1
+  },
+  "classes": {
+   "009d5c81_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "03560426_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "05a7bcf2_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0607ce86_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "08573cc6_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0a2355a6_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0c786b71_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "0e671a1a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0f63c0b9_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1190bc91_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "11dc524f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "11e1fe23_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "12422b43_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "13f06aa5_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "140c817e_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1478ab18_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "14b8e18c_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "15660dd6_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "17829a00_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "17b80ad2_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "17b866bd_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "17b866bd_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "18286ef8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "182e5d0f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "18447a8d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "184a9768_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1a244afd_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1b59e163_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1b8318e3_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1be83260_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1be83260_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1c02dbbe_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1c0d0a4b_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1c56ad9f_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1d61978c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1e5d6875_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1e81d6f9_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1efba499_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2072aba6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "20818e16_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "20fb2937_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "212895b5_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "22208ba4_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "22425bda_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "22806e14_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "230f2e48_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "252143c9_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2546ccf6_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "256b0a75_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "25c199f5_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "25c199f5_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "25e02866_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2601afb7_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2697da3f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "278e5215_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "27f8ce4f_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "292dd178_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2a28add5_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2a5f8217_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2b01abd0_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2b9ef948_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2b9ef948_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2ccd9fef_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2ccd9fef_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2de01db2_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2e65ae53_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2f767503_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2faf500b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "305b1341_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "30f42897_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "310f3251_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3194b014_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "319f2597_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "320afe60_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "320afe60_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "32e9702f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "33067df9_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "332202d5_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "332efdb3_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "337b420f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "337b420f_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "33b52de3_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "342ae2ed_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "342dd610_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "34cfa167_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "34cfa167_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "358ba94e_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "37ce87bb_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "37d3e8b2_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "396d80d7_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3979b1a8_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3a301edc_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3ad05f52_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3bd292e8_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3cd86f4f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3cd86f4f_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3cd86f4f_02": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3d588dc9_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3d6c6e23_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3ee1011a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3f23242b_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "412b6263_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "41ace6b5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "423a55dc_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "42918530_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "42f14c03_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "42f83767_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "42f83767_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "45737921_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "458e3a53_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "465b7d93_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "46c35fc7_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "470c91de_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "47996f11_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "48131b3c_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "48634b99_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "494ef9d7_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "4a1cacc2_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "4aab4007_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "4df5b0ae_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "4e7e0eb9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "4e7e0eb9_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5034a0b5_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "505fff84_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "506d28a5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "50c07299_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "516b51b7_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "522fdd07_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52364a65_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "52df9849_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52df9849_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52fd389e_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "538b439f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "54db823b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "54dc2872_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "551d5bf1_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5587a8d0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5623160b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5751f35e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5792cb4d_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "57edb29d_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "58743b76_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "58c02a16_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "58e15b12_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5a719d11_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ad8a7c0_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5adee1b2_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b37cb25_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b692c0f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b6cbef5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d2a5c43_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d2a5c43_01": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d588b4d_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5d588b4d_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5e6bbc0b_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ecac7f7_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5ecac7f7_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ecac7f7_02": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "604001fa_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "60c09cac_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "60d73be6_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6165ea8f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6165ea8f_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "62b74c02_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6350f1f4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "652646ff_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "668eec9a_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "66ac4c3b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "66f2d22f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "67b4a34d_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "67c52801_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "689c358e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "68bc2e87_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "695367ec_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "696d4842_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6a11f6da_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6a980be1_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6ad5bdfd_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6bcdb01e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6ca952ad_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6cbe9eb8_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6d1d5c90_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6df30ad6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6ffe8f07_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6ffe8f07_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7039b2d7_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "705a3229_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "72a961c9_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "753ea09b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "758abdf0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "782b5218_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "78e78cff_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7953d61e_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "79cce52d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7acdf6d3_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7bb29440_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7d419a02_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7d7772cc_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e2bad24_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e2bad24_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e4d4f7c_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "7e576d6e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7ec998c9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7ee1c6ea_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "80214e03_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "817e6c09_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "825aa9e9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "833966f4_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "83b6b474_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "83eb0a57_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84551f4c_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84551f4c_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84ba50d3_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8597cfd7_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "85b81ff1_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "85fa5666_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8618d23e_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "878187ab_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "87ab05b8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "880c1354_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "88207623_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "8886d717_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "891232d6_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8a6d367c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8abad3cf_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "8b28cd80_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8b28cd80_01": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_02": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_03": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8e301a54_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8ee62060_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8fbca751_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8fff9e47_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "902510d5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "903d1b4a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9344f635_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "93b4f4b3_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "94414823_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9473c6fb_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "95755ff2_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "963c33f8_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9720b24f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "97239e3d_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "973e499e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "973e499e_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9772c176_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "97c75046_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "981add89_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9841fdad_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "984d8a3e_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "985ae207_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "98c475bf_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "992798f6_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9968a131_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "996ec1f3_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "99caaf76_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9a4bb226_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9b30e358_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9b5080bb_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9ba4a9aa_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9caf5b84_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9ddd00f0_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9def23fe_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f41bd9c_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f5f939b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f669b64_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f8de559_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a04b2602_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a09f6c25_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a09f6c25_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a1aa0c1e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a2d730bd_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a416fc5b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a644e277_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a680ac02_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a6953f00_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "a834deea_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a934301b_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "aa62e3f4_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "aaecdb9a_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "aaef0977_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "abbfd121_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ac0c2ac3_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ac605cbb_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ac6f9922_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ad173014_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ad38a9d0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ad3b40cf_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ae58858e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af22c60d_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "af24b4cc_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af726779_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af726779_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "af726779_02": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "afe3afe9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b0f4d537_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b1986d4b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b25e450b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b2bc3ffd_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b5bb5719_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b71a7747_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7256dcd_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b745798f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b74ca5d1_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b74ca5d1_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7955b3c_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7955b3c_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7cb93ac_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7f8a4d8_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b9630600_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ba1aa698_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ba9d41b8_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bae5c565_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bb52a14b_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bc93ec48_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bcb3040b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bd283c4a_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bd5af378_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "be03b35f_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bf699163_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bf89d739_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c1990cce_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c3202e5a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c35c1b4c_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c3fa4749_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c3fa4749_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c4d1a9ae_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c6141b15_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c61be7dc_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c64f1187_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c663677b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c7d4e6ad_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c803e39c_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c8b7cc0f_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c920a713_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c9680e90_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ca8f78db_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "cad67732_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cb227835_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "cc9053aa_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cf133acc_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cf5fd0ad_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cfb2ce5a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d255d7a7_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d37a1ef5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "d6542281_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d6542281_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d6e50e54_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d749d46f_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d753a70b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d93c6891_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d94c3b52_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d968ffd4_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d968ffd4_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "da6e95e5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "da6e95e5_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "db118e2a_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "db615bd4_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "db7260a4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "dc46ea44_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "dce56571_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "de493100_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "df978a02_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "df9fd884_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e048c9ed_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e0fb7511_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e1d2900e_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e21a174a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e21a174a_01": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e39e9282_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e3f79277_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e3fe1151_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4075551_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e45ef808_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4888269_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4888269_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4941b18_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e57337a4_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e5790162_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e5c44e8f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e6de6e8f_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e729b7be_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e734a0e8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e760a62e_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e78887d1_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e7a25a18_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e7b06bea_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e84fef15_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e872b94a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e88171ec_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e95e3d8e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e9ac8c9e_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e9bb6954_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e9fc42f2_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e9fc42f2_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ea9794b1_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ecb67b6d_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "edcc2ff0_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0100645_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0df5ff0_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0f8a26d_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f18ec8cc_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f18ec8cc_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f1bcbc2c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f28a3cbb_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f341894c_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f3e14006_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f3e14006_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f823c43c_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f8cc533f_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f8cc533f_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f8f52ecc_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f8f52ecc_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f9a67cb5_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fafd9572_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "fbf15a0b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fbf15a0b_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fc10701f_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fc4aaf52_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fd02da9e_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "fe45cba4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ff2825db_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ff2825db_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   }
+  }
+ },
+ "haiku": {
+  "summary": {
+   "model_set": "haiku",
+   "model": "anthropic/claude-haiku-5.5",
+   "mode": "live",
+   "salt": "a50screen",
+   "problems": 425,
+   "why_stopped": null,
+   "classes": {
+    "arc1": {
+     "above_3of3": 72,
+     "below": 17,
+     "above": 24,
+     "band": 38
+    },
+    "arc2t": {
+     "band": 78,
+     "above_3of3": 61,
+     "below": 91,
+     "above": 44
+    }
+   },
+   "classes_all": {
+    "band": 116,
+    "above_3of3": 133,
+    "below": 108,
+    "above": 68
+   },
+   "calls_final": 2151,
+   "failed_after_retry": 0,
+   "attempts": 2152,
+   "attempts_failed": 1,
+   "api_attempts_over_1": 32,
+   "spend_reported_usd": 7.040106,
+   "spend_estimated_usd_unpriced": 0,
+   "cost_per_call_usd": 0.003273,
+   "providers": {
+    "Anthropic": 2152
+   },
+   "service_tiers": {
+    "default": 2152
+   },
+   "elapsed_minutes": 27.9
+  },
+  "classes": {
+   "009d5c81_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "03560426_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "05a7bcf2_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0607ce86_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "08573cc6_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0a2355a6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "0c786b71_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "0e671a1a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "0f63c0b9_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1190bc91_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "11dc524f_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "11e1fe23_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "12422b43_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "13f06aa5_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "140c817e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1478ab18_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "14b8e18c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "15660dd6_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "17829a00_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "17b80ad2_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "17b866bd_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "17b866bd_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "18286ef8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "182e5d0f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "18447a8d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "184a9768_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1a244afd_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1b59e163_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1b8318e3_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1be83260_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1be83260_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1c02dbbe_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1c0d0a4b_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1c56ad9f_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1d61978c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1e5d6875_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "1e81d6f9_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "1efba499_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2072aba6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "20818e16_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "20fb2937_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "212895b5_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "22208ba4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "22425bda_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "22806e14_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "230f2e48_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "252143c9_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2546ccf6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "256b0a75_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "25c199f5_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "25c199f5_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "25e02866_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2601afb7_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2697da3f_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "278e5215_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "27f8ce4f_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "292dd178_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2a28add5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2a5f8217_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2b01abd0_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "2b9ef948_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2b9ef948_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2ccd9fef_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2ccd9fef_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2de01db2_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2e65ae53_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2f767503_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "2faf500b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "305b1341_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "30f42897_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "310f3251_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3194b014_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "319f2597_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "320afe60_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "320afe60_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "32e9702f_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "33067df9_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "332202d5_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "332efdb3_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "337b420f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "337b420f_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "33b52de3_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "342ae2ed_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "342dd610_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "34cfa167_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "34cfa167_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "358ba94e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "37ce87bb_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "37d3e8b2_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "396d80d7_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3979b1a8_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3a301edc_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3ad05f52_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3bd292e8_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3cd86f4f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3cd86f4f_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3cd86f4f_02": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3d588dc9_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3d6c6e23_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "3ee1011a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "3f23242b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "412b6263_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "41ace6b5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "423a55dc_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "42918530_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "42f14c03_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "42f83767_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "42f83767_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "45737921_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "458e3a53_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "465b7d93_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "46c35fc7_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "470c91de_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "47996f11_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "48131b3c_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "48634b99_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "494ef9d7_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "4a1cacc2_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "4aab4007_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "4df5b0ae_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "4e7e0eb9_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "4e7e0eb9_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5034a0b5_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "505fff84_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "506d28a5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "50c07299_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "516b51b7_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "522fdd07_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52364a65_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52df9849_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52df9849_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "52fd389e_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "538b439f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "54db823b_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "54dc2872_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "551d5bf1_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5587a8d0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5623160b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5751f35e_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5792cb4d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "57edb29d_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "58743b76_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "58c02a16_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "58e15b12_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5a719d11_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ad8a7c0_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5adee1b2_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b37cb25_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b692c0f_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5b6cbef5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d2a5c43_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d2a5c43_01": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5d588b4d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5d588b4d_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5e6bbc0b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ecac7f7_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "5ecac7f7_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "5ecac7f7_02": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "604001fa_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "60c09cac_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "60d73be6_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6165ea8f_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6165ea8f_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "62b74c02_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6350f1f4_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "652646ff_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "668eec9a_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "66ac4c3b_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "66f2d22f_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "67b4a34d_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "67c52801_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "689c358e_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "68bc2e87_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "695367ec_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "696d4842_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6a11f6da_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6a980be1_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6ad5bdfd_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6bcdb01e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6ca952ad_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6cbe9eb8_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6d1d5c90_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6df30ad6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "6ffe8f07_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "6ffe8f07_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7039b2d7_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "705a3229_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "72a961c9_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "753ea09b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "758abdf0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "782b5218_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "78e78cff_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7953d61e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "79cce52d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7acdf6d3_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7bb29440_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "7d419a02_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7d7772cc_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e2bad24_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e2bad24_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7e4d4f7c_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "7e576d6e_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7ec998c9_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "7ee1c6ea_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "80214e03_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "817e6c09_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "825aa9e9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "833966f4_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "83b6b474_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "83eb0a57_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84551f4c_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84551f4c_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "84ba50d3_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8597cfd7_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "85b81ff1_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "85fa5666_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8618d23e_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "878187ab_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "87ab05b8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "880c1354_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "88207623_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8886d717_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "891232d6_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8a6d367c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8abad3cf_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8b28cd80_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8b28cd80_01": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_02": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8dab14c2_03": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8e301a54_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "8ee62060_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8fbca751_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "8fff9e47_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "902510d5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "903d1b4a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9344f635_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "93b4f4b3_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "94414823_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9473c6fb_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "95755ff2_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "963c33f8_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9720b24f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "97239e3d_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "973e499e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "973e499e_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9772c176_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "97c75046_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "981add89_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9841fdad_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "984d8a3e_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "985ae207_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "98c475bf_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "992798f6_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9968a131_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "996ec1f3_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "99caaf76_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9a4bb226_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9b30e358_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9b5080bb_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9ba4a9aa_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9caf5b84_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9ddd00f0_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "9def23fe_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f41bd9c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f5f939b_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f669b64_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "9f8de559_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "a04b2602_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "a09f6c25_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a09f6c25_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a1aa0c1e_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a2d730bd_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a416fc5b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a644e277_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a680ac02_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a6953f00_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "a834deea_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "a934301b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "aa62e3f4_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "aaecdb9a_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "aaef0977_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "abbfd121_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ac0c2ac3_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ac605cbb_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ac6f9922_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ad173014_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ad38a9d0_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "ad3b40cf_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ae58858e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af22c60d_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "af24b4cc_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af726779_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "af726779_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "af726779_02": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "afe3afe9_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b0f4d537_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b1986d4b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b25e450b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b2bc3ffd_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b5bb5719_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b71a7747_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7256dcd_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b745798f_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b74ca5d1_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b74ca5d1_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7955b3c_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b7955b3c_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "b7cb93ac_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b7f8a4d8_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "b9630600_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ba1aa698_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ba9d41b8_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bae5c565_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bb52a14b_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bc93ec48_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bcb3040b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "bd283c4a_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bd5af378_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "be03b35f_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bf699163_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "bf89d739_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c1990cce_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c3202e5a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c35c1b4c_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c3fa4749_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c3fa4749_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c4d1a9ae_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c6141b15_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c61be7dc_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c64f1187_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c663677b_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c7d4e6ad_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c803e39c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c8b7cc0f_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "c920a713_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "c9680e90_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ca8f78db_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cad67732_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cb227835_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cc9053aa_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cf133acc_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cf5fd0ad_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "cfb2ce5a_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d255d7a7_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d37a1ef5_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "d6542281_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d6542281_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d6e50e54_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d749d46f_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d753a70b_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d93c6891_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d94c3b52_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d968ffd4_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "d968ffd4_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "da6e95e5_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "da6e95e5_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "db118e2a_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "db615bd4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "db7260a4_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "dc46ea44_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "dce56571_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "de493100_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "df978a02_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "df9fd884_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e048c9ed_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e0fb7511_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e1d2900e_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e21a174a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e21a174a_01": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e39e9282_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e3f79277_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e3fe1151_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4075551_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e45ef808_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e4888269_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4888269_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e4941b18_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e57337a4_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e5790162_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e5c44e8f_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e6de6e8f_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e729b7be_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e734a0e8_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e760a62e_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 5,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e78887d1_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e7a25a18_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e7b06bea_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e84fef15_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e872b94a_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e88171ec_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e95e3d8e_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e9ac8c9e_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "e9bb6954_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e9fc42f2_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "e9fc42f2_01": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ea9794b1_00": {
+    "source": "arc1",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ecb67b6d_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "edcc2ff0_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0100645_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0df5ff0_00": {
+    "source": "arc1",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f0f8a26d_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f18ec8cc_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f18ec8cc_01": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f1bcbc2c_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f28a3cbb_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f341894c_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f3e14006_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f3e14006_01": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f823c43c_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f8cc533f_00": {
+    "source": "arc2t",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f8cc533f_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f8f52ecc_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "f8f52ecc_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "f9a67cb5_00": {
+    "source": "arc1",
+    "class": "below",
+    "solved": 0,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fafd9572_00": {
+    "source": "arc1",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "fbf15a0b_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 3,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fbf15a0b_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fc10701f_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fc4aaf52_00": {
+    "source": "arc2t",
+    "class": "above_3of3",
+    "solved": 3,
+    "attempts": 3,
+    "failed": 0
+   },
+   "fd02da9e_00": {
+    "source": "arc2t",
+    "class": "above",
+    "solved": 4,
+    "attempts": 6,
+    "failed": 0
+   },
+   "fe45cba4_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ff2825db_00": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 1,
+    "attempts": 6,
+    "failed": 0
+   },
+   "ff2825db_01": {
+    "source": "arc2t",
+    "class": "band",
+    "solved": 2,
+    "attempts": 6,
+    "failed": 0
+   }
+  }
+ }
+}

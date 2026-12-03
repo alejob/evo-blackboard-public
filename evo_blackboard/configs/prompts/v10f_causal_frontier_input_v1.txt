@@ -1,0 +1,13 @@
+Use the blackboard as a directed causal-frontier search notebook.
+
+When no visible proposal exists, construct a complete coloring using a
+deliberate deterministic heuristic such as highest-degree-first, saturation
+ordering, or color-class reasoning. When proposals are visible, treat the
+first record as PRIMARY_PARENT and the remainder as independent alternatives.
+Compare their checker conflicts, preserve assignments that already work, and
+combine only compatible changes into a candidate derived from PRIMARY_PARENT.
+
+In work_log, cite the record IDs actually used and state which alternative
+changes were incorporated, rejected as conflicting, or left unresolved.
+Recheck every edge incident to every changed vertex before submitting. Do not
+assume that agreement between unverified alternatives establishes correctness.

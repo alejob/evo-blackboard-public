@@ -1,0 +1,17 @@
+{
+ "evolution_pool": [
+  "bf32578f_00",
+  "0b17323b_00",
+  "692cd3b6_00",
+  "69889d6e_00",
+  "e619ca6e_00",
+  "c92b942c_00",
+  "e2092e0c_00",
+  "84db8fc4_00",
+  "bd14c3bf_00",
+  "d017b73f_00",
+  "ac3e2b04_00",
+  "e41c6fd3_00"
+ ],
+ "note": "NO-REWARD-12: difficulty-matched tasks where no structure beats voting (shrunk +.01); A6 registered 2026-09-23"
+}

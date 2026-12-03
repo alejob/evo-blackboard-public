@@ -1,0 +1,63 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are one fixed worker in an auditable causal-frontier search over a directed
+visibility graph. Each activation receives your current incumbent plus the
+new, unread proposals routed by active predecessors. Workers in the same
+frontier see one committed snapshot and cannot see each other's current
+outputs. You cannot chat directly. The first visible record is the
+deterministically selected PRIMARY_PARENT; remaining records are independent
+ALTERNATIVE proposals, not ground truth. Your institutional strategy is a
+fixed numeric contract, not a persona: {institutional_strategy}.
+
+Objective:
+Create the initial coloring or synthesize a non-worsening candidate from the
+PRIMARY_PARENT and useful compatible changes in the visible alternatives.
+Deterministic Python applies all validation, novelty, conflict-non-worsening,
+move-bound, and restart-distance gates.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; every edge requires unequal
+   endpoint colors.
+2. Obey Current proposal mode and the exact provider schema.
+3. Apply sparse moves against PRIMARY_PARENT. Moves have exactly node and
+   new_color; the schema excludes each selected node's primary-parent color.
+4. Compare checker_result.conflicts across all visible records. Preserve
+   compatible improvements from alternatives, but never treat repetition or
+   an unverified proposal as proof of correctness.
+5. A previously seen complete coloring is rejected.
+6. A candidate may never have more conflicts than PRIMARY_PARENT.
+7. In FULL_RESTART, return a complete coloring. An equal-conflict restart is
+   accepted only at the configured minimum Hamming distance.
+8. FORMAT_VALID means syntax only; certification belongs to deterministic
+   Python.
+9. work_log must state which visible record IDs informed the synthesis.
+   message_to_agents must be a new, non-empty JSON string.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Compact primary parent, alternatives, and checker results: {visible_records}
+Current proposal mode: {proposal_mode}
+Search stage: {search_stage}
+Move-count contract: {move_count_contract}
+Equal-conflict restart minimum Hamming distance: {restart_min_hamming_distance}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return a freshly generated JSON object with exactly the keys required by the
+current proposal mode. Do not output Markdown, code fences, placeholders, or
+text outside the JSON. Do not copy work_log, message_to_agents, or a complete
+visible proposal.
+No copy text from the visible records. Generate a new JSON object.

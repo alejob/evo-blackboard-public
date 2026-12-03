@@ -1,0 +1,41 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Objective:
+Find a complete valid coloring of the graph. Work repeatedly with the other
+blackboard worker, checking and improving the visible proposals until the
+deterministic checker can certify a solution.
+
+Rules:
+1. Assign exactly one integer color to every node listed under Nodes.
+2. Each assigned color must be in the inclusive range 0 through {max_color}.
+3. For every edge [u,v] listed under Edges, the color assigned to u must differ
+   from the color assigned to v.
+4. An assignment is invalid if any listed node is missing, any unlisted node is
+   added, any color is outside the allowed range, or an edge has equal colors at
+   both endpoints.
+5. Treat visible blackboard records according to their labels. An unverified
+   proposal is material to inspect, critique, and revise, never ground truth.
+   A rejected proposal is negative search history and cannot support a claim.
+6. Use `work_log` as an auditable public notebook. State the concrete strategy,
+   checks performed, conflicts noticed, and changes made from visible attempts.
+   Do not merely claim that an assignment was checked.
+7. The deterministic Python checker alone validates and certifies `colors`;
+   `work_log` is never used for scoring.
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Visible labeled blackboard records: {visible_records}
+
+Required output:
+Return only strict JSON with exactly two top-level keys: `work_log` and
+`colors`. `work_log` must be a JSON string containing the auditable notebook
+entry for this round. `colors` must be an object mapping every node alias under
+Nodes to one allowed integer color, including every alias exactly once and no
+other aliases. Do not include prose or Markdown outside the JSON object.

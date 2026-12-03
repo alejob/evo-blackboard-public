@@ -1,0 +1,18 @@
+{
+ "evolution_pool": [
+  "1acc24af_00",
+  "3391f8c0_00",
+  "3490cc26_00",
+  "40f6cd08_00",
+  "414297c0_00",
+  "42a15761_00",
+  "73c3b0d8_00",
+  "7d1f7ee8_00",
+  "a57f2f04_00",
+  "ac3e2b04_00",
+  "bd14c3bf_00",
+  "c87289bb_00",
+  "f5aa3634_00"
+ ],
+ "note": "A39 confirmation tasks, arc1: Gemma 4 31B 10-agent curve tasks with in-run solo rate in [.05, .50] (A10's rule, scripts/a30/cells.confirm_ids)"
+}

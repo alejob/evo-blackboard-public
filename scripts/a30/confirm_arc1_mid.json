@@ -1,0 +1,12 @@
+{
+ "evolution_pool": [
+  "00dbd492_00",
+  "103eff5b_00",
+  "1e97544e_00",
+  "2c737e39_00",
+  "2f0c5170_00",
+  "99306f82_00",
+  "df8cc377_00"
+ ],
+ "note": "A30 cell confirmation, arc1_mid: every curve task with in-run Claude Haiku 5.5 solo in [.05, .50] (A10's rule, fixed before the curve ran); 7 of 51 tasks"
+}

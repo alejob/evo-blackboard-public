@@ -1,0 +1,6 @@
+{
+  "version": "arc_token_confirmation_v1.0.0",
+  "task": "Infer the transformation from the ARC demonstration input/output grids. Predict the output grid for the test input.\nDemonstrations: {examples}\nTest input: {input}",
+  "board": "Available blackboard records: {records}\nThese are unverified proposals, not known answers. Any or all may be wrong. You may adopt a proposal or derive your own answer. An empty list means no earlier proposals are available.",
+  "reply": "Reply with JSON only following this schema, including its grid dimensions and rationale length limits: {schema}. No prose outside the JSON."
+}

@@ -1,0 +1,452 @@
+{
+ "P1": {
+  "C_by_seed": {
+   "103001": 0.0774,
+   "103002": 0.1032
+  },
+  "mean_C": 0.0903,
+  "all_seeds_positive": true,
+  "threshold": 0.035,
+  "MET": true
+ },
+ "P2_P3_structure": {
+  "share_deliberating": {
+   "103001": {
+    "HILL_sel_minus_ctl": -0.0278,
+    "NOREWARD_sel_minus_ctl": -0.0278,
+    "diff_in_diff": 0.0,
+    "NOREWARD_control_range": [
+     0.6666666666666666,
+     1.0
+    ]
+   },
+   "103002": {
+    "HILL_sel_minus_ctl": 0.0833,
+    "NOREWARD_sel_minus_ctl": 0.0833,
+    "diff_in_diff": 0.0,
+    "NOREWARD_control_range": [
+     0.6666666666666666,
+     0.9166666666666666
+    ]
+   }
+  },
+  "read_all_among_deliberating": {
+   "103001": {
+    "HILL_sel_minus_ctl": 0.6338,
+    "NOREWARD_sel_minus_ctl": 0.5126,
+    "diff_in_diff": 0.1212,
+    "NOREWARD_control_range": [
+     0.09090909090909091,
+     0.6666666666666666
+    ]
+   },
+   "103002": {
+    "HILL_sel_minus_ctl": 0.0965,
+    "NOREWARD_sel_minus_ctl": -0.598,
+    "diff_in_diff": 0.6945,
+    "NOREWARD_control_range": [
+     0.4,
+     0.9090909090909091
+    ]
+   }
+  },
+  "five_proposers_among_deliberating": {
+   "103001": {
+    "HILL_sel_minus_ctl": -0.053,
+    "NOREWARD_sel_minus_ctl": -0.053,
+    "diff_in_diff": 0.0,
+    "NOREWARD_control_range": [
+     0.0,
+     0.2222222222222222
+    ]
+   },
+   "103002": {
+    "HILL_sel_minus_ctl": 0.0389,
+    "NOREWARD_sel_minus_ctl": -0.903,
+    "diff_in_diff": 0.9419,
+    "NOREWARD_control_range": [
+     0.375,
+     1.0
+    ]
+   }
+  },
+  "prc_among_deliberating": {
+   "103001": {
+    "HILL_sel_minus_ctl": 0.7677,
+    "NOREWARD_sel_minus_ctl": 0.6566,
+    "diff_in_diff": 0.1111,
+    "NOREWARD_control_range": [
+     0.08333333333333333,
+     0.6666666666666666
+    ]
+   },
+   "103002": {
+    "HILL_sel_minus_ctl": 0.3788,
+    "NOREWARD_sel_minus_ctl": -0.5606,
+    "diff_in_diff": 0.9394,
+    "NOREWARD_control_range": [
+     0.5,
+     0.7272727272727273
+    ]
+   }
+  }
+ },
+ "pairing_checks": {
+  "103001": {
+   "gen0_identical": true,
+   "control_sequence_identical": true,
+   "generations_compared": 8
+  },
+  "103002": {
+   "gen0_identical": true,
+   "control_sequence_identical": true,
+   "generations_compared": 8
+  }
+ },
+ "runs": {
+  "hill_seed103001": {
+   "run": "/Users/kvallier/Desktop/evo-blackboard-a2/runs/a10/A/hill_seed103001",
+   "generations": 8,
+   "reconciliation_all_ok": true,
+   "failed_calls": 1,
+   "gap_by_generation": [
+    -0.0208,
+    0.0764,
+    0.0416,
+    0.1458,
+    0.1319,
+    0.1111,
+    0.1667,
+    0.2222
+   ],
+   "gen0_gap_noise_floor": -0.0208,
+   "G_mean_gap_gens_1_to_end": 0.128,
+   "selection_by_generation": [
+    0.4514,
+    0.5486,
+    0.5972,
+    0.7569,
+    0.7083,
+    0.5833,
+    0.6111,
+    0.5625
+   ],
+   "control_by_generation": [
+    0.4722,
+    0.4722,
+    0.5556,
+    0.6111,
+    0.5764,
+    0.4722,
+    0.4444,
+    0.3403
+   ],
+   "voting_on_pools_by_generation": [
+    0.4167,
+    0.3333,
+    0.4167,
+    0.5,
+    0.5,
+    0.25,
+    0.5,
+    0.3333
+   ],
+   "structure_last3": {
+    "share_deliberating": {
+     "selection_last3": 0.9444444444444444,
+     "control_last3": 0.9722222222222222,
+     "sel_minus_ctl": -0.0278,
+     "control_range_all_gens": [
+      0.6666666666666666,
+      1.0
+     ]
+    },
+    "read_all_among_deliberating": {
+     "selection_last3": 0.9141414141414141,
+     "control_last3": 0.28030303030303033,
+     "sel_minus_ctl": 0.6338,
+     "control_range_all_gens": [
+      0.09090909090909091,
+      0.6666666666666666
+     ]
+    },
+    "five_proposers_among_deliberating": {
+     "selection_last3": 0.030303030303030304,
+     "control_last3": 0.08333333333333333,
+     "sel_minus_ctl": -0.053,
+     "control_range_all_gens": [
+      0.0,
+      0.2222222222222222
+     ]
+    },
+    "prc_among_deliberating": {
+     "selection_last3": 0.9696969696969697,
+     "control_last3": 0.20202020202020202,
+     "sel_minus_ctl": 0.7677,
+     "control_range_all_gens": [
+      0.08333333333333333,
+      0.6666666666666666
+     ]
+    }
+   }
+  },
+  "noreward_seed103001": {
+   "run": "/Users/kvallier/Desktop/evo-blackboard-a2/runs/a10/A/noreward_seed103001",
+   "generations": 8,
+   "reconciliation_all_ok": true,
+   "failed_calls": 0,
+   "gap_by_generation": [
+    -0.0208,
+    0.007,
+    -0.0208,
+    0.0625,
+    0.0486,
+    0.1181,
+    0.0208,
+    0.1181
+   ],
+   "gen0_gap_noise_floor": -0.0208,
+   "G_mean_gap_gens_1_to_end": 0.0506,
+   "selection_by_generation": [
+    0.4375,
+    0.4514,
+    0.4514,
+    0.4583,
+    0.4514,
+    0.5417,
+    0.4514,
+    0.4306
+   ],
+   "control_by_generation": [
+    0.4583,
+    0.4444,
+    0.4722,
+    0.3958,
+    0.4028,
+    0.4236,
+    0.4306,
+    0.3125
+   ],
+   "voting_on_pools_by_generation": [
+    0.4167,
+    0.4167,
+    0.5,
+    0.5833,
+    0.5,
+    0.5833,
+    0.4167,
+    0.4167
+   ],
+   "structure_last3": {
+    "share_deliberating": {
+     "selection_last3": 0.9444444444444444,
+     "control_last3": 0.9722222222222222,
+     "sel_minus_ctl": -0.0278,
+     "control_range_all_gens": [
+      0.6666666666666666,
+      1.0
+     ]
+    },
+    "read_all_among_deliberating": {
+     "selection_last3": 0.7929292929292929,
+     "control_last3": 0.28030303030303033,
+     "sel_minus_ctl": 0.5126,
+     "control_range_all_gens": [
+      0.09090909090909091,
+      0.6666666666666666
+     ]
+    },
+    "five_proposers_among_deliberating": {
+     "selection_last3": 0.030303030303030304,
+     "control_last3": 0.08333333333333333,
+     "sel_minus_ctl": -0.053,
+     "control_range_all_gens": [
+      0.0,
+      0.2222222222222222
+     ]
+    },
+    "prc_among_deliberating": {
+     "selection_last3": 0.8585858585858586,
+     "control_last3": 0.20202020202020202,
+     "sel_minus_ctl": 0.6566,
+     "control_range_all_gens": [
+      0.08333333333333333,
+      0.6666666666666666
+     ]
+    }
+   }
+  },
+  "hill_seed103002": {
+   "run": "/Users/kvallier/Desktop/evo-blackboard-a2/runs/a10/A/hill_seed103002",
+   "generations": 8,
+   "reconciliation_all_ok": true,
+   "failed_calls": 0,
+   "gap_by_generation": [
+    -0.0417,
+    0.0625,
+    0.125,
+    0.0555,
+    -0.0486,
+    0.1528,
+    0.0,
+    0.1042
+   ],
+   "gen0_gap_noise_floor": -0.0417,
+   "G_mean_gap_gens_1_to_end": 0.0645,
+   "selection_by_generation": [
+    0.4514,
+    0.6042,
+    0.7986,
+    0.5833,
+    0.5764,
+    0.7847,
+    0.625,
+    0.7014
+   ],
+   "control_by_generation": [
+    0.4931,
+    0.5417,
+    0.6736,
+    0.5278,
+    0.625,
+    0.6319,
+    0.625,
+    0.5972
+   ],
+   "voting_on_pools_by_generation": [
+    0.3333,
+    0.3333,
+    0.4167,
+    0.25,
+    0.5,
+    0.4167,
+    0.25,
+    0.5
+   ],
+   "structure_last3": {
+    "share_deliberating": {
+     "selection_last3": 0.9722222222222222,
+     "control_last3": 0.8888888888888888,
+     "sel_minus_ctl": 0.0833,
+     "control_range_all_gens": [
+      0.6666666666666666,
+      0.9166666666666666
+     ]
+    },
+    "read_all_among_deliberating": {
+     "selection_last3": 0.9722222222222222,
+     "control_last3": 0.8757575757575757,
+     "sel_minus_ctl": 0.0965,
+     "control_range_all_gens": [
+      0.4,
+      0.9090909090909091
+     ]
+    },
+    "five_proposers_among_deliberating": {
+     "selection_last3": 0.9419191919191919,
+     "control_last3": 0.9030303030303031,
+     "sel_minus_ctl": 0.0389,
+     "control_range_all_gens": [
+      0.375,
+      1.0
+     ]
+    },
+    "prc_among_deliberating": {
+     "selection_last3": 0.9696969696969697,
+     "control_last3": 0.5909090909090909,
+     "sel_minus_ctl": 0.3788,
+     "control_range_all_gens": [
+      0.5,
+      0.7272727272727273
+     ]
+    }
+   }
+  },
+  "noreward_seed103002": {
+   "run": "/Users/kvallier/Desktop/evo-blackboard-a2/runs/a10/A/noreward_seed103002",
+   "generations": 8,
+   "reconciliation_all_ok": true,
+   "failed_calls": 0,
+   "gap_by_generation": [
+    0.0209,
+    0.0069,
+    -0.1041,
+    -0.0556,
+    -0.0209,
+    -0.0487,
+    -0.0277,
+    -0.0208
+   ],
+   "gen0_gap_noise_floor": 0.0209,
+   "G_mean_gap_gens_1_to_end": -0.0387,
+   "selection_by_generation": [
+    0.4931,
+    0.5069,
+    0.5417,
+    0.4444,
+    0.3958,
+    0.3819,
+    0.4792,
+    0.3681
+   ],
+   "control_by_generation": [
+    0.4722,
+    0.5,
+    0.6458,
+    0.5,
+    0.4167,
+    0.4306,
+    0.5069,
+    0.3889
+   ],
+   "voting_on_pools_by_generation": [
+    0.5,
+    0.5,
+    0.5833,
+    0.5,
+    0.4167,
+    0.4167,
+    0.5,
+    0.4167
+   ],
+   "structure_last3": {
+    "share_deliberating": {
+     "selection_last3": 0.9722222222222222,
+     "control_last3": 0.8888888888888888,
+     "sel_minus_ctl": 0.0833,
+     "control_range_all_gens": [
+      0.6666666666666666,
+      0.9166666666666666
+     ]
+    },
+    "read_all_among_deliberating": {
+     "selection_last3": 0.2777777777777778,
+     "control_last3": 0.8757575757575757,
+     "sel_minus_ctl": -0.598,
+     "control_range_all_gens": [
+      0.4,
+      0.9090909090909091
+     ]
+    },
+    "five_proposers_among_deliberating": {
+     "selection_last3": 0.0,
+     "control_last3": 0.9030303030303031,
+     "sel_minus_ctl": -0.903,
+     "control_range_all_gens": [
+      0.375,
+      1.0
+     ]
+    },
+    "prc_among_deliberating": {
+     "selection_last3": 0.030303030303030304,
+     "control_last3": 0.5909090909090909,
+     "sel_minus_ctl": -0.5606,
+     "control_range_all_gens": [
+      0.5,
+      0.7272727272727273
+     ]
+    }
+   }
+  }
+ }
+}

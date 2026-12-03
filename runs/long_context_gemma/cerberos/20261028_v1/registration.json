@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "a41": 592,
+    "a42_test1_one_context": 592
+  },
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "baseline_status": "Exact A40 not run; comparisons remain pending. No A40 calls in this allocation.",
+  "boards": 592,
+  "completion_cap": 65536,
+  "context": 90112,
+  "day_gpus": 6,
+  "deadline": "2026-10-30T02:57:39.059998-03:00",
+  "inference_calls": 0,
+  "initial_gpus": 7,
+  "manifest_sha256": "7133317c89a60b1b2e486ae095bdafcf514d5a622d68836323854ccdc6195aef",
+  "night_admission_until": "2026-10-28T05:00:00-03:00",
+  "offline_checks": "69 passed,1skipped plus six final adapter regressions; independent static review passed; no live models",
+  "protocol_sha256": "861d9751b06c34dd5d2609638ea90cd3006530d14455a65f6b5a9468d28d3229",
+  "reduce_at": "2026-10-28T07:00:00-03:00",
+  "registered_at": "2026-10-28T02:57:39.059998-03:00",
+  "registered_before_inference": true,
+  "setting": "thinking_65536; no high/xhigh flag exists for this Gemma condition",
+  "source_host": "cerberos",
+  "tasks": 37
+}

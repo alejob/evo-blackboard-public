@@ -1,0 +1,2263 @@
+{
+  "analysis": "average replicates by instance and instances by task family; 10000 paired family bootstrap draws, seed 2026112201",
+  "call_settings": "temp=1; top_p=1; thinking on; max completion=32768; local BF16; no transport retry",
+  "calls_per_gpu_in_flight": 16,
+  "condition": "gemma_fresh_a39_tokens_v1",
+  "decision": "primary 95% lower bound above 0 AND 95% of pools reach token target AND at most 5% calls failed. Otherwise not confirmed. No automatic evolution.",
+  "failures": "known unusable responses abstain; missing usage or uncertain outcome halt the shard for audit",
+  "judges": 5,
+  "max_solo": 24,
+  "operator_sha256": "6cea7cf21f5ddd7464c1c7ca1f6a9fe9bb32b938a4aef76673921b78bbdaa5fe",
+  "pool_assignment": [
+    [
+      [
+        "arc1",
+        "1acc24af_00",
+        0
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        0
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        0
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        0
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        0
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        1
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        1
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        1
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        1
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        2
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        2
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        2
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        2
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        3
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        3
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        3
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        3
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        4
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        4
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        4
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        4
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        5
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        5
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        5
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        5
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        6
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        6
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        6
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        6
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        6
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        7
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        7
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        7
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        7
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        8
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        8
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        8
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        8
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        9
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        9
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        9
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        9
+      ]
+    ],
+    [
+      [
+        "arc1",
+        "3391f8c0_00",
+        0
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        0
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        0
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        0
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        1
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        1
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        1
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        1
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        1
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        2
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        2
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        2
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        2
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        3
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        3
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        3
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        3
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        4
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        4
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        4
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        4
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        5
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        5
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        5
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        5
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        6
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        6
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        6
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        6
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        7
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        7
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        7
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        7
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        7
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        8
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        8
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        8
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        8
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        9
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        9
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        9
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        9
+      ]
+    ],
+    [
+      [
+        "arc1",
+        "3490cc26_00",
+        0
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        0
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        0
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        0
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        1
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        1
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        1
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        1
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        2
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        2
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        2
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        2
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        2
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        3
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        3
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        3
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        3
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        4
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        4
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        4
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        4
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        5
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        5
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        5
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        5
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        6
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        6
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        6
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        6
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        7
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        7
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        7
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        7
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        8
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        8
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        8
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        8
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        8
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        9
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        9
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        9
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        9
+      ]
+    ],
+    [
+      [
+        "arc1",
+        "40f6cd08_00",
+        0
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        0
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        0
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        0
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        1
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        1
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        1
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        1
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        2
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        2
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        2
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        2
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        3
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        3
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        3
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        3
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        3
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        4
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        4
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        4
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        4
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        5
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        5
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        5
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        5
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        6
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        6
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        6
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        6
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        7
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        7
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        7
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        7
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        8
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        8
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        8
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        8
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        9
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        9
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        9
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        9
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        9
+      ]
+    ],
+    [
+      [
+        "arc1",
+        "414297c0_00",
+        0
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        0
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        0
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        0
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        1
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        1
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        1
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        1
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        2
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        2
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        2
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        2
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        3
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        3
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        3
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        3
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        4
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        4
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        4
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        4
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        4
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        5
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        5
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        5
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        5
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        6
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        6
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        6
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        6
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        7
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        7
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        7
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        7
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        8
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        8
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        8
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        8
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        9
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        9
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        9
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        9
+      ]
+    ],
+    [
+      [
+        "arc1",
+        "42a15761_00",
+        0
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        0
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        0
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        0
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        0
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        1
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        1
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        1
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        1
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        1
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        2
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        2
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        2
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        2
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        2
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        3
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        3
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        3
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        3
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        3
+      ],
+      [
+        "arc1",
+        "3391f8c0_00",
+        4
+      ],
+      [
+        "arc1",
+        "7d1f7ee8_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "20981f0e_00",
+        4
+      ],
+      [
+        "arc1_mid",
+        "aee291af_00",
+        4
+      ],
+      [
+        "arc2",
+        "1ae2feb7_00",
+        4
+      ],
+      [
+        "arc2",
+        "58490d8a_00",
+        4
+      ],
+      [
+        "arc1",
+        "1acc24af_00",
+        5
+      ],
+      [
+        "arc1",
+        "73c3b0d8_00",
+        5
+      ],
+      [
+        "arc1",
+        "f5aa3634_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "9b365c51_00",
+        5
+      ],
+      [
+        "arc1_mid",
+        "e41c6fd3_00",
+        5
+      ],
+      [
+        "arc2",
+        "45a5af55_00",
+        5
+      ],
+      [
+        "arc2",
+        "e8686506_00",
+        5
+      ],
+      [
+        "arc1",
+        "42a15761_00",
+        6
+      ],
+      [
+        "arc1",
+        "c87289bb_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "963f59bc_00",
+        6
+      ],
+      [
+        "arc1_mid",
+        "d47aa2ff_00",
+        6
+      ],
+      [
+        "arc2",
+        "3e6067c3_00",
+        6
+      ],
+      [
+        "arc2",
+        "d35bdbdc_02",
+        6
+      ],
+      [
+        "arc1",
+        "414297c0_00",
+        7
+      ],
+      [
+        "arc1",
+        "bd14c3bf_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "62ab2642_00",
+        7
+      ],
+      [
+        "arc1_mid",
+        "d304284e_00",
+        7
+      ],
+      [
+        "arc2",
+        "31f7f899_00",
+        7
+      ],
+      [
+        "arc2",
+        "8f215267_00",
+        7
+      ],
+      [
+        "arc1",
+        "40f6cd08_00",
+        8
+      ],
+      [
+        "arc1",
+        "ac3e2b04_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "5ffb2104_00",
+        8
+      ],
+      [
+        "arc1_mid",
+        "c97c0139_00",
+        8
+      ],
+      [
+        "arc2",
+        "1ae2feb7_02",
+        8
+      ],
+      [
+        "arc2",
+        "7ed72f31_00",
+        8
+      ],
+      [
+        "arc1",
+        "3490cc26_00",
+        9
+      ],
+      [
+        "arc1",
+        "a57f2f04_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "2f0c5170_00",
+        9
+      ],
+      [
+        "arc1_mid",
+        "baf41dbf_00",
+        9
+      ],
+      [
+        "arc2",
+        "1ae2feb7_01",
+        9
+      ],
+      [
+        "arc2",
+        "58f5dbd5_00",
+        9
+      ]
+    ]
+  ],
+  "primary": "paired exact accuracy of 5+5 PRC board minus voting at first prefix reaching board's realized input+output token count; if not reached use all 24 and flag as capped. Shared first 5 proposals. All 24 proposal calls count towards physical usage.",
+  "reps_per_task": 10,
+  "runtime_versions": {
+    "torch": "2.13.0",
+    "transformers": "5.18.0",
+    "vllm": "0.30.0"
+  },
+  "scope": "fresh proposals on original A39 tasks; not held out; separate from evolution",
+  "secondary": "board minus call-matched vote10; by benchmark estimates and per-pool usage",
+  "seed": 20261122,
+  "serving": {
+    "max_model_len": 65536,
+    "model_path": "/home/tperezacle/a16_vllm_gemma4_bf16/models/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "served_model": "google/gemma-4-31b-it",
+    "server_args": [
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "65536",
+      "--max-num-seqs",
+      "16",
+      "--max-num-batched-tokens",
+      "8192",
+      "--gpu-memory-utilization",
+      "0.90",
+      "--tensor-parallel-size",
+      "1",
+      "--enable-prefix-caching",
+      "--reasoning-parser",
+      "gemma4",
+      "--structured-outputs-config",
+      "{\"backend\":\"xgrammar\",\"enable_in_reasoning\":false}",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "116001",
+      "--limit-mm-per-prompt",
+      "{\"image\":0,\"audio\":0,\"video\":0}"
+    ]
+  },
+  "source_code_sha256": {
+    "evo_blackboard/__init__.py": "d606f66bfb0c481e8c2cab8cfb646ef6e3fdc5b45ff3b95c2976e29380b42835",
+    "evo_blackboard/agents/__init__.py": "19519034f82dfacf1939c486b1133ea0e10b9f5a29d63602f35fa76bda228da9",
+    "evo_blackboard/agents/batch_client.py": "05ce8824a7774e214405c1ed83f9b7a20e729985ccec26e11d699c3b03ff18a9",
+    "evo_blackboard/agents/board_rules_client.py": "b07a5eee9b5c09c2efc522491c33177224792d61b5cfd08c532a4cd63a5cb4b2",
+    "evo_blackboard/agents/local_model.py": "b83f7702978a48c86b6b6dc155e6ced827c56d9326e2f55af9efa9b80939b546",
+    "evo_blackboard/agents/schema_translation.py": "9bca12bdf1cdda78a0dbcff1c9df2d4538237b0270e0c29f43cd94d52e8b0b60",
+    "evo_blackboard/analysis/__init__.py": "0eb7eeb2f3c07cb4229d7b3fabccca1694f6e21045b6a8d2d6d61833f8b20317",
+    "evo_blackboard/analysis/a12_token_audit.py": "b702639c15f68a9197b398b97a30bb703c7aa03cae82dd70c6733d6a8641844d",
+    "evo_blackboard/analysis/board_rules_budget.py": "5d4c625eda20da1bfac04f7ce05e5c3af3e85fb952e544eb276bf3f64bd8664c",
+    "evo_blackboard/analysis/board_rules_preflight.py": "71096ebf3b833fab6ef70da2932a50e0acea1a46c66f8bef07347f5a579f0f3f",
+    "evo_blackboard/analysis/cooperation.py": "c3cacc1ba69bef4131c9c4c9370d647de248e30711f5050bec5ba401a744d723",
+    "evo_blackboard/analysis/plot_v10c_v10d_paired_replicates.py": "0c10b1d6fe5607235b15d2308e3ef7e9086d81bdc64a8697fa0f4d7a72da7bed",
+    "evo_blackboard/analysis/plot_v10d_sequential_replicates.py": "8354183f8a69025561b8a49f46428c3e15cf30cd299476df010db520205b25ba",
+    "evo_blackboard/analysis/plot_v10d_v10e_comparison.py": "eb512a77b0cf525bf283f0da709cb1dad438d1325edd26ef4bb0f1dd7f7393c7",
+    "evo_blackboard/analysis/plot_v10e_replicates.py": "919c6ab762b2331e04a05934bbcf7fe0b3a5cedbf219dc6ab6f3ad0520f8c7f6",
+    "evo_blackboard/analysis/plot_v10f_replicates.py": "3f1e0b9dd1b04a95f543010c59b64eda9943450386bd83d0a160e1b05af28f80",
+    "evo_blackboard/analysis/progress.py": "9bbd3fa775fd05a7847221504e47fb1fcff4b6ae809cad33110a8c93ee24f304",
+    "evo_blackboard/analysis/report.py": "664e0390e0cbd6e8150ff7cda4d9857efcc6f6c99eb85ab7e8fada78fa462f98",
+    "evo_blackboard/analysis/token_confirmation.py": "8d3583fd9d83915ad64704810320008fa742c00acd589fab1a265075809bf572",
+    "evo_blackboard/analysis/type2_epoch_dashboard.py": "a840ea1533e1411e2fa4725a988853772c8e20b5de35d815a52dd51ba6bda326",
+    "evo_blackboard/baselines/__init__.py": "84c8c91d41ec064e56716da51b9e1fb475f59a4b0d33c1f38dd14ff87c87a7a1",
+    "evo_blackboard/baselines/solo.py": "0413dbaa7734660c85d5e4dc992dd8696a097094d6a24a887f00b9f9dfc8bc81",
+    "evo_blackboard/benchmarks/__init__.py": "34cf9a79364f7052bd3389ccfd02185c447bd48a5b75e22406175c4b478a3252",
+    "evo_blackboard/benchmarks/arc_agi.py": "8915e87c8e9851d1d05dab796b48cf302c44d42f2f8ebe7f334efedbf6a6a659",
+    "evo_blackboard/benchmarks/cooperation.py": "83c3132383de0c0f87ac454c96fa42254a7abe34d822e2a28c934bfcd0a376f7",
+    "evo_blackboard/benchmarks/gpqa.py": "cb6911644e0495862804d67f942bcc2abd4d81bb44026bdf2f0025b6e4acfe10",
+    "evo_blackboard/benchmarks/graph_coloring.py": "0ce3678fef6485bb5e1437da01a14abc9187b6ff446a4c2217e837fd7b396d4d",
+    "evo_blackboard/benchmarks/open_ended.py": "605be3d518028af3324c94ce869116c4d3853d4bf092baab0455d38a07b8afc7",
+    "evo_blackboard/benchmarks/prompting.py": "d08baf673b8febc2b52c0b0037585ec933ca8cc9cd85edb05603eacc8e1083dd",
+    "evo_blackboard/benchmarks/rendering.py": "767b8e661cd89259f04801a98b32486c372353909d5e88894ea5d780098c659e",
+    "evo_blackboard/blackboard/__init__.py": "e32d2659a4f58367ed58c89c767a16ee6c7b075875e5e8dfee0ac00e592858a3",
+    "evo_blackboard/blackboard/store.py": "609f79f4250b70febbf786c23cd3c4941997d39951a264a3d6f2ffd8b2f727f5",
+    "evo_blackboard/evolution/__init__.py": "73574282c8325053799e1be4abc61a8b2807dd98437a67971835b028f6de5721",
+    "evo_blackboard/evolution/board_rules_selection.py": "0742d535c2b49d37aa14ed77185381095de333b4ff215ecbc0f343a0f90ba576",
+    "evo_blackboard/evolution/cooperation.py": "b5d4f0c89b7fb3685ea6651754a9181dd382231a12bcdff7cafc6f0883550d70",
+    "evo_blackboard/evolution/operators.py": "a201f94b3db04a8d18d56e692bcee21ed36bfa0a3e1433b429596be6339648b5",
+    "evo_blackboard/evolution/selection.py": "28e00256b880935b7d63dd1606ebdd4474a8a04c51b6da8f2c329b0048de92cc",
+    "evo_blackboard/experiments/__init__.py": "3670f503344d4ccda4eaad45aa54e8d352558ed71e0e2cacd43de6d35916d844",
+    "evo_blackboard/experiments/board_rules.py": "a11d6cc023f971d5abd6d53c46d3e17f91559b28b79fbb48383bfb4ba11c4eab",
+    "evo_blackboard/experiments/board_rules_study.py": "fa178dc84fd20ae9c62c9e448f91c1b3ba7343f28339293d6ebc1509356d0d6a",
+    "evo_blackboard/experiments/charter_evolution.py": "cc7494ab45dd744a71a4defbedf425b03dec6f4c10a4e2531a2e6b6e78df79c6",
+    "evo_blackboard/experiments/checkpoint.py": "4c3ef6ab404efb54b7a0440e60499c1af490860e09c50198602201270996bfe9",
+    "evo_blackboard/experiments/cooperation_data.py": "2c977cc02bbc158f11249afdfb7427f2ae9e2e1f92cd5b8bdef034cee07af761",
+    "evo_blackboard/experiments/cooperation_study.py": "d8032071b9b0db76f5ef6216e9767b421d95a64a462b55180c98c6c4d34a8708",
+    "evo_blackboard/experiments/devils_advocate.py": "7d34f98b0a15cf2a4a1508d13a348974239df6b782a8bd3cdc838e55d1783853",
+    "evo_blackboard/experiments/division_of_labor.py": "e75e5df74051007155b0f4c6321dd5c1c10242487d6ca501333b5c55c280ba1e",
+    "evo_blackboard/experiments/graph_coloring_study.py": "7d627efdf8ef226ec197b025e15042e81305c64e0522c79eef0de11efadf3073",
+    "evo_blackboard/experiments/group_structure.py": "2d8932078c31292e627d2cdb8497e0444cec921c4356781bcdc30147bf143407",
+    "evo_blackboard/experiments/local_settings.py": "4cac9d9fa3633403f104b306761afe836bbd96461e2ac7eb0401cb358774d821",
+    "evo_blackboard/experiments/rule_runner.py": "9eb22a12b0b1f329bcd49c0ed8e92168a022a5c27ebcd9efdff228c597237172",
+    "evo_blackboard/experiments/rule_runner_child.py": "89d548899be7e6d43c167c9c8d7d11fdb7ea0c61305ca5cb71b8729034ae91d2",
+    "evo_blackboard/experiments/run_gpqa_smoke.py": "a64fd9c222c27d3cc8feaf3fc9eacfbf65bacbf8eec983fb4d1f7e009e8c2ca6",
+    "evo_blackboard/experiments/smoke.py": "ba7940e93edddbae2c97a4514d64e4914a26eccab293526dbfee283777341839",
+    "evo_blackboard/experiments/status.py": "bfda5ed147109bb44150ed4a70147e4e22950ffd96a61465c9b9b1440ebc430e",
+    "evo_blackboard/experiments/supervisor.py": "2b9b246d378fad3f1ac86e5ed87c7895c00bc4866b9b9111b0525628ed98c0c5",
+    "evo_blackboard/experiments/token_confirmation.py": "2786bad24211ef30bd3cd5d8fc854b7e6df171d380da17efad41e472cdfe7653",
+    "evo_blackboard/experiments/tool_roles.py": "d03a7188bcdd494f97ed6ec54abb418d554a686c2d20f0cc21eda1b2292e7706",
+    "evo_blackboard/experiments/two_agent_graph_coloring.py": "2dab64f0fc5c60b6241ef7e26a056d7db506f6b1ec9173b987f7de240adb17a6",
+    "evo_blackboard/experiments/v10h_confirmatory.py": "5baa667a6ceda91e478b2b82f3a58f000d8b5c6824192dcfbfeb78cc875e9a75",
+    "evo_blackboard/genomes/__init__.py": "523b87b12cf24df06b4a2e11a393c3620a53d3c2d043b9c2528424f2f40b7f76",
+    "evo_blackboard/genomes/board_rules_study.py": "0e227e077e69f35d24710d9a114b80bbda078da6b11bfcdf26bf79e5bb8c6f0f",
+    "evo_blackboard/genomes/checkpoint.py": "8f92acd5cab97f015d7756d5814ce1900e3387dec4e11b45fb5cbad12e2f2c33",
+    "evo_blackboard/genomes/contracts.py": "1eb28686063de918dd8005c9c7442f2a37e2b41ee82997e497b679ea06aef098",
+    "evo_blackboard/genomes/cooperation.py": "d5b3dcd8fd479b3cc613c782281ce73725790aa7cbaeb76edc3109b8d8d0db2b",
+    "evo_blackboard/genomes/token_confirmation.py": "b36f40cc821e530a2c301ba62f042bbad09fba04156c2b5551c4a3e6ca441884",
+    "evo_blackboard/genomes/topology.py": "99269b7c7e0451235acfee02222f1e3ba65934a1a63d42d0ab82dfe5d8002595",
+    "evo_blackboard/metrics/__init__.py": "c876328c0ee5692b765e24894f6faa1a3a7b6a95128c591c4b3add68d8ada489",
+    "evo_blackboard/metrics/comparison.py": "7e659ec57c946a1b5b42e8cb2fdc74f7fed312c29fd5b182990527985e4e0c2f",
+    "evo_blackboard/metrics/cooperation.py": "01ccabf28cd4533c9a24650e05677c7445ba559497bc8feb940aa09be03fc17e",
+    "evo_blackboard/metrics/tracing.py": "43d0694c9b422a3c15d69587b634b265bb35ff5eb259a1a413caecef5e0d9fab",
+    "evo_blackboard/orchestration/__init__.py": "4da332ed315f3138cd90733309960a4f91be52c1ae52052b8f1efa7cb4e38667",
+    "evo_blackboard/orchestration/adjudication.py": "e1cefa3fd0719fd3e7da65f4df073559f992b56c1382b41481623e7aa4c7c7de",
+    "evo_blackboard/orchestration/agent_organized.py": "0f3c1e6eba9188c5b5962a108041a598d9a47eae775fc786ca41263c15a6be14",
+    "evo_blackboard/orchestration/aggregation.py": "8c947af9ef0638e02ba3117df0bf0bb5845ac407b57523c8d64521d5bdfa9386",
+    "evo_blackboard/orchestration/board_rules.py": "72c19b532a465fc3e3cd665cc63681ae5b7c836d615e51442d998bdf75baa413",
+    "evo_blackboard/orchestration/concurrency.py": "9819183fe8e9382bd5db34903321dfb200ef717d647342e7747460f5a52f2847",
+    "evo_blackboard/orchestration/cooperation.py": "f94a8408e669e93c59ce1c46260310d224596a4a3a11ba4100546f3f9f9791ed",
+    "evo_blackboard/orchestration/retry.py": "fc1dd6d0b0de297533396ff8e152f5ac5f754a94bb42872daee287d38d395728",
+    "evo_blackboard/orchestration/synchronous.py": "1e302f51291c409141d07765cc4da0c5f4837ea7e3f8f172d05bbf7296f7c81b",
+    "evo_blackboard/orchestration/token_confirmation.py": "a9110fd0d59fb4cb088cb8c47be5b9bdb0151e6a4599ab6cd1089852650532cc",
+    "evo_blackboard/tests/test_a12_token_audit.py": "f929031972657307a931603fddfa41e7c0acf3f7587577cf9138c220109be706",
+    "evo_blackboard/tests/test_benchmark_task_prompts.py": "f87a6b6879c6eb1fd423ed32a81067f42cec7dc26beb94484d7ab8ae7fcf9180",
+    "evo_blackboard/tests/test_blackboard_provenance_remediation.py": "c972abf36c1754a38aaa80800555acc814676662dcf72c4721b041c7b21f3b0c",
+    "evo_blackboard/tests/test_board_rules_complete_trials.py": "fc8ef47c9bc10dc02cc8842664d9b7ca388a1a4460f2a0c9b75526a6b605980f",
+    "evo_blackboard/tests/test_board_rules_recovery.py": "facc0db913e06225071a3dacbacbbc737ce4ef3ea409b37fd0d00429a95c3c21",
+    "evo_blackboard/tests/test_board_rules_v32_concurrency.py": "a46e4500fd625eab062103083815995aa225e6a92c4d0f261767e79966979fb4",
+    "evo_blackboard/tests/test_cooperation_deep_condition.py": "d1ed59ab306c82dd40d8c20152da6d46244093fcce64fc43c8292ceb03cf7bbf",
+    "evo_blackboard/tests/test_cooperation_graph_interface.py": "0bd9f5fd477407c00d3514c438a6024388db37c674bf957455652ac8d9230061",
+    "evo_blackboard/tests/test_cooperation_parent_contract.py": "0604f1d720615121c869488f7714c979b1d9f50b56a798a6a64ee09871dc1b34",
+    "evo_blackboard/tests/test_cooperation_protocol.py": "7c5c0331d05ab69dc35e82b2b23b70b00581ab2117273d513584ffc7e83a3808",
+    "evo_blackboard/tests/test_cooperation_resume_launch.py": "abe32c8cb98c06969ed2a5ada36fffcca61b827707e24c5ee7b2af863a4eea7c",
+    "evo_blackboard/tests/test_cooperation_slurm_launch.py": "51164a99a92e7dfd3b8110cb55c2b08b22a7d0c6805781af67b1879d850058ae",
+    "evo_blackboard/tests/test_cooperation_study.py": "3460131ee9b8af25c4b20e9594b06a5999c344d64391a783174234211de1cd62",
+    "evo_blackboard/tests/test_durable_checkpoints.py": "7d0a0829b76ac06f75821a0b2ffa61c5d78a748df8e8fd941277691f943ef3b3",
+    "evo_blackboard/tests/test_evolution_remediation.py": "f08715b3fa0b731d3f79c197ed2fd1401b2158d58d61a88af3329244b033b084",
+    "evo_blackboard/tests/test_live_openrouter_api.py": "6b3b5078fa11af9a23ed030bd41407138a56595f1139e84215e8de6ca67951b2",
+    "evo_blackboard/tests/test_mvp_invariants.py": "ffac533bcd8b9fc1e51c2dbb7b9df6a98c0130939aeeee2c5aa9fbd7c09e1d63",
+    "evo_blackboard/tests/test_quality_efficiency_evolution.py": "1bfad81996aabfa2a22719f628ea155cf1d7f966037df22cd6bc3eec8114a637",
+    "evo_blackboard/tests/test_quality_only_evolution.py": "8c371849dd072fef467c70c1b507428dd8caa4beb260b658782dadc377f072f3",
+    "evo_blackboard/tests/test_review_orchestration.py": "61337c8f12db43a8b90c4150d436e0fdf0dfe05d8fa37e0b4283a26a2950375a",
+    "evo_blackboard/tests/test_scientific_remediation.py": "ceea36ae55a804ed3f1b68d0ac61e71236faff6de14df3d64d29bf4598ef9f90",
+    "evo_blackboard/tests/test_task_018_019.py": "3fdf5ecaacc8f98299688bd41d9f03b4b3d92bfe3bafad83ff17a402687e52c9",
+    "evo_blackboard/tests/test_task_020_031.py": "b50d57fb88294ccab7240366cf5a57e2b13cda51091bc27a1853b3a55082ee6c",
+    "evo_blackboard/tests/test_task_034.py": "25ea1b88f0b677be5a00cc9e75f43e0882c8a000521a53908ff169b91f15d785",
+    "evo_blackboard/tests/test_task_036_benchmark.py": "90e3f4a9ecdd1b6edba22933bbba3bea399490d5ba025f50d8735ed0bd060d40",
+    "evo_blackboard/tests/test_task_036_comparison.py": "f7cf7db4b9a7fa38187cf7d5b4bd330d1e9efb5e49cca368a9b1fee45bdb4c3d",
+    "evo_blackboard/tests/test_task_036_runner.py": "1eef701f2b4f08568f37e879a460459ce1fd069e46468a4ced9d480d78b4380f",
+    "evo_blackboard/tests/test_task_036_study.py": "3b81f3fbee217c622b6cdd851673c308e80a408faeb505afeb1a233c9060c318",
+    "evo_blackboard/tests/test_task_037_parallelism.py": "267ec1b9e6195cfa202ad45efb87b104725364e8b8c9c528449728c98906638b",
+    "evo_blackboard/tests/test_task_038_provider_conditions.py": "4c345acce8d40bac6b283f38c9a7f4020893dad687ba80a6a3b6ec7417cf79f7",
+    "evo_blackboard/tests/test_token_confirmation.py": "9575852e7c008f9c6952c89c18042f923625bc5cda301276e858691079996341",
+    "evo_blackboard/tests/test_two_agent_graph_coloring_audit.py": "58ae987e0892b3ba71574159fe83bbbf771366cf0033cc25bc02591554da981a",
+    "evo_blackboard/tests/test_v10_global_best_hybrid.py": "4276b663985dbbb26154813eb68174b6e9b83ba8f3d34e0379f7e5c5e553e40a",
+    "evo_blackboard/tests/test_v10g_minimal_causal_frontier.py": "1047c3f8b4fe37f71bb2311c357e8765ec1d7172fa0646db68eaca43796b9a58",
+    "evo_blackboard/tests/test_v10h_confirmatory_protocol.py": "875645ef039834ff53e3677e64acae72412e408a6c058eda6e1e87095911cfde",
+    "evo_blackboard/tests/test_v11_agent_organized_search.py": "b9f97c7a0e2a400f4c95a1059b26f61d04dd042c012fa5ee0ad6430a1c6766b4",
+    "evo_blackboard/tests/test_zopi_ollama_replica_benchmark.py": "424a9b3412d81fcece05a729d7c009f6fb2c003475125d434c4472e57e930265",
+    "evo_blackboard/validation/__init__.py": "83ed000bd871e9bf3b71d78e346f44869ecc17d0e4a1043c5ef01b75762519eb",
+    "evo_blackboard/verification/__init__.py": "92cd5c2d1179b24038aa91ca7c369cf2edc93a363a5f3eb64bebda58d9ff26e8",
+    "evo_blackboard/verification/arc_program.py": "31360c2972ae0999575d52bed36c2e9706f7db85eef796ecbcf76ba1a11cf30d",
+    "scripts/a10/make_cells_and_power.py": "c80b3d1088514b323628f395ca407fb4d8f42ac966d5eea3937f878de5e9680b",
+    "scripts/a10/pick_curve.py": "0ecf43493ceed286979d70d15b153c3931647f21c791168d01780c7f39f05cf2",
+    "scripts/a10/solo_calibrate.py": "de2ab9cc7c17d41c145c03f64c5a5c2bb8e77f3a4fa862f807ad48923c6f66d3",
+    "scripts/a10/task_atlas.py": "a0c8359064a9557dab0f94b2c556b75dd2a0ae48516bdb2e776184b879d772af",
+    "scripts/a11/analyze_a11.py": "56f24b9212ee9f0a10546945d1eb319b3954358fbd4599807ef8304b17e8139d",
+    "scripts/a11/sim_a11.py": "e2a1ff673cea6cb68d188dfd2b6882289a64bd06bf288e178f1b277bd90e0d89",
+    "scripts/a12/clustering_vs_gain.py": "be526c5fdb36fda7564a5bc3e68f30bf8668a068685a259b9679daa84952d98c",
+    "scripts/a12/compare_10_25.py": "1b255b870076780ff6277a884f4d15bda86ccc80785b7e93e72980a68e30a764",
+    "scripts/a12/curve_n.py": "b120e98c111e1a0596b85ec0d10c74078e5b5e7cbb1b22bae1acd5243208bc4c",
+    "scripts/a12/error_clustering.py": "334b1c5e8c085e0e9e8c5ed09dd78e5f83dd2eb7964d9f42a392b478ed1e87ae",
+    "scripts/a12/hardtail_fresh10.py": "b3dacc9b5ebd6c1d41e459718508609b659b1874d5d5d7604dfcf0b928393b3f",
+    "scripts/a12/token_by_arm.py": "95e9cd39b47dfed65b6acb8959d0165037d0bd1216253dec6ca7b752cd656377",
+    "scripts/a13/sim_a13.py": "9aa00af88a1e6279384194d9a0ffe890c6aaab6ae2309580776244149c334b6b",
+    "scripts/a14/compare_sizes.py": "497522827692e7c70b1d2e563496bae39ccb0cd07c92ef5041fadc1d597ef40d",
+    "scripts/a14/second_look.py": "4ba698f8bd9968bcb19785e9fcff77fe71c70c5e182a1a36e806a0ed1df07874",
+    "scripts/a14/token_table.py": "4315597041695a7fa135c608232829eeb3b2104c06ee203f98bcebc435327885",
+    "scripts/a15/evidence_vs_adoption.py": "a2b72bcf52e9a6356e745e95cf33a01a90134110d78da5a6fa16a22ef90a17be",
+    "scripts/a15/evidence_vs_adoption_by_generation.py": "edf5a25ac7e050c5cbd72be063b27100f329ada0f9fb4f9cb9e2ed2e58e78cf1",
+    "scripts/a15/paired_25_50.py": "c9fcae970a39a5deef0a78aa62ed7e0233790c1b17ee332ec7fbb2b42a67d9cb",
+    "scripts/a15/sim_a15.py": "a87394100eb55fe15c786681bbd11e89c71c6a264c2a4633ed7afd9672cc6194",
+    "scripts/a16/analyze_screen.py": "0c30f6d64977e708f13f61ac4b5a08cd20bc6876ed4570ec5a86894a05fe3515",
+    "scripts/a16/make_screen_pool.py": "c3c811e64cb5f1f123418416ada115fcac3c4ce840b7aa581fc43cf7e29ce123",
+    "scripts/a16/project_replication.py": "fa4e8bcac2ec54706939dad7e4a79cc3ab075c0c60d03196f2f4e39f08960821",
+    "scripts/a16_cerberos/chain.py": "b834b1cee4bb1b9e54779214f6518ff8404fcea7f787213dc16c8bd18c03ee52",
+    "scripts/a16_cerberos/context.py": "cf4722ccf482e4aa42b5308b014a267b10b139f211487ace58d1ee0b579f515b",
+    "scripts/a16_cerberos/curve.py": "c3b49547284198ee932a2cdcd29946fc15ce6466469c5e6ffa3732b3d079a604",
+    "scripts/a16_cerberos/elastic.py": "72c35d31403f2d1c0e006ffa014106589dba0e2615807f0d82a7549baaedb198",
+    "scripts/a16_cerberos/gpu0_guard.py": "29d212128002c2fec2322cb4bf791f45fc764779d36c0cae2c1664767d4dc185",
+    "scripts/a16_cerberos/multi_gpu_control.py": "a2c5b68c5dd2cd66db3afce4be9a1cf020c76039391a5e9ede281a636f6dfdc9",
+    "scripts/a16_cerberos/operator_control.py": "c7a194143f87aa9e35d59c6b64b110b847c2bb50d2d6be12dcebcec4bfa9b1f0",
+    "scripts/a16_cerberos/prepare.py": "5cea46f032a2555ac748473e1216311a7b3478c7ebe10d17d4a73545b97870f1",
+    "scripts/a16_cerberos/prepare_elastic.py": "24153e0765c839cbc8d1d7e9dc17a7a80903136c07f39dd24b5b8c0b69631ba7",
+    "scripts/a16_cerberos/prepare_reboot.py": "dd610bc97421e10099f47a9fb97b3e17e07632ad769589e42b040f84892c5fa9",
+    "scripts/a16_cerberos/prepare_recovery.py": "e0c27b3f3794566804b3f84a202f0f2d7576fe381a1ecca7211b2acf61bcf0b1",
+    "scripts/a16_cerberos/prepare_signal_recovery.py": "2769fa5449cd97a54a04efb731913edaec9c8f5ec8c37e5a6521e91245ded4b4",
+    "scripts/a16_cerberos/prepare_successor.py": "76098998cb8fd819d8b828853d4afba634a9b9213a235ee99d96389c073dfc5a",
+    "scripts/a16_cerberos/recovery.py": "8e4d2aec75540bb548b0bfcd5037587e35050300f7ac250fb37edb5e27c5fc1a",
+    "scripts/a16_cerberos/replication_settings.py": "b40f3cedfe81e4c1504e82393d57343ba95c1959d4310a01a3127f9a1edc2e5a",
+    "scripts/a16_cerberos/runtime.py": "f6bbb8ee82375fb7b1bb2ed69b055696c670765790501464148a1e95d63674ee",
+    "scripts/a16_cerberos/screen.py": "642d9399bb6f7acc06a44ef84d03029ef38feeca46cad6d0324361093bddf68e",
+    "scripts/a16_cerberos/slurm_cluster.py": "c283b7f5d76001095d14966bdd2ee1e1e6c159f50812d8787f0dde548c9cf5d4",
+    "scripts/a16_cerberos/slurm_curve.py": "c13984778a8a5aee8953697fdf1423e07b178f73c8c98c56d92192ca78fc0cef",
+    "scripts/a16_cerberos/throughput.py": "ebee496d20c62e0cc17c744992f2c03a73243583c3ddb7b4b7d5cf0d9308badd",
+    "scripts/a17/analyze_planted.py": "8bed51130527ea324b87730d7c2a3a9e84255dae4ee7bcd18ba9fbc6afce5675",
+    "scripts/a17/planted_board.py": "123e9105aaab246456bf3e7ce02656a21b7ca001d27dcd2ed689875c67f78f7e",
+    "scripts/a18/analyze_a18.py": "dd17d4810c82c8ed868dcd7b4cbad91403afdcb0ff4d4857eafcbca3e0012546",
+    "scripts/a18/common.py": "db06647c5d1b84b245090ef0d1c6219cfb2e80d27320045453644a1dfecbcafc",
+    "scripts/a18/divided_curve.py": "dcfcee6c7aa086195ba06b3440f8ffa631aeb8fcfa35d7f361b1cae55a7a69ba",
+    "scripts/a18/planted_refuters.py": "5de13a624c3c8901f9223f45f21556bb2919f4bc6f5f416be88b281d35b78609",
+    "scripts/a19/analyze_a19.py": "d3abe681cdc0957efaab1262fc0871227217287812d480c32a29ad9f9691265d",
+    "scripts/a19/common.py": "f323300548b78738d6eca1a8690749a5322284ef54e0720f3a30a21a0ce3006b",
+    "scripts/a19/curve_tool.py": "8eaed9cf95c594ef96c1c1ecdf63438433e7586509fdf007ea2222de0a287600",
+    "scripts/a19/planted_tool.py": "0471d7c49c4c474ddad64c074ea4facb737360f1260b852b055e2166537d6898",
+    "scripts/a19/run_and_watch.py": "078f393258fb8ad6e3fac97b69aade492f1cc65105197ee3ac00328af99c6598",
+    "scripts/a20/run_and_watch.py": "32bc3a5bf2fddce8b9875bf07bf8912678c576466a649dc795649239e04e659d",
+    "scripts/a21/analyze_a21.py": "6f68874a0479d531e9dd5af56d9c5c8b2a533ee3066a9fac362579610e9913b6",
+    "scripts/a21/calibrated_deciders.py": "ecca30661a9cc07d5e90a1b4bbb30f593bc10c07ac9aa05755291b67e38eead2",
+    "scripts/a21/run_and_watch.py": "39cad74606d2ba4640524c73e8af73d636550a3d22e684e9243d6004e2c571df",
+    "scripts/a22/advocate.py": "ca02758e5383cf9498a6fbe97b6e72da3d901eed63aaaf7dd0f4fb5090914f2a",
+    "scripts/a22/analyze_a22.py": "01ba6eceb8e33b543cb7b45b49580aa3e11d523a044d8fcb6c3df0651afde12d",
+    "scripts/a22/run_and_watch.py": "f8f7e507f962239b6b192fbc564e2e0b93779b54895ed36047d0d3f1f8934008",
+    "scripts/a23/analyze_a23.py": "96b03f68a798dd3a261af958a0794e4a990bd93d67ae1d820a144a3de49ef1fe",
+    "scripts/a23/analyze_extension.py": "ea02f3e335cf9bb22580ab5de464b05819190c0ae9dcbcc4780e6dd58c9ed03b",
+    "scripts/a23/bank.py": "47d48f4cd3b63cf2fdf0e07fbf517d165622870dda793cd301c1e3b6678c45c7",
+    "scripts/a23/common.py": "1b13bba0f7e7709e513c72a036239c427b7977044a41ff4d5dc125fadd3ca9dd",
+    "scripts/a23/evolve.py": "6b8f8087387cd683417d237e4115b13e9b5eef1a384f8f26c35cb8cdb8037f74",
+    "scripts/a23/extension_thresholds.py": "8168fa5543343a5639ec9ac47623212b2dfdde5de06d917cf9eb42ecb874c791",
+    "scripts/a23/replay_scoping.py": "06ff1f4281dab4582efb247e6f28c74277b2b2a9cb3bc382b88ddc25ea978008",
+    "scripts/a23/run_and_watch.py": "3773760968bceaf1f1e601e1db52284291edb4b17aa11d12d9a43ddf10873383",
+    "scripts/a23/run_and_watch_ext.py": "a61b9aace04f0656f8074a282f0faf4bfe3077183b90fdf0677cd04d7193f39f",
+    "scripts/a24/analyze_a24.py": "39c69ac970c44b2fd3b7ac901455a22be35530e3297403ce2e0b627652d1ea08",
+    "scripts/a24/run_and_watch.py": "118653fb252f5ad04931cfcd9379dd45a52d4b91574064ee56c830b0831236d1",
+    "scripts/a24/thresholds.py": "6f4cf7b63140b8d0642284bc863e70a0be60078183f24d0a3f0057aa367c6fd6",
+    "scripts/a25/analyze_a25.py": "8d1459d5c6b773e14566b80b5925edb0d19c37d7fe84f26dec27fd8e4ca546d9",
+    "scripts/a25/describe_a25.py": "8362b2de400d1933c89b1fbc7b0e2c9bebc2b062edaf8f77ebd443f6bc5a64b6",
+    "scripts/a25/natural_evolution_scoping.py": "9e03f131e34a933c93c4b53a265662906694e8706332a6f8fcd51eadc358b5cc",
+    "scripts/a25/role_accuracy.py": "f182212cb775209fcc6809883e5c2c9b6d4328e4e64688e18bb2cbb7211d0fdf",
+    "scripts/a25/run_and_watch.py": "4e7ec93fa911fc9a06cfb751edd2272bc620166bcfb41b13c5b33e84bcac04bf",
+    "scripts/a25/trap_payoff.py": "4fa560ab771826fb862a780e5c2117a76300ef406d1e51502efa03f4ba9c70a9",
+    "scripts/a26/analyze_a26.py": "4ed245c14aaba8d47d52fd39c494471f03032ccca5f251e132d8d9ce7bdf4e0f",
+    "scripts/a26/run_and_watch.py": "73cb9fae232f6c1c4e5f244e1e3c20ce3e9205c9ae0ef7b7cc4233229b887481",
+    "scripts/a26/supervisor_test.py": "43c24329f5b53757b44b143edf127f21047ac52b23790fe9b9a91b1b4aff2514",
+    "scripts/a27/analyze_a27.py": "e9c8a762224595afd602ed37060201e5c77af9bf8fcd4b97a437c9df4f90b454",
+    "scripts/a27/natural_evolve.py": "9aa6462cc88fdb4151b4699715159742c84f583076d0f96b6ad79b38aa6aa3a1",
+    "scripts/a27/run_and_watch.py": "820745e1c10aa689849c69f2b46ede71933176837a5908314122fa6e5d16eb95",
+    "scripts/a27/thresholds.py": "b47005152331f5dc854aaedc64afd8c4cbea09013b9761687b38dc5ada020b87",
+    "scripts/a28/analyze_a28.py": "ab622907e02c72cb25433c6af527b0857b6d5e5fe22c72a2478d21a33efb0233",
+    "scripts/a28/common.py": "0bc14b51488bc99fd66204d7452d5618751303d9f7684f3c188abf985198d1e1",
+    "scripts/a28/power_and_price.py": "914d8428215494c431fd5c0de2a3c91ca893825fc5ac6c340fa3405ac4dd9e81",
+    "scripts/a28/run_and_watch.py": "0f6e33fc4b8b09fdbd360cf8faddbe0d143a62ab16891143bdcd0d3725b8b6d1",
+    "scripts/a28/three_role_evolve.py": "3c8b07af830775ba3d842c069813dddf1345a772e30674b564fc3f26257e1951",
+    "scripts/a28/thresholds.py": "ed9af42ae2e046e056954bed40603825156c1ab021a1c6fa17fd72132b7c3070",
+    "scripts/a29/batch_probe.py": "46c16c3323a94c0a1364aaac6704167f7a10b5edfa606b7ebd89eed09c66f290",
+    "scripts/a29/run_and_watch.py": "cff2e8cff1323d46efd0e0983a4369def2cecce4bbd9121e340d5c5cb558cbd4",
+    "scripts/a30/analyze_stage1.py": "ad88fb41342de76d1e9efae5692c7f20e42a38bd885c8ee2d720f044420d09d2",
+    "scripts/a30/cells.py": "5ae857a18892def44fe9d342b2fe052657b2e4a58bde33d93b30c56e93a0781f",
+    "scripts/a30/prewarm_blind_grid.py": "4dceb9ca439ec136af700dc1c6169a830186d8d63cce8bcb7b59a1016f1a087b",
+    "scripts/a30/run_and_watch.py": "619aa9756c97fda712b56220d0847cec24e3dc8dca52a06fc16f9e5f09105648",
+    "scripts/a30/sim_stage2.py": "7033a0ddde914afe0e6e75223c69878f6a626d4014324f81e3631d412b457c4a",
+    "scripts/a31/analyze_a31.py": "2d81d6b7d440df5f11b8a75a8699a871575cf9fc3f763e4f0016b38617e35379",
+    "scripts/a31/paranoid_supervisor.py": "bd556d79ebba67213c17f6bd2bafc12a8adc1683b9aa612ed80457684854f507",
+    "scripts/a31/run_and_watch.py": "eb7df3c9b61fef6de99f588e92da708ebdabb22b5a8390cc153477e44169821f",
+    "scripts/a32/advocate_bank.py": "b2717233cbc03bd1369c1cb88a7eb9f0da5b64fa28687089d5f00ebb15d3f70b",
+    "scripts/a32/analyze_a32.py": "2209d53180aec0fe5b3f90fa1ed4900ce76fffc4b9aaf46d8538a09742e1361f",
+    "scripts/a32/classify_tasks.py": "c289c22e4245d61f09abd55dd28feaf44cc1cc12f161fbdff130f1a40bcee000",
+    "scripts/a32/common.py": "4fcb30dec7113d1298fc09cf27c687c4be7a608e83ca499ac387040695bfc288",
+    "scripts/a32/replay.py": "72e54a5e5ee00248e30d8f817571bbc758d2855f8292db3baf5c2509b87b380c",
+    "scripts/a32/run_and_watch.py": "e9bceb7709bb1aac360621e0af9447b8f44cc964b7ff13b13bf84d2004497bb2",
+    "scripts/a33/analyze_a33.py": "8bee9c244fc3841a563dc2255f9a4575e0ae053fbbd5125d0799f23375a9c945",
+    "scripts/a33/run_and_watch.py": "152fb50b4d04ad4e021481c2ef5477de11db00f33e57eed913fa5524ea7f03e0",
+    "scripts/a33/three_role_haiku.py": "b7aaac8831dbf20ccface4f1cf5ed5b6d7b8738b9bbd3a66d66505c51449ed0b",
+    "scripts/a34/analyze_a34.py": "f14837100aa4ba3da4407965a364799af5f09cd2b6fe4a929e6cb1c60b57eb62",
+    "scripts/a34/features.py": "c57ea31d54740e03ca80b15ce7f49fba83c9a8f68b1cf333c53e5d15c4f13eea",
+    "scripts/a35/reach_predictor.py": "312fc60f909f88d828fb4ad03e9b705733543d843c68d750d3dcdb3888aa0e7c",
+    "scripts/a37/run_and_watch.py": "1703c53a4a2741996f77108bb5cde12afa8e1a13f15f62c98135093d3d52e642",
+    "scripts/a38/curve_intervals.py": "6b8fde5cff89b2acefd7175fba678d2b386f421df21cc9d6e7b18bf51a69ef49",
+    "scripts/a39/atlas_and_cells.py": "cfc1a64ad0f84a6a05fa16f375738db222f7150211a9daab59ffb69ec1140dce",
+    "scripts/a39/make_confirm_lists.py": "4b06a7c503797f9f5dd420f557c670e5b5b934021968d846c9f70f2ab0aef242",
+    "scripts/a5/analyze.py": "32436a4a7d4f23fc7a766faa4156748ef684196951452e81565d103684315a9c",
+    "scripts/a6/analyze_a6.py": "f0d2fedbdc241e42018e6e291e466525ee21dfbefae4f4d2b35b4f8968316c2a",
+    "scripts/a7/sim_a7.py": "9459ed557f3bf6ad872bfdf0971993177d5a73f827acf424c70fa960bee0ee8e",
+    "scripts/a7/sim_a7_power_seeds.py": "672692623241f00bc9dd50b5d59ddf167981bdcffcbcf4441dc7485770233630",
+    "scripts/a7/sim_a7_ranking.py": "3dca7c919b756d77d70f9f53295782f1811dad016057e5c56ab1b01837692b76",
+    "scripts/a7/sim_a7_reversed.py": "67e2c6af24d3c41d93fdee96303f99d89b409a45f810695bcf0d39a8efe3428a",
+    "scripts/a8/calibrate_a8.py": "b73fba5253e77240e7b0962e103e2632dc532e82140c4fdffb93eade53a05ff3",
+    "scripts/a8/provider_race.py": "e5667d263b4cb18830524552828513a6b52a18c6e72a9591faf4d41e423e4cb8",
+    "scripts/a8/reward_map_a8.py": "c5a7f3a14e25174f066ac1425f8c3c93ae0ec57a71b304adce8a56e952e0b203",
+    "scripts/a8/sim_a8.py": "2adcecaf2bc2d21246d6261f6cd7e59820644562587886b7e6ff28882507553e",
+    "scripts/a8/sim_a8_artifact.py": "00822c96059e4462defaeeb0a08d54f2b053a0e56a94800d01f2d88b6b188a10",
+    "scripts/a9/analyze_a9.py": "9d3fc3ec3841ba3efc9c476a2b5b0b10bab84809fb861283afbe67ff1a0529ed",
+    "scripts/a9/pick_and_launch.py": "ade3841eec606a2bdb10ea2085146ba2fb327f5275c5908a014c3f5adf0f1a86",
+    "scripts/a9/solo_pinned.py": "06aeb877797a41e0169300b6e9d6d4da4ce2765efb8cb21c41e13e451d0a6152",
+    "scripts/arc_institution_vs_ensemble.py": "61d67cbe6d49a529c9b046f41c4b9d84f77f966445b35f6e4d690049d72d2789",
+    "scripts/arc_solo_calibration.py": "76a9cd45452d25a6092ba250828242f3a93d82f7309471c4a0a85a969501938c",
+    "scripts/asymmetry_probe.py": "46ed5b79bd74fb5d9d61c6ac9b7b3d33f99b59624389adb834e979f4ca9e9163",
+    "scripts/batch_turnaround_probe.py": "e33a898f1a9bd69e742e2d830e86d5f458133b5b76f3122ce23c405ddb2d24af",
+    "scripts/benchmark_zopi_ollama_replicas.py": "5d876c8709a73d97f268635b13ebee30f91eab2c3f43969d493f918120c19256",
+    "scripts/board_rules_analysis.py": "296e04fa71f7a49c27cc7d82f21c0bf6f9edf9867f00d5c530ecea162e261fe7",
+    "scripts/board_rules_drift_null.py": "2dbe05f3f2644e95e31615ac7042edc5d4fc9e389d3f8c366ede8d3af28674fb",
+    "scripts/board_rules_evolution.py": "8afbdb6af052738bb51bc6625da60cc0e98183e15b92b9d29f7839ed10de278a",
+    "scripts/board_rules_heldout_eval.py": "739e915126dee62268aa1a8a2a0c1251c478c83401898900984dcad309aca32a",
+    "scripts/board_rules_pooled_vote_simulation.py": "9515b98e5018c553a833fd960d4553ac398e83d8953896b5ab572c248403419f",
+    "scripts/cerberos/a39_durable.py": "c49cd60506145814bb14e8758474cac3281ab619d0ddf4a3a763dcadb52439eb",
+    "scripts/cerberos/a39_recovery.py": "061e135fbd8a94eff37311dedc264135d58e3e575a07390b154fa41151e54af4",
+    "scripts/cerberos/bank.py": "6668479c743f3c638256dc8c3dbd5979636cf48fa88496f8aee787323bc3f86e",
+    "scripts/cerberos/bench.py": "05d3f2803d824b23ce871e62bcff770c36d86cd2b31990761efe3db623044fe3",
+    "scripts/cerberos/confirm_from_bank.py": "f3a4a8525d9cda3ce41d833e97d533e562899886234f3e8ffbdc2b47009c452f",
+    "scripts/cerberos/durable_bench.py": "0273ebe3b42b80d0e330b7a2d43f13b22bb1654bae24b48acc4267bb0b73a884",
+    "scripts/cerberos/prepare_a39.py": "9905cbb10bc811bc3e96e7123e36693f1ff19c1c53410c20b5d4978415044bd9",
+    "scripts/cerberos/prepare_durable_bench.py": "970a98c05baf9314df76e8df3475f68d49f76fa4debbed3233c5b508057a2aab",
+    "scripts/cerberos/proxy.py": "2abb66f4309877f8a92a3f66b1804bcc409aa4b0e608922ce3ef66a70fe7494a",
+    "scripts/cerberos/run_durable_bench.py": "548fed6e57651b8562a997d889d1070ac8ae70690e1650593132f13cdd0932df",
+    "scripts/cerberos/three_role_endpoint.py": "6750bf753a0e9f55da545c3c1d0e6cf3c1be644ffd97466832228bcfb030610b",
+    "scripts/cerberos/vllm_metrics.py": "ef263ab8cbf63a8a09c78daa24e49c4dcb33a5fba1adddfa3dce7b108e5eafb3",
+    "scripts/charter_evolution_arc.py": "2d3fab3d6c21d64c2d0011260833f95a1b22f4eb6bf31f11cbf849c3f0e2592c",
+    "scripts/charter_heldout_eval.py": "76ed608d34698318b74cb0663d053654e9703987e60a40e36a6fa19d59701b7d",
+    "scripts/collective_calibration.py": "0ceb36560947fe74609ea4d51d8a756fbda43c3d89bd82420bc941eccd52996f",
+    "scripts/cooperation_resume_launch.py": "9d6fb03fba53932f21343397451b46f5af1ec4f5bb7b4198ae5eeef30770a437",
+    "scripts/cooperation_slurm_phase.py": "c3ac750e502164f344fb66ca5fcb12d7cbe3bfbe435e855520cd4ce0d7f49e1b",
+    "scripts/curve_assemble.py": "7bd56dc948b79cf71968d67dad175c4d46b6c99ecf09b7daf3b2efddb8a1d18f",
+    "scripts/curve_viz_data.py": "02df4d1e5a13f26c4cf0f9f4a55a6795fd89f4e68786f5619e3847e881705e4a",
+    "scripts/generate_300r_charts.py": "33d00791b2bd1fbbc0a97e52ab7897e40922579809413e81e4b343e1a8f5856f",
+    "scripts/generate_30rep_summary_chart.py": "405335c93cb9fad910e93af06a702621d2fb8c954e1a1927721bf99d8225ef31",
+    "scripts/generate_35rep_accuracy_vs_calls_chart.py": "e4efa000ca3e9c8b3bb1aec1e039491079779e995203f76a6911244dc845b1b4",
+    "scripts/generate_v10_chart.py": "e8104b89e78cd36b70f4a305984e6fcb3e43c0f7dd166a8893c88b2c1f694b03",
+    "scripts/generate_v10f_configs.py": "c6639101bd57e7dc320c9c460cdca97d2df865b96f7c208a759186c048d46d46",
+    "scripts/gpqa/solo_gpqa.py": "c1b968d164409d7e61fc94d53024a311b8bccc5ebcf19c07a6a9cedb0ce98cf2",
+    "scripts/group_structure_analysis.py": "3f4612a3348e5693c477b57647dc3f701e691df84c19f91091069682280b87ce",
+    "scripts/group_structure_confirm.py": "d8b74387a324a6490514c58da52ff405def20fad443b51d7d344b3e537121b64",
+    "scripts/group_structure_evolution.py": "d9327c03b1f1c8d3eb26623dbf809cab31a52cf75f4dd419a5c1d962e0970652",
+    "scripts/medusa_ollama_pool.py": "1ce715900688d409fb00c85a4ebe49a5aaac0c8c23c39d103fd536b2f718a37d",
+    "scripts/mixed_ability_probe.py": "2ae21ad0c23746a928388278699622d4233382cbe8bfb108aaf5e3a7e3a422ea",
+    "scripts/paper/count_zero_posted.py": "a0fa4881ecf632864c1ffd8cbda53fadd690867904af7a50639fcd9f1af5cc18",
+    "scripts/paper/make_figures.py": "cf75cc4ff11c5667c006bbafc82204cdd5f8492bff186ca49bc240090575067b",
+    "scripts/paper/make_gallery.py": "88301b59916389464268639bfec3295b860321844b301ef86432a82d76ba9655",
+    "scripts/paper/make_pin_factory_figures.py": "139e505268040c52304fdedeb8e1ef19796352402dad9d1569cf923533f72dd4",
+    "scripts/recognition_probe.py": "28628833032dbcbc4e2a2f1530b79cfe017ac385ac2eb6efedf36cd313da0784",
+    "scripts/run_solo_replicates_zopi.py": "6c00ebe5fc458f00bb2a0f7d61ecfcbd33803fb0f4f2ccdd8ac47f3186e4abc6",
+    "scripts/run_v10abc_300r_replicates.py": "239fec4b15f40fb79ded89e03160757a29f166d1414fa7ad3563462baa919c6f",
+    "scripts/structure_probe.py": "5e38a43b8af873c2a3c5c1286e97cd67232d61eae9c7fece3c34c1b64f5f3332",
+    "scripts/task060_preflight_luna.py": "e38d875785ae1c2cfbc0ad2d295d332fafd54bbb222d8044e8eaa5a3395f64a4",
+    "scripts/task061_preflight_gemma.py": "f5ff039e26bd1626a0d7cb5c99507a517cb031c2f185892a21f18a56ded45fa8",
+    "scripts/verify_zopi_deep_archive.py": "90a1324d4ed30d3deb37fa3653bf4ee2f05cac1792dd88d826e64d9c093193c6",
+    "scripts/wait_for_zopi_idle_then_benchmark.py": "deff1af3361150cee6b8e60bb132b1eee1e4d0f7dd5982ecebf9b0d6c42195d8"
+  },
+  "source_manifest_sha256": "fd85073f5cc247f42e33c8e32b8707c4730b51e13e2717e9ca18a96cc8b9c3e6",
+  "task_hashes": {
+    "arc1/1acc24af_00": "5f83a0b036a3de1f794c6bebd331aa09df2ec353cb87a16dda25070a7a7bfbb2",
+    "arc1/3391f8c0_00": "86257cb5090306c5f836a27f9109a73f7613a63bbf3f26696ffece40cda277a0",
+    "arc1/3490cc26_00": "747798289b50a12e4233cc94f3b132cb9fccc76b8c4f77ea53c63bf30fd86b54",
+    "arc1/40f6cd08_00": "30fca567bf767f81b40135a6a8f7f28cddbd6d6d1d7fdc39697b77a1fdd78061",
+    "arc1/414297c0_00": "948b25ae3fde66927d01d0ac7e93cd2bacb75de60e5debdb19b2fb3376c1f14a",
+    "arc1/42a15761_00": "66a607c5f25250f3e813d978087d3e3b7b1a6c7d323e78f17e3b41a7c70f095c",
+    "arc1/73c3b0d8_00": "741daa7faabba6aa166f0e50c0499da1b2c28fddde61196adb2f5892fe5f11ac",
+    "arc1/7d1f7ee8_00": "00fa5765fd2c42b583022091e492dae9a5712de6f2393ee591c7b44efc0706b7",
+    "arc1/a57f2f04_00": "70214bacb1c84ede22ae336b95d005a837ce0ee6875317cb7cb29690b13f4a8c",
+    "arc1/ac3e2b04_00": "78f4bc4829151a7cf975a8393bb7eae166cc1aad8f17ba9c51b6b0a074bad586",
+    "arc1/bd14c3bf_00": "f681ea59e107ba54bc546881be691b09a7317f625fe566d1f57af1f81c6469d0",
+    "arc1/c87289bb_00": "51844e2b91344a2fc7d2f1a7699e3212d2d3b9a3cc5af1176e71f6c66bfdacf2",
+    "arc1/f5aa3634_00": "68a29f9f1f0233e00cbd50bd556695641aa5b43ba8412b6af1c27799b628af28",
+    "arc1_mid/20981f0e_00": "134e2aece6f633fe9f1755246a0b4ad40e2cf808556fdcc7b357c8acce3b202f",
+    "arc1_mid/2f0c5170_00": "4c61eca3d295037ec2d2982f894561c6ac623e9f015b3f77165a7729ef4fd3a3",
+    "arc1_mid/5ffb2104_00": "eb544f836d9ad150bcc601a368bdd83cb46000221373d6b7c28fa6740f285c1f",
+    "arc1_mid/62ab2642_00": "ac5b9ae44c6e0363f53a4b64801be6bc8def32b732bdedf5202fe58d104f0ce2",
+    "arc1_mid/963f59bc_00": "1f54fa30ad03a7a60f52776351ace0986d51b6176a63dd5327aac03507f8f324",
+    "arc1_mid/9b365c51_00": "6cec1a1255bc78bbf0ed92207003f052b539e9727e45b9147f22e3167ad0e7a9",
+    "arc1_mid/aee291af_00": "524dc2bca382e8c123f0388a4e6d6e8d9a1b95ce22befa959b79cf9a9118f44f",
+    "arc1_mid/baf41dbf_00": "39f2d62bd8807fe62fb0fcc024028d28fa0aee71ccb62bb6bdc1f8225bd21236",
+    "arc1_mid/c97c0139_00": "328ac65f30b8d0ec74f4261a8d5faaecc32e1cb550bc766352e488d9d343798e",
+    "arc1_mid/d304284e_00": "db06553243b2979c88cb7e6d1bf58b980f7bb9d9d1d5ad1a117ca89f08b0223f",
+    "arc1_mid/d47aa2ff_00": "0696c7b92afc9006526cd5e44436394635458132b0cd6d9c537b51e86e140c6f",
+    "arc1_mid/e41c6fd3_00": "c0239d84d642670df01dd02fea0f0966ac7d04992e376a7573e0dece3fe3e741",
+    "arc2/1ae2feb7_00": "95b8ffcaa931ec1f63ad8b56c891cd256499e4bbcb6531b25fe813f282fac4cc",
+    "arc2/1ae2feb7_01": "495d4ac90da443d23e66361001ccef044270f88bd9b003df64b7a457e244c762",
+    "arc2/1ae2feb7_02": "c7423d3ffc2f0f795b39432f97252dde61a3d15be91abdbb4be895f54699bcec",
+    "arc2/31f7f899_00": "c3309c063ba7619b151c9703ce8104a6410045d09dfb18ae83922dcfe4cf93e4",
+    "arc2/3e6067c3_00": "12d6c5c9c8686fe303652e39137139c9bfe2a6e80ab89dd6a7c91bdd22a33acc",
+    "arc2/45a5af55_00": "8d73454f5f16935c581f13092d028249cd7c4922d54213f1d9b5d0d6b824de6a",
+    "arc2/58490d8a_00": "b05a112e5419ebf1ad111353f56137f3e7501f47c1347ee1db74c81bae836037",
+    "arc2/58f5dbd5_00": "128783fd68fd15e83adcc202ece05dfa02ec037327c46a087074464a8c7c538c",
+    "arc2/7ed72f31_00": "a3929d6dbac6f8e8c2cc7fa760f33854195fc0d496c67ed8c86e5c24cf744581",
+    "arc2/8f215267_00": "818ca92d8f9f7b119b8bab7d8eb031d7b1ee51e4cd395cf4888dd22179e241b6",
+    "arc2/d35bdbdc_02": "f5693d3f62ab647850ffdbb22fc9fb7fcbdcc881fdb2313a491273c71cc6b525",
+    "arc2/e8686506_00": "a81cdd189d1a7091956d15357e4fc7d93c12ad39a0bad8a44a714001bc08c719"
+  },
+  "weights_receipt_sha256": "59c1d7f42388ee8aeb99e6de1abd48e950536ca264b5e8bafd02d28cfe9c15a7"
+}

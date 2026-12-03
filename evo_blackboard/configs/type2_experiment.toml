@@ -1,0 +1,42 @@
+experiment_type = "type2_resolution_experiment"
+seed = 20260624
+output_dir = "runs/type2_experiment"
+
+[benchmark]
+family = "open_ended"
+split_seed = 20260624
+evolution_count = 3
+held_out_count = 2
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 4
+endpoint = "http://localhost:11434/api/generate"
+timeout = 900
+num_predict = 256
+seed = 20260624
+
+[ga]
+population_size = 4
+generations = 4
+max_generations = 4
+early_stopping_enabled = false
+convergence_patience_generations = 2
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "rank_survivor"
+min_nodes = 4
+max_nodes = 4
+fixed_node_count = true
+edge_probability = 0.5
+seed = 20260624
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 8192
+transitive_visibility = false
+seed = 20260624

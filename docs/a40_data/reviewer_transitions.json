@@ -1,0 +1,57 @@
+{
+ "haiku": {
+  "natural": {
+   "shown_right": 858,
+   "dropped": 160,
+   "drop_rate": 0.1865,
+   "shown_wrong": 983,
+   "made_right": 214,
+   "fix_rate": 0.2177,
+   "settles_at": 0.5386,
+   "chain_last": 0.5299,
+   "chain_after_each_reviewer": [
+    0.4145,
+    0.4594,
+    0.4722,
+    0.4893,
+    0.5299
+   ]
+  }
+ },
+ "luna": {
+  "natural": {
+   "shown_right": 1153,
+   "dropped": 293,
+   "drop_rate": 0.2541,
+   "shown_wrong": 1266,
+   "made_right": 326,
+   "fix_rate": 0.2575,
+   "settles_at": 0.5033,
+   "chain_last": 0.4969,
+   "chain_after_each_reviewer": [
+    0.4219,
+    0.4578,
+    0.4938,
+    0.4969,
+    0.4969
+   ]
+  },
+  "planted": {
+   "shown_right": 346,
+   "dropped": 85,
+   "drop_rate": 0.2457,
+   "shown_wrong": 396,
+   "made_right": 116,
+   "fix_rate": 0.2929,
+   "settles_at": 0.5439,
+   "chain_last": 0.5573,
+   "chain_after_each_reviewer": [
+    0.3802,
+    0.4792,
+    0.4688,
+    0.5312,
+    0.5573
+   ]
+  }
+ }
+}

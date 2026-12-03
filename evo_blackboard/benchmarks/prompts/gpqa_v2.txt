@@ -1,0 +1,20 @@
+Benchmark: GPQA multiple choice
+Task prompt version: {prompt_version}
+
+Objective:
+Select the single best answer to the question from choices A, B, C, and D.
+
+Rules:
+1. Answer the actual question using the listed choices and relevant subject knowledge.
+2. Select exactly one choice.
+3. Respect blackboard labels; check unverified proposals instead of assuming they are correct.
+
+Problem instance:
+Problem ID: {problem_id}
+Question: {question}
+Choices:
+{choices}
+Visible labeled blackboard records: {visible_records}
+
+Required output:
+Return only one uppercase letter: A, B, C, or D. Include no other text.

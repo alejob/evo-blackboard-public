@@ -1,0 +1,113 @@
+{
+  "active_jobs_for_study_account": [],
+  "artifact_root": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1",
+  "clean_allocation_requeues": [
+    {
+      "reason": "signal_SIGUSR1",
+      "responses_persisted": true,
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/slurm_requeue_267_0.json",
+      "unix_seconds": 1792023885.2267053
+    },
+    {
+      "reason": "signal_SIGUSR1",
+      "responses_persisted": true,
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/slurm_requeue_267_1.json",
+      "unix_seconds": 1792190246.3292341
+    },
+    {
+      "reason": "signal_SIGUSR1",
+      "responses_persisted": true,
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/slurm_requeue_267_2.json",
+      "unix_seconds": 1792356523.8999236
+    }
+  ],
+  "completion_events": [
+    {
+      "curve": "curve25_arc1",
+      "event": "curve_completed",
+      "server_time": "2026-10-12T23:18:27.176304-03:00"
+    },
+    {
+      "curve": "curve25_arc1_mid",
+      "event": "curve_completed",
+      "server_time": "2026-10-15T07:10:50.751879-03:00"
+    },
+    {
+      "curve": "curve25_arc2",
+      "event": "curve_completed",
+      "server_time": "2026-10-19T08:46:46.005686-03:00"
+    },
+    {
+      "event": "registered_curves_completed",
+      "server_time": "2026-10-19T08:46:46.056010-03:00"
+    }
+  ],
+  "curves": {
+    "curve25_arc1": {
+      "checkpoint_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/checkpoints",
+      "checkpoint_status": "completed",
+      "expected_calls": 14688,
+      "publication_stage": "published",
+      "requests": 14688,
+      "responses": 14688,
+      "summary_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/summary.json",
+      "unpaired_outcomes": 0
+    },
+    "curve25_arc1_mid": {
+      "checkpoint_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/checkpoints",
+      "checkpoint_status": "completed",
+      "expected_calls": 15606,
+      "publication_stage": "published",
+      "requests": 15606,
+      "responses": 15606,
+      "summary_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/summary.json",
+      "unpaired_outcomes": 0
+    },
+    "curve25_arc2": {
+      "checkpoint_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/checkpoints",
+      "checkpoint_status": "completed",
+      "expected_calls": 18054,
+      "publication_stage": "published",
+      "requests": 18054,
+      "responses": 18054,
+      "summary_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/summary.json",
+      "unpaired_outcomes": 0
+    }
+  },
+  "manifest_sha256": "2944ff406ba704e66dbcd66a5b711a8622c354dd78fbc16147c5dd4cbc328a35",
+  "observed_at_utc": "2026-10-19T13:12:53.058192+00:00",
+  "source_host": "cerberos",
+  "summary_publications": {
+    "curve10_arc1": {
+      "bytes": 5730,
+      "sha256": "51af2f99ee7d84973a71b371637444ef32c69c29b44464e9d700eaedfea165dc",
+      "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1/summary.json"
+    },
+    "curve10_arc1_mid": {
+      "bytes": 5948,
+      "sha256": "ecfc7d6a9b1dd1dcf722a42f64ee4f45cbbb47118f05aac952b8fa83829036c2",
+      "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1_mid/summary.json"
+    },
+    "curve10_arc2": {
+      "bytes": 6640,
+      "sha256": "867bca6cf063e2ca21abd4946ba3741434e9b89bfd91aeeae40907b485961ef6",
+      "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc2/summary.json"
+    },
+    "curve25_arc1": {
+      "bytes": 5736,
+      "sha256": "65bebc463463291b48bf0b8fd82c08285dad947433feed497b139b8fe44902a4",
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/summary.json"
+    },
+    "curve25_arc1_mid": {
+      "bytes": 6036,
+      "sha256": "308c95526735494e14f0ec20580c08d256330fa84d2ed9b6ea1d025604cca01e",
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/summary.json"
+    },
+    "curve25_arc2": {
+      "bytes": 6662,
+      "sha256": "a67457f5661c8999131752d1c305a9097a4dc91e815f4a0ef7ef262894fc4ecc",
+      "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/summary.json"
+    }
+  },
+  "total_responses": 48348
+}

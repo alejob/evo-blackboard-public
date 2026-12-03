@@ -1,0 +1,18 @@
+{
+  "jobs": [
+    "4463",
+    "4464",
+    "4465",
+    "4466",
+    "4467",
+    "4468"
+  ],
+  "master": "4468",
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gpqa_gemma31b_solo_20261026_v1",
+  "submitted_unix": 1793043456.0564697,
+  "planned_calls": 1584,
+  "questions": 198,
+  "attempts": 8,
+  "transport_timeout_seconds": null
+}

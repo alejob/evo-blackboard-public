@@ -1,0 +1,27 @@
+{
+ "model_set": "luna",
+ "setting": "xhigh",
+ "effort": "xhigh",
+ "max_tokens": 65536,
+ "mode": "live",
+ "boards": 832,
+ "tasks": 64,
+ "new_calls": 3328,
+ "failed_after_retry": 272,
+ "retried": 343,
+ "length_outs": 5,
+ "mean": {
+  "deep_board_correct": 0.75,
+  "long_correct": 0.6562,
+  "board_correct": 0.5481,
+  "judge1_correct": 0.4123
+ },
+ "new_judge_output_tokens_mean": 9244,
+ "cost_usd_incl_length_outs": 8.4177,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "provider_json": "{\"order\":[\"openai/flex\"],\"allow_fallbacks\":false}",
+ "elapsed_minutes": 157.3
+}

@@ -1,0 +1,48 @@
+{
+ "boards": 592,
+ "problems": 37,
+ "tasks": 35,
+ "bootstrap": {
+  "draws": 4000,
+  "seed": 20261026,
+  "unit": "ARC task (8-character id)"
+ },
+ "seconds": {
+  "board_mean": 653.6,
+  "chain_mean": 2462.7,
+  "board_median": 602.9,
+  "chain_median": 2343.5
+ },
+ "R_seconds": {
+  "ratio_of_sums": 3.768,
+  "ci95": [
+   3.463,
+   3.986
+  ],
+  "median_per_board": 3.925,
+  "boards_chain_slower": 591
+ },
+ "R_tokens": {
+  "ratio_of_sums": 3.982,
+  "ci95": [
+   3.93,
+   4.036
+  ],
+  "median_per_board": 4.027,
+  "boards_chain_slower": 592
+ },
+ "tokens": {
+  "board_slowest_judge_mean": 10288.4,
+  "chain_total_mean": 40965.7,
+  "board_all_judges_mean": 42194.7
+ },
+ "R_clock_span_as_run": {
+  "ratio_of_sums": 4.909,
+  "ci95": [
+   4.295,
+   5.553
+  ],
+  "median_per_board": 4.173,
+  "boards_chain_slower": 592
+ }
+}

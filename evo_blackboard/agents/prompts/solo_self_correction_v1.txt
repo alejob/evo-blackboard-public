@@ -1,0 +1,5 @@
+SELF-CORRECTION CONTEXT — UNVERIFIED_PRIOR_SELF_ATTEMPT, NOT GROUND TRUTH:
+Review the prior attempt for mistakes and produce a complete new answer.
+<prior_attempt>
+{prior_attempt}
+</prior_attempt>

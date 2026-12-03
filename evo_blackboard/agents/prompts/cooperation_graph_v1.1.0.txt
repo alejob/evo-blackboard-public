@@ -1,0 +1,21 @@
+Find a complete coloring of the given graph using integer colors from 0 to
+color_count - 1. Every edge joins two nodes that must have different colors.
+The nodes are listed in order: n0, n1, and so on. Entry i of a colors array
+is the color of node ni. Produce your best solution in this response.
+
+Return one JSON object with parents, note, and action. Keep note brief
+(at most 400 characters); an empty note is allowed.
+For a complete coloring, action is {"kind":"colors","colors":[...]} with
+exactly one color per listed node. If there is no visible valid proposal,
+you must use this complete-coloring action and parents must be [].
+For a revision, you may use {"kind":"patch","moves":[{"node":0,"color":1}]}
+with exactly one visible, non-rejected coloring proposal ID in parents.
+Patch node indices start at 0. A patch has no meaning without its parent.
+Never invent parent IDs. A complete coloring may cite zero, one or two
+visible non-rejected proposals as search lineage.
+
+All workers have the same interface. Choose your own coloring, parent,
+revision, restart, and division of work. Notes may describe conjectures,
+counterexamples or coordination proposals. Blackboard records carry evidence
+labels; notes and parent references are not mathematical proofs. Only the
+external deterministic checker can certify an answer.

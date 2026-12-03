@@ -1,0 +1,70 @@
+{
+ "note": "A24 analysis (registration: docs/exploratory_a24_advocate_evolution_v2_2026-10-04.md; fake-tested before any live",
+ "seeds": [
+  124101,
+  124102,
+  124103,
+  124104,
+  124105,
+  124106,
+  124107,
+  124108,
+  124109,
+  124110,
+  124111,
+  124112,
+  124113,
+  124114,
+  124115,
+  124116,
+  124117,
+  124118,
+  124119,
+  124120,
+  124121,
+  124122,
+  124123,
+  124124
+ ],
+ "Lo0": {
+  "mean_S": 0.3834,
+  "S_seed_bootstrap_95": [
+   0.245,
+   0.5303
+  ],
+  "mean_control_share": 0.5134,
+  "mean_D": -0.13,
+  "final_at_or_above_75": 6,
+  "final_at_or_below_25": 15,
+  "selection_minus_control_accuracy": 0.0051
+ },
+ "Hi": {
+  "mean_S": 0.8229,
+  "S_seed_bootstrap_95": [
+   0.7376,
+   0.8943
+  ],
+  "mean_control_share": 0.4707,
+  "mean_D": 0.3522,
+  "final_at_or_above_75": 20,
+  "final_at_or_below_25": 0,
+  "selection_minus_control_accuracy": 0.0192
+ },
+ "primary": {
+  "rule": "mean over seeds of S(Hi) - S(Lo0), seeds paired; met if it exceeds 0.1314 (bank null, 95th percentile)",
+  "estimate": 0.4395,
+  "T": 0.1314,
+  "met": true,
+  "seeds_with_Hi_above_Lo0": 21,
+  "seeds": 24
+ },
+ "D_contrast": 0.4821,
+ "live_payoff": {
+  "pairs_wrong_leader": 5157,
+  "pairs_right_leader": 8595,
+  "gain_if_wrong": 0.0894,
+  "cost_if_right": 0.0268,
+  "break_even_p": 0.2304
+ },
+ "failed_calls": 0
+}

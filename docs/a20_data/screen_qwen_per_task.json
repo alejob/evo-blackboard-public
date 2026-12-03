@@ -1,0 +1,402 @@
+[
+ {
+  "source": "arc1",
+  "problem_id": "103eff5b_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 1,
+  "solo_rate": 0.25,
+  "luna56_p_blind": null,
+  "mean_completion": 16165
+ },
+ {
+  "source": "arc1",
+  "problem_id": "13713586_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 3,
+  "solo_rate": 0.75,
+  "luna56_p_blind": null,
+  "mean_completion": 13707
+ },
+ {
+  "source": "arc1",
+  "problem_id": "25094a63_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 23214
+ },
+ {
+  "source": "arc1",
+  "problem_id": "40f6cd08_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 21532
+ },
+ {
+  "source": "arc1",
+  "problem_id": "42a15761_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 2,
+  "solo_rate": 0.5,
+  "luna56_p_blind": null,
+  "mean_completion": 17711
+ },
+ {
+  "source": "arc1",
+  "problem_id": "67636eac_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 8140
+ },
+ {
+  "source": "arc1",
+  "problem_id": "845d6e51_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 1,
+  "solo_rate": 0.25,
+  "luna56_p_blind": null,
+  "mean_completion": 17175
+ },
+ {
+  "source": "arc1",
+  "problem_id": "94133066_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 18873
+ },
+ {
+  "source": "arc1",
+  "problem_id": "a57f2f04_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 3,
+  "solo_rate": 0.75,
+  "luna56_p_blind": null,
+  "mean_completion": 18870
+ },
+ {
+  "source": "arc1",
+  "problem_id": "b20f7c8b_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 21196
+ },
+ {
+  "source": "arc1",
+  "problem_id": "c87289bb_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 2,
+  "solo_rate": 0.5,
+  "luna56_p_blind": null,
+  "mean_completion": 14179
+ },
+ {
+  "source": "arc1",
+  "problem_id": "c97c0139_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 1,
+  "solo_rate": 0.25,
+  "luna56_p_blind": null,
+  "mean_completion": 18801
+ },
+ {
+  "source": "arc1",
+  "problem_id": "18419cfa_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 20111
+ },
+ {
+  "source": "arc1",
+  "problem_id": "3391f8c0_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 3,
+  "solo_rate": 0.75,
+  "luna56_p_blind": null,
+  "mean_completion": 12969
+ },
+ {
+  "source": "arc1",
+  "problem_id": "414297c0_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 1,
+  "solo_rate": 0.25,
+  "luna56_p_blind": null,
+  "mean_completion": 21513
+ },
+ {
+  "source": "arc1",
+  "problem_id": "73c3b0d8_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 2,
+  "solo_rate": 0.5,
+  "luna56_p_blind": null,
+  "mean_completion": 19748
+ },
+ {
+  "source": "arc1",
+  "problem_id": "7d1f7ee8_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 16814
+ },
+ {
+  "source": "arc1",
+  "problem_id": "8cb8642d_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 20075
+ },
+ {
+  "source": "arc1",
+  "problem_id": "9b365c51_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 2,
+  "solo_rate": 0.5,
+  "luna56_p_blind": null,
+  "mean_completion": 14582
+ },
+ {
+  "source": "arc1",
+  "problem_id": "9caba7c3_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 28129
+ },
+ {
+  "source": "arc1",
+  "problem_id": "aa300dc3_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 14304
+ },
+ {
+  "source": "arc1",
+  "problem_id": "aee291af_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 3,
+  "solo_rate": 0.75,
+  "luna56_p_blind": null,
+  "mean_completion": 15441
+ },
+ {
+  "source": "arc1",
+  "problem_id": "df8cc377_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 2,
+  "solo_rate": 0.5,
+  "luna56_p_blind": null,
+  "mean_completion": 17188
+ },
+ {
+  "source": "arc1",
+  "problem_id": "fd096ab6_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 21955
+ },
+ {
+  "source": "arc1",
+  "problem_id": "15663ba9_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 29491
+ },
+ {
+  "source": "arc1",
+  "problem_id": "712bf12e_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 1,
+  "solo_rate": 0.25,
+  "luna56_p_blind": null,
+  "mean_completion": 25908
+ },
+ {
+  "source": "arc1",
+  "problem_id": "ac0c5833_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 22530
+ },
+ {
+  "source": "arc1",
+  "problem_id": "14754a24_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 28320
+ },
+ {
+  "source": "arc1",
+  "problem_id": "3490cc26_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 23553
+ },
+ {
+  "source": "arc1",
+  "problem_id": "62ab2642_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 0,
+  "solo_rate": 0.0,
+  "luna56_p_blind": null,
+  "mean_completion": 18713
+ },
+ {
+  "source": "arc1",
+  "problem_id": "f5aa3634_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 3,
+  "solo_rate": 0.75,
+  "luna56_p_blind": null,
+  "mean_completion": 16006
+ },
+ {
+  "source": "arc1",
+  "problem_id": "5ffb2104_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 13948
+ },
+ {
+  "source": "arc1",
+  "problem_id": "0c9aba6e_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 6360
+ },
+ {
+  "source": "arc1",
+  "problem_id": "e345f17b_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 5870
+ },
+ {
+  "source": "arc1",
+  "problem_id": "60a26a3e_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 9665
+ },
+ {
+  "source": "arc1",
+  "problem_id": "34b99a2b_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 5624
+ },
+ {
+  "source": "arc1",
+  "problem_id": "195ba7dc_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 6283
+ },
+ {
+  "source": "arc1",
+  "problem_id": "5a5a2103_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 11416
+ },
+ {
+  "source": "arc1",
+  "problem_id": "e9b4f6fc_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 8354
+ },
+ {
+  "source": "arc1",
+  "problem_id": "cd3c21df_00",
+  "attempts": 4,
+  "failed": 0,
+  "exact": 4,
+  "solo_rate": 1.0,
+  "luna56_p_blind": null,
+  "mean_completion": 7555
+ }
+]

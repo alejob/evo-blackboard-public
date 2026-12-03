@@ -1,0 +1,37 @@
+{
+ "model_set": "luna",
+ "setting": "high",
+ "effort": "high",
+ "reasoning": null,
+ "max_tokens": 65536,
+ "model": "openai/gpt-6-luna",
+ "mode": "live",
+ "parts": [
+  "natural",
+  "planted"
+ ],
+ "boards": 832,
+ "tasks": 64,
+ "calls": 832,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean": {
+  "long_correct": 0.5553,
+  "board_correct": 0.5481,
+  "judge1_correct": 0.4123
+ },
+ "completion_tokens": {
+  "long_mean": 7271,
+  "long_max": 63496,
+  "board_five_judges_mean": 21779,
+  "judge1_medium_mean": 4419
+ },
+ "cost_usd_incl_length_outs": 1.8588,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "provider_json": "{\"order\":[\"openai/flex\"],\"allow_fallbacks\":false}",
+ "elapsed_minutes": 16.7
+}

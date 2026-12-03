@@ -1,0 +1,55 @@
+# Zopi 100-round condition derived from messages-v2. The persistent router has
+# eight GPU-pinned Ollama backends. Only the round limits, continuation policy,
+# token ceilings, and output identity differ from messages-v2.
+experiment_type = "graph_coloring_two_agent_audit"
+seed = 20260724
+output_dir = "/home/tperezacle/evo_blackboard_zopi_quality_v1/runs/two_agent_graph_coloring_audit_zopi_ctx16k_messages_100rounds_v3"
+input_prompt_file = "../prompts/two_agent_graph_coloring_input_v1.txt"
+continue_after_verified = true
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260724
+problem_count = 1
+partition = "held_out"
+
+[benchmark.graph_generator]
+version = "two_agent_audit_v1"
+min_nodes = 20
+max_nodes = 20
+color_count = 3
+cross_color_edge_probability = 0.28
+ensure_chromatic_clique = true
+problem_token_budget = 50000000
+problem_max_steps = 100
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 2
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 600
+num_predict = 8192
+num_ctx = 16384
+max_call_attempts = 3
+retry_backoff_seconds = 2.0
+seed = 20260724
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 100
+max_tokens = 50000000
+transitive_visibility = false
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 1
+worker_concurrency_limit = 2
+seed = 20260724
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 50000000
+comparable = true
+matching_strategy = "concrete_consumed_target"
+seed = 20260724

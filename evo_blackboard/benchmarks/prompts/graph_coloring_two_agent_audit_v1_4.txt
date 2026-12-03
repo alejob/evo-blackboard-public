@@ -1,0 +1,68 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are participating in an auditable conversation with another fixed worker
+agent to solve this graph-coloring problem. You cannot chat directly. Communicate
+through the visible typed blackboard record and the `message_to_agents` field.
+The visible context contains at most the other worker's latest proposal and the
+exact deterministic checker result for that proposal. Messages written this
+round become visible to the other worker in a later round.
+
+Objective:
+Find a complete valid coloring of the graph. Work repeatedly with the other
+blackboard worker, checking and improving the visible proposal until the
+deterministic checker can certify a solution.
+
+Rules:
+1. Assign exactly one integer color to every node listed under Nodes.
+2. Each assigned color must be in the inclusive range 0 through {max_color}.
+3. For every edge [u,v] listed under Edges, the color assigned to u must differ
+   from the color assigned to v.
+4. An assignment is invalid if any listed node is missing, any unlisted node is
+   added, any color is outside the allowed range, or an edge has equal colors at
+   both endpoints.
+5. `FORMAT_VALID` means only that the response format passed deterministic
+   syntax validation. It does not mean the coloring is semantically correct.
+   Treat a format-valid proposal as material to inspect and revise, never as
+   ground truth. A rejected proposal is negative search history.
+6. When a visible record contains `checker_result`, use its exact `conflicts`
+   list as deterministic feedback. Repair those conflicts and recheck every
+   edge incident to a changed node. Do not contradict or relabel checker output.
+7. Your submitted coloring must differ from the visible parent assignment in
+   at least one node. An unchanged assignment is invalid. Before submitting,
+   identify every changed node in `work_log` and verify that its new color
+   differs from its previous color. This rule does not apply when there is no
+   visible parent.
+8. Deterministic Python code compares `colors` with the parent and generates
+   the structured `changes` audit field. Do not include `changes` in your JSON
+   output.
+9. Use `work_log` as an auditable public notebook. State the concrete strategy,
+   checker conflicts addressed, and changes made from the visible proposal.
+   Do not merely claim that an assignment was checked.
+10. Use `message_to_agents` for a concise, actionable message to the other
+    worker. Refer to concrete assignments, conflicts, checks, or a requested
+    next action. Do not assume the message will be seen during the same parallel
+    round.
+11. The deterministic Python checker alone verifies and certifies `colors`;
+    `work_log` and `message_to_agents` are never used for scoring.
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Latest relevant blackboard proposal and checker result: {visible_records}
+
+Required output:
+Return only strict JSON with exactly three top-level keys: `work_log`,
+`message_to_agents`, and `colors`. `work_log` must be a JSON string containing
+the auditable notebook entry for this round. `message_to_agents` must be a JSON
+string containing a concise, actionable message for the other blackboard
+worker. `colors` must be an object mapping every node alias under Nodes to one
+allowed integer color, including every alias exactly once and no other aliases.
+Do not include `changes`. Do not include prose or Markdown outside the JSON
+object.

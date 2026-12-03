@@ -1,0 +1,982 @@
+{
+ "from": "docs/a50_data/tasks.json",
+ "rule": "A50's selections for Luna and Haiku pooled, shuffled by stable_seed('a51order')",
+ "order": [
+  {
+   "order": 0,
+   "problem_id": "a680ac02_00",
+   "source": "arc1",
+   "task": "a680ac02",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 1,
+   "problem_id": "009d5c81_00",
+   "source": "arc1",
+   "task": "009d5c81",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 2,
+   "problem_id": "0607ce86_00",
+   "source": "arc1",
+   "task": "0607ce86",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 3,
+   "problem_id": "1d61978c_00",
+   "source": "arc2t",
+   "task": "1d61978c",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 4,
+   "problem_id": "58e15b12_00",
+   "source": "arc1",
+   "task": "58e15b12",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 5,
+   "problem_id": "5751f35e_00",
+   "source": "arc2t",
+   "task": "5751f35e",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 6,
+   "problem_id": "551d5bf1_00",
+   "source": "arc1",
+   "task": "551d5bf1",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 7,
+   "problem_id": "11dc524f_00",
+   "source": "arc2t",
+   "task": "11dc524f",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 8,
+   "problem_id": "f0df5ff0_00",
+   "source": "arc1",
+   "task": "f0df5ff0",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 9,
+   "problem_id": "319f2597_00",
+   "source": "arc1",
+   "task": "319f2597",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 10,
+   "problem_id": "ad3b40cf_00",
+   "source": "arc2t",
+   "task": "ad3b40cf",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 11,
+   "problem_id": "7e2bad24_00",
+   "source": "arc2t",
+   "task": "7e2bad24",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 12,
+   "problem_id": "20fb2937_00",
+   "source": "arc2t",
+   "task": "20fb2937",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 13,
+   "problem_id": "cf5fd0ad_00",
+   "source": "arc2t",
+   "task": "cf5fd0ad",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 14,
+   "problem_id": "342dd610_00",
+   "source": "arc2t",
+   "task": "342dd610",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 15,
+   "problem_id": "9f669b64_00",
+   "source": "arc2t",
+   "task": "9f669b64",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 16,
+   "problem_id": "c35c1b4c_00",
+   "source": "arc1",
+   "task": "c35c1b4c",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 17,
+   "problem_id": "5792cb4d_00",
+   "source": "arc2t",
+   "task": "5792cb4d",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 18,
+   "problem_id": "a934301b_00",
+   "source": "arc1",
+   "task": "a934301b",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 19,
+   "problem_id": "f3e14006_00",
+   "source": "arc2t",
+   "task": "f3e14006",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 20,
+   "problem_id": "11e1fe23_00",
+   "source": "arc1",
+   "task": "11e1fe23",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 21,
+   "problem_id": "753ea09b_00",
+   "source": "arc2t",
+   "task": "753ea09b",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 22,
+   "problem_id": "52364a65_00",
+   "source": "arc2t",
+   "task": "52364a65",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 23,
+   "problem_id": "9f41bd9c_00",
+   "source": "arc2t",
+   "task": "9f41bd9c",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 24,
+   "problem_id": "de493100_00",
+   "source": "arc1",
+   "task": "de493100",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 25,
+   "problem_id": "17829a00_00",
+   "source": "arc2t",
+   "task": "17829a00",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 26,
+   "problem_id": "7e576d6e_00",
+   "source": "arc2t",
+   "task": "7e576d6e",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 27,
+   "problem_id": "db615bd4_00",
+   "source": "arc2t",
+   "task": "db615bd4",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 28,
+   "problem_id": "320afe60_01",
+   "source": "arc2t",
+   "task": "320afe60",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 29,
+   "problem_id": "d968ffd4_01",
+   "source": "arc2t",
+   "task": "d968ffd4",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 30,
+   "problem_id": "42918530_00",
+   "source": "arc1",
+   "task": "42918530",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 31,
+   "problem_id": "6cbe9eb8_00",
+   "source": "arc2t",
+   "task": "6cbe9eb8",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 32,
+   "problem_id": "a09f6c25_01",
+   "source": "arc2t",
+   "task": "a09f6c25",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 33,
+   "problem_id": "afe3afe9_00",
+   "source": "arc2t",
+   "task": "afe3afe9",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 34,
+   "problem_id": "58c02a16_00",
+   "source": "arc2t",
+   "task": "58c02a16",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 35,
+   "problem_id": "57edb29d_00",
+   "source": "arc2t",
+   "task": "57edb29d",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 36,
+   "problem_id": "e88171ec_00",
+   "source": "arc1",
+   "task": "e88171ec",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 37,
+   "problem_id": "50c07299_00",
+   "source": "arc2t",
+   "task": "50c07299",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 38,
+   "problem_id": "d6542281_00",
+   "source": "arc2t",
+   "task": "d6542281",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 39,
+   "problem_id": "f1bcbc2c_00",
+   "source": "arc2t",
+   "task": "f1bcbc2c",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 40,
+   "problem_id": "aaecdb9a_00",
+   "source": "arc2t",
+   "task": "aaecdb9a",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 41,
+   "problem_id": "88207623_00",
+   "source": "arc1",
+   "task": "88207623",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 42,
+   "problem_id": "465b7d93_00",
+   "source": "arc2t",
+   "task": "465b7d93",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 43,
+   "problem_id": "22425bda_00",
+   "source": "arc2t",
+   "task": "22425bda",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 44,
+   "problem_id": "825aa9e9_00",
+   "source": "arc2t",
+   "task": "825aa9e9",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 45,
+   "problem_id": "182e5d0f_00",
+   "source": "arc2t",
+   "task": "182e5d0f",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 46,
+   "problem_id": "8a6d367c_00",
+   "source": "arc2t",
+   "task": "8a6d367c",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 47,
+   "problem_id": "db118e2a_00",
+   "source": "arc2t",
+   "task": "db118e2a",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 48,
+   "problem_id": "305b1341_00",
+   "source": "arc2t",
+   "task": "305b1341",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 49,
+   "problem_id": "f8f52ecc_01",
+   "source": "arc2t",
+   "task": "f8f52ecc",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 50,
+   "problem_id": "cfb2ce5a_00",
+   "source": "arc1",
+   "task": "cfb2ce5a",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 51,
+   "problem_id": "cf133acc_00",
+   "source": "arc1",
+   "task": "cf133acc",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 52,
+   "problem_id": "ba9d41b8_00",
+   "source": "arc1",
+   "task": "ba9d41b8",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 53,
+   "problem_id": "cb227835_00",
+   "source": "arc1",
+   "task": "cb227835",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 54,
+   "problem_id": "22208ba4_00",
+   "source": "arc2t",
+   "task": "22208ba4",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 55,
+   "problem_id": "48634b99_00",
+   "source": "arc2t",
+   "task": "48634b99",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 56,
+   "problem_id": "a1aa0c1e_00",
+   "source": "arc2t",
+   "task": "a1aa0c1e",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 57,
+   "problem_id": "fc4aaf52_00",
+   "source": "arc2t",
+   "task": "fc4aaf52",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 58,
+   "problem_id": "256b0a75_00",
+   "source": "arc1",
+   "task": "256b0a75",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 59,
+   "problem_id": "1b8318e3_00",
+   "source": "arc2t",
+   "task": "1b8318e3",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 60,
+   "problem_id": "689c358e_00",
+   "source": "arc2t",
+   "task": "689c358e",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 61,
+   "problem_id": "52df9849_00",
+   "source": "arc2t",
+   "task": "52df9849",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 62,
+   "problem_id": "992798f6_00",
+   "source": "arc1",
+   "task": "992798f6",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 63,
+   "problem_id": "e4941b18_00",
+   "source": "arc2t",
+   "task": "e4941b18",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 64,
+   "problem_id": "08573cc6_00",
+   "source": "arc1",
+   "task": "08573cc6",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 65,
+   "problem_id": "f0f8a26d_00",
+   "source": "arc2t",
+   "task": "f0f8a26d",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 66,
+   "problem_id": "c803e39c_00",
+   "source": "arc2t",
+   "task": "c803e39c",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 67,
+   "problem_id": "37ce87bb_00",
+   "source": "arc2t",
+   "task": "37ce87bb",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 68,
+   "problem_id": "5e6bbc0b_00",
+   "source": "arc2t",
+   "task": "5e6bbc0b",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 69,
+   "problem_id": "e9fc42f2_00",
+   "source": "arc2t",
+   "task": "e9fc42f2",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 70,
+   "problem_id": "2601afb7_00",
+   "source": "arc2t",
+   "task": "2601afb7",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 71,
+   "problem_id": "f8cc533f_01",
+   "source": "arc2t",
+   "task": "f8cc533f",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 72,
+   "problem_id": "973e499e_00",
+   "source": "arc2t",
+   "task": "973e499e",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 73,
+   "problem_id": "d255d7a7_00",
+   "source": "arc2t",
+   "task": "d255d7a7",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 74,
+   "problem_id": "8ee62060_00",
+   "source": "arc1",
+   "task": "8ee62060",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 75,
+   "problem_id": "337b420f_01",
+   "source": "arc2t",
+   "task": "337b420f",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 76,
+   "problem_id": "3d6c6e23_00",
+   "source": "arc2t",
+   "task": "3d6c6e23",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 77,
+   "problem_id": "1be83260_01",
+   "source": "arc2t",
+   "task": "1be83260",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 78,
+   "problem_id": "8abad3cf_00",
+   "source": "arc2t",
+   "task": "8abad3cf",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 79,
+   "problem_id": "66ac4c3b_00",
+   "source": "arc2t",
+   "task": "66ac4c3b",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 80,
+   "problem_id": "337b420f_00",
+   "source": "arc2t",
+   "task": "337b420f",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 81,
+   "problem_id": "fbf15a0b_00",
+   "source": "arc2t",
+   "task": "fbf15a0b",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 82,
+   "problem_id": "1478ab18_00",
+   "source": "arc2t",
+   "task": "1478ab18",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 83,
+   "problem_id": "95755ff2_00",
+   "source": "arc2t",
+   "task": "95755ff2",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 84,
+   "problem_id": "e729b7be_00",
+   "source": "arc2t",
+   "task": "e729b7be",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 85,
+   "problem_id": "17b866bd_01",
+   "source": "arc2t",
+   "task": "17b866bd",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 86,
+   "problem_id": "a834deea_00",
+   "source": "arc2t",
+   "task": "a834deea",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 87,
+   "problem_id": "e39e9282_00",
+   "source": "arc2t",
+   "task": "e39e9282",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 88,
+   "problem_id": "d6542281_01",
+   "source": "arc2t",
+   "task": "d6542281",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 89,
+   "problem_id": "817e6c09_00",
+   "source": "arc1",
+   "task": "817e6c09",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 90,
+   "problem_id": "b1986d4b_00",
+   "source": "arc2t",
+   "task": "b1986d4b",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 91,
+   "problem_id": "b0f4d537_00",
+   "source": "arc1",
+   "task": "b0f4d537",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 92,
+   "problem_id": "14b8e18c_00",
+   "source": "arc2t",
+   "task": "14b8e18c",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 93,
+   "problem_id": "5ad8a7c0_00",
+   "source": "arc2t",
+   "task": "5ad8a7c0",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 94,
+   "problem_id": "ca8f78db_00",
+   "source": "arc1",
+   "task": "ca8f78db",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 95,
+   "problem_id": "e78887d1_00",
+   "source": "arc1",
+   "task": "e78887d1",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 96,
+   "problem_id": "1efba499_00",
+   "source": "arc2t",
+   "task": "1efba499",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 97,
+   "problem_id": "5ecac7f7_01",
+   "source": "arc2t",
+   "task": "5ecac7f7",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 98,
+   "problem_id": "5adee1b2_00",
+   "source": "arc2t",
+   "task": "5adee1b2",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 99,
+   "problem_id": "5a719d11_00",
+   "source": "arc2t",
+   "task": "5a719d11",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 100,
+   "problem_id": "ff2825db_00",
+   "source": "arc2t",
+   "task": "ff2825db",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 101,
+   "problem_id": "5d588b4d_01",
+   "source": "arc2t",
+   "task": "5d588b4d",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 102,
+   "problem_id": "8fbca751_00",
+   "source": "arc1",
+   "task": "8fbca751",
+   "chosen_for": [
+    "luna",
+    "haiku"
+   ]
+  },
+  {
+   "order": 103,
+   "problem_id": "32e9702f_00",
+   "source": "arc1",
+   "task": "32e9702f",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 104,
+   "problem_id": "68bc2e87_00",
+   "source": "arc2t",
+   "task": "68bc2e87",
+   "chosen_for": [
+    "luna"
+   ]
+  },
+  {
+   "order": 105,
+   "problem_id": "b7cb93ac_00",
+   "source": "arc1",
+   "task": "b7cb93ac",
+   "chosen_for": [
+    "haiku"
+   ]
+  },
+  {
+   "order": 106,
+   "problem_id": "e1d2900e_00",
+   "source": "arc1",
+   "task": "e1d2900e",
+   "chosen_for": [
+    "luna"
+   ]
+  }
+ ]
+}

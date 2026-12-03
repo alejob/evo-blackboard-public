@@ -1,0 +1,18 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "bank",
+ "mode": "live",
+ "boards": 1060,
+ "board_runs": 4240,
+ "draws": [
+  1,
+  2
+ ],
+ "seed": 123001,
+ "calls": 21200,
+ "failed_after_retry": 0,
+ "retried": 1,
+ "length_outs": 0,
+ "cost_usd_incl_length_outs": 47.04,
+ "elapsed_minutes": 83.1
+}

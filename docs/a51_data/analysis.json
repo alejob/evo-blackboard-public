@@ -1,0 +1,461 @@
+{
+ "race": {
+  "race_L1": {
+   "load": 1,
+   "pools": 105,
+   "tasks": 103,
+   "accuracy": {
+    "board": 0.5238,
+    "conversation_at_T_B": 0.4381,
+    "conversation_final": 0.419
+   },
+   "D": {
+    "mean": 0.0857,
+    "ci95": [
+     0.0095,
+     0.1619
+    ],
+    "tasks_positive": 13,
+    "tasks_negative": 4
+   },
+   "D_sensitivity": {
+    "mean": 0.0857,
+    "ci95": [
+     0.0095,
+     0.1619
+    ],
+    "tasks_positive": 13,
+    "tasks_negative": 4
+   },
+   "pools_without_round_by_T_B": 0,
+   "D_at_stop_at_three": {
+    "mean": 0.0952,
+    "ci95": [
+     0.0192,
+     0.1731
+    ],
+    "tasks_positive": 14,
+    "tasks_negative": 4
+   },
+   "T_B_mean_s": 1054.1359,
+   "T_B_median_s": 1063.589,
+   "T_P_mean_s": 559.4463,
+   "T_Q3_mean_s": 1009.2726,
+   "stop_at_three_saves": 0.0426,
+   "matched_round_mean": 2.181,
+   "c_rounds_mean": 3.181,
+   "c_stopped": {
+    "past_board": 105
+   },
+   "c_time_to_round_s": {
+    "1": 428.5895,
+    "2": 828.2233,
+    "3": 1213.8238
+   },
+   "c_curve": [
+    {
+     "round": 1,
+     "acc_carried_all_pools": 0.3524,
+     "pools_reaching": 105
+    },
+    {
+     "round": 2,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 105
+    },
+    {
+     "round": 3,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 100
+    },
+    {
+     "round": 4,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 19
+    },
+    {
+     "round": 5,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 2
+    },
+    {
+     "round": 6,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 2
+    },
+    {
+     "round": 7,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 1
+    },
+    {
+     "round": 8,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 9,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 10,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 11,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 12,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 13,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 14,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 15,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    },
+    {
+     "round": 16,
+     "acc_carried_all_pools": 0.419,
+     "pools_reaching": 0
+    }
+   ],
+   "work_B_mean": 88238.7714,
+   "work_C_by_TB_mean": 19305.4095,
+   "pools_per_board_gpu_hour": 2.8131,
+   "board_gpu_tokens_per_s": 69.593,
+   "conversation_gpu_tokens_per_s": 21.843,
+   "failed_after_retry": 0
+  },
+  "race_L3": {
+   "load": 3,
+   "pools": 105,
+   "tasks": 103,
+   "accuracy": {
+    "board": 0.5333,
+    "conversation_at_T_B": 0.4286,
+    "conversation_final": 0.4476
+   },
+   "D": {
+    "mean": 0.1048,
+    "ci95": [
+     0.0095,
+     0.1942
+    ],
+    "tasks_positive": 19,
+    "tasks_negative": 8
+   },
+   "D_sensitivity": {
+    "mean": 0.1048,
+    "ci95": [
+     0.0095,
+     0.1942
+    ],
+    "tasks_positive": 19,
+    "tasks_negative": 8
+   },
+   "pools_without_round_by_T_B": 0,
+   "D_at_stop_at_three": {
+    "mean": 0.0952,
+    "ci95": [
+     0.0,
+     0.1887
+    ],
+    "tasks_positive": 19,
+    "tasks_negative": 9
+   },
+   "T_B_mean_s": 1303.8855,
+   "T_B_median_s": 1342.676,
+   "T_P_mean_s": 696.9046,
+   "T_Q3_mean_s": 1255.0791,
+   "stop_at_three_saves": 0.0374,
+   "matched_round_mean": 2.6571,
+   "c_rounds_mean": 3.6571,
+   "c_stopped": {
+    "past_board": 105
+   },
+   "c_time_to_round_s": {
+    "1": 454.2187,
+    "2": 882.0483,
+    "3": 1278.9164
+   },
+   "c_curve": [
+    {
+     "round": 1,
+     "acc_carried_all_pools": 0.381,
+     "pools_reaching": 105
+    },
+    {
+     "round": 2,
+     "acc_carried_all_pools": 0.4286,
+     "pools_reaching": 105
+    },
+    {
+     "round": 3,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 105
+    },
+    {
+     "round": 4,
+     "acc_carried_all_pools": 0.4381,
+     "pools_reaching": 56
+    },
+    {
+     "round": 5,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 9
+    },
+    {
+     "round": 6,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 3
+    },
+    {
+     "round": 7,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 1
+    },
+    {
+     "round": 8,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 9,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 10,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 11,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 12,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 13,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 14,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 15,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    },
+    {
+     "round": 16,
+     "acc_carried_all_pools": 0.4476,
+     "pools_reaching": 0
+    }
+   ],
+   "work_B_mean": 89125.019,
+   "work_C_by_TB_mean": 22750.7333,
+   "pools_per_board_gpu_hour": 7.1072,
+   "board_gpu_tokens_per_s": 179.486,
+   "conversation_gpu_tokens_per_s": 62.797,
+   "failed_after_retry": 0
+  },
+  "race_L6": {
+   "load": 6,
+   "pools": 105,
+   "tasks": 103,
+   "accuracy": {
+    "board": 0.5333,
+    "conversation_at_T_B": 0.381,
+    "conversation_final": 0.3714
+   },
+   "D": {
+    "mean": 0.1524,
+    "ci95": [
+     0.0667,
+     0.2404
+    ],
+    "tasks_positive": 20,
+    "tasks_negative": 4
+   },
+   "D_sensitivity": {
+    "mean": 0.1524,
+    "ci95": [
+     0.0667,
+     0.2404
+    ],
+    "tasks_positive": 20,
+    "tasks_negative": 4
+   },
+   "pools_without_round_by_T_B": 0,
+   "D_at_stop_at_three": {
+    "mean": 0.1429,
+    "ci95": [
+     0.0571,
+     0.2308
+    ],
+    "tasks_positive": 19,
+    "tasks_negative": 4
+   },
+   "T_B_mean_s": 1980.3156,
+   "T_B_median_s": 1882.735,
+   "T_P_mean_s": 1020.3987,
+   "T_Q3_mean_s": 1854.5022,
+   "stop_at_three_saves": 0.0635,
+   "matched_round_mean": 4.1238,
+   "c_rounds_mean": 5.1238,
+   "c_stopped": {
+    "past_board": 105
+   },
+   "c_time_to_round_s": {
+    "1": 517.5122,
+    "2": 983.9743,
+    "3": 1424.4958
+   },
+   "c_curve": [
+    {
+     "round": 1,
+     "acc_carried_all_pools": 0.3238,
+     "pools_reaching": 105
+    },
+    {
+     "round": 2,
+     "acc_carried_all_pools": 0.2952,
+     "pools_reaching": 105
+    },
+    {
+     "round": 3,
+     "acc_carried_all_pools": 0.3905,
+     "pools_reaching": 105
+    },
+    {
+     "round": 4,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 98
+    },
+    {
+     "round": 5,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 55
+    },
+    {
+     "round": 6,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 25
+    },
+    {
+     "round": 7,
+     "acc_carried_all_pools": 0.3524,
+     "pools_reaching": 17
+    },
+    {
+     "round": 8,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 12
+    },
+    {
+     "round": 9,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 6
+    },
+    {
+     "round": 10,
+     "acc_carried_all_pools": 0.3619,
+     "pools_reaching": 3
+    },
+    {
+     "round": 11,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 3
+    },
+    {
+     "round": 12,
+     "acc_carried_all_pools": 0.3619,
+     "pools_reaching": 1
+    },
+    {
+     "round": 13,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 1
+    },
+    {
+     "round": 14,
+     "acc_carried_all_pools": 0.3619,
+     "pools_reaching": 1
+    },
+    {
+     "round": 15,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 1
+    },
+    {
+     "round": 16,
+     "acc_carried_all_pools": 0.3714,
+     "pools_reaching": 0
+    }
+   ],
+   "work_B_mean": 88575.1714,
+   "work_C_by_TB_mean": 33712.0952,
+   "pools_per_board_gpu_hour": 9.4918,
+   "board_gpu_tokens_per_s": 243.997,
+   "conversation_gpu_tokens_per_s": 114.09,
+   "failed_after_retry": 0
+  }
+ },
+ "conversation_alone": {
+  "pools": 105,
+  "T_C_mean_s": 1425.2686,
+  "accuracy": 0.419,
+  "pools_per_gpu_hour": 37.1206,
+  "right_answers_per_gpu_hour": 15.5535,
+  "gpu_tokens_per_s": 218.492,
+  "work_C_mean": 19633.6095,
+  "same_correctness_as_race_at_load_1": 0.7333
+ },
+ "repeat_check": {
+  "race_L3": {
+   "calls_compared": 1370,
+   "same_length": 0
+  },
+  "race_L6": {
+   "calls_compared": 1377,
+   "same_length": 0
+  }
+ },
+ "headline": {
+  "T_B_ratio_3_over_1": 1.2369,
+  "T_B_ratio_6_over_1": 1.8786,
+  "conversation_alone_over_board_at_6_tasks_per_gpu_hour": 3.9108,
+  "right_answers_per_gpu_hour": {
+   "board_at_6": 5.062,
+   "conversation_alone": 15.5535
+  }
+ },
+ "prediction": {
+  "T_B_ratio_3_over_1": 1.264904836171896,
+  "T_B_ratio_6_over_1": 2.1906879286947865,
+  "conversation_alone_over_board_at_6_tasks_per_gpu_hour": 3.554270825013236
+ }
+}

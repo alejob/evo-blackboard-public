@@ -1,0 +1,56 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "jobs": [
+    {
+      "job_id": "4600",
+      "helper_slot": 0,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    },
+    {
+      "job_id": "4601",
+      "helper_slot": 1,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    },
+    {
+      "job_id": "4602",
+      "helper_slot": 2,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    },
+    {
+      "job_id": "4603",
+      "helper_slot": 3,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    },
+    {
+      "job_id": "4604",
+      "helper_slot": 4,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    },
+    {
+      "job_id": "4605",
+      "helper_slot": 5,
+      "night_only": true,
+      "time_limit_minutes": 239
+    },
+    {
+      "job_id": "4606",
+      "helper_slot": null,
+      "night_only": false,
+      "time_limit_minutes": 2876
+    }
+  ],
+  "master": "4606",
+  "night_job": "4605",
+  "submitted_unix": 1793167168.7999911,
+  "initial_gpus": 7,
+  "day_gpus": 6,
+  "reduce_at": "2026-10-28T07:00:00-03:00",
+  "night_admission_until": 1793174400.0,
+  "planned_calls": 1184
+}

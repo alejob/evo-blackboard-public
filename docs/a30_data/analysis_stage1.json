@@ -1,0 +1,1236 @@
+{
+ "note": "A30 stage 1 analysis (registered in docs/exploratory_a30_haiku55_replication_2026-10-09.md; fake-tested before any",
+ "curve": {
+  "arc1": {
+   "all": {
+    "tasks": 99,
+    "pools": 297,
+    "solo": [
+     0.5077,
+     0.432,
+     0.5822
+    ],
+    "voting": [
+     0.6397,
+     0.5488,
+     0.7273
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.6364,
+       0.5455,
+       0.7239
+      ],
+      "premium_over_voting": [
+       -0.0034,
+       -0.0438,
+       0.037
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.6364,
+       0.5455,
+       0.7239
+      ],
+      "premium_over_voting": [
+       -0.0034,
+       -0.0404,
+       0.0337
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.6566,
+       0.5657,
+       0.7441
+      ],
+      "premium_over_voting": [
+       0.0168,
+       -0.0168,
+       0.0539
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.6566,
+       0.5657,
+       0.7441
+      ],
+      "premium_over_voting": [
+       0.0168,
+       -0.0135,
+       0.0505
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.6162,
+       0.532,
+       0.697
+      ],
+      "premium_over_voting": [
+       -0.0236,
+       -0.064,
+       0.0135
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.6229,
+       0.5354,
+       0.7037
+      ],
+      "premium_over_voting": [
+       -0.0168,
+       -0.064,
+       0.0303
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.6128,
+       0.5253,
+       0.697
+      ],
+      "premium_over_voting": [
+       -0.0269,
+       -0.0673,
+       0.0168
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.6364,
+       0.5455,
+       0.7239
+      ],
+      "premium_over_voting": [
+       -0.0034,
+       -0.037,
+       0.0337
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.6431,
+       0.5522,
+       0.734
+      ],
+      "premium_over_voting": [
+       0.0034,
+       -0.0236,
+       0.0303
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.6599,
+       0.5724,
+       0.7441
+      ],
+      "premium_over_voting": [
+       0.0202,
+       0.0,
+       0.0404
+      ]
+     }
+    }
+   },
+   "0 to 5%": {
+    "tasks": 21,
+    "pools": 63,
+    "solo": [
+     0.0127,
+     0.0063,
+     0.0206
+    ],
+    "voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.0159,
+       0.0,
+       0.0476
+      ],
+      "premium_over_voting": [
+       0.0159,
+       0.0,
+       0.0476
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.0476,
+       0.0,
+       0.127
+      ],
+      "premium_over_voting": [
+       0.0476,
+       0.0,
+       0.127
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.0476,
+       0.0,
+       0.0952
+      ],
+      "premium_over_voting": [
+       0.0476,
+       0.0,
+       0.0952
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.0159,
+       0.0,
+       0.0476
+      ],
+      "premium_over_voting": [
+       0.0159,
+       0.0,
+       0.0476
+      ]
+     }
+    }
+   },
+   "5 to 50%": {
+    "tasks": 24,
+    "pools": 72,
+    "solo": [
+     0.2361,
+     0.1736,
+     0.3014
+    ],
+    "voting": [
+     0.4167,
+     0.2639,
+     0.5833
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.4583,
+       0.3056,
+       0.6111
+      ],
+      "premium_over_voting": [
+       0.0417,
+       -0.0972,
+       0.1806
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.4306,
+       0.2778,
+       0.5972
+      ],
+      "premium_over_voting": [
+       0.0139,
+       -0.125,
+       0.1528
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.4583,
+       0.3056,
+       0.625
+      ],
+      "premium_over_voting": [
+       0.0417,
+       -0.0972,
+       0.1806
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.5,
+       0.3194,
+       0.6667
+      ],
+      "premium_over_voting": [
+       0.0833,
+       -0.0278,
+       0.2083
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.4167,
+       0.3056,
+       0.5278
+      ],
+      "premium_over_voting": [
+       0.0,
+       -0.1389,
+       0.1389
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.4167,
+       0.2778,
+       0.5556
+      ],
+      "premium_over_voting": [
+       0.0,
+       -0.1667,
+       0.1667
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.3889,
+       0.2361,
+       0.5417
+      ],
+      "premium_over_voting": [
+       -0.0278,
+       -0.1667,
+       0.1389
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.4306,
+       0.2778,
+       0.5833
+      ],
+      "premium_over_voting": [
+       0.0139,
+       -0.1111,
+       0.1528
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.4444,
+       0.2639,
+       0.625
+      ],
+      "premium_over_voting": [
+       0.0278,
+       -0.0694,
+       0.125
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.4722,
+       0.3472,
+       0.5972
+      ],
+      "premium_over_voting": [
+       0.0556,
+       -0.0139,
+       0.125
+      ]
+     }
+    }
+   },
+   "over 50%": {
+    "tasks": 54,
+    "pools": 162,
+    "solo": [
+     0.821,
+     0.7796,
+     0.8623
+    ],
+    "voting": [
+     0.9877,
+     0.9691,
+     1.0
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.963,
+       0.9259,
+       0.9938
+      ],
+      "premium_over_voting": [
+       -0.0247,
+       -0.0617,
+       0.0062
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.9753,
+       0.9506,
+       0.9938
+      ],
+      "premium_over_voting": [
+       -0.0123,
+       -0.037,
+       0.0123
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.9938,
+       0.9815,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0062,
+       0.0,
+       0.0185
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.9815,
+       0.9568,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.0062,
+       -0.0309,
+       0.0185
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.9444,
+       0.9074,
+       0.9753
+      ],
+      "premium_over_voting": [
+       -0.0432,
+       -0.0802,
+       -0.0123
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.9383,
+       0.8951,
+       0.9753
+      ],
+      "premium_over_voting": [
+       -0.0494,
+       -0.0864,
+       -0.0123
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.9321,
+       0.8827,
+       0.9691
+      ],
+      "premium_over_voting": [
+       -0.0556,
+       -0.0926,
+       -0.0247
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.9753,
+       0.9506,
+       0.9938
+      ],
+      "premium_over_voting": [
+       -0.0123,
+       -0.037,
+       0.0123
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.9815,
+       0.9568,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.0062,
+       -0.0309,
+       0.0123
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.9938,
+       0.9815,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0062,
+       0.0,
+       0.0185
+      ]
+     }
+    }
+   }
+  },
+  "arc2": {
+   "all": {
+    "tasks": 59,
+    "pools": 177,
+    "solo": [
+     0.1842,
+     0.1141,
+     0.2633
+    ],
+    "voting": [
+     0.2881,
+     0.1808,
+     0.4011
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.2994,
+       0.1977,
+       0.4068
+      ],
+      "premium_over_voting": [
+       0.0113,
+       -0.0395,
+       0.0621
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.3051,
+       0.2034,
+       0.4124
+      ],
+      "premium_over_voting": [
+       0.0169,
+       -0.0282,
+       0.0621
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.339,
+       0.2316,
+       0.452
+      ],
+      "premium_over_voting": [
+       0.0508,
+       0.0056,
+       0.1017
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.322,
+       0.209,
+       0.435
+      ],
+      "premium_over_voting": [
+       0.0339,
+       -0.0056,
+       0.0847
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.2825,
+       0.1864,
+       0.3842
+      ],
+      "premium_over_voting": [
+       -0.0056,
+       -0.0565,
+       0.0452
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.2768,
+       0.1751,
+       0.3785
+      ],
+      "premium_over_voting": [
+       -0.0113,
+       -0.0904,
+       0.0678
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.2994,
+       0.1977,
+       0.4068
+      ],
+      "premium_over_voting": [
+       0.0113,
+       -0.0621,
+       0.0847
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.2825,
+       0.1864,
+       0.3898
+      ],
+      "premium_over_voting": [
+       -0.0056,
+       -0.0508,
+       0.0395
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.3277,
+       0.2147,
+       0.4463
+      ],
+      "premium_over_voting": [
+       0.0395,
+       0.0,
+       0.0904
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.2881,
+       0.1808,
+       0.4011
+      ],
+      "premium_over_voting": [
+       0.0,
+       -0.0395,
+       0.0395
+      ]
+     }
+    }
+   },
+   "0 to 5%": {
+    "tasks": 36,
+    "pools": 108,
+    "solo": [
+     0.0074,
+     0.0028,
+     0.012
+    ],
+    "voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.0463,
+       0.0093,
+       0.0833
+      ],
+      "premium_over_voting": [
+       0.0463,
+       0.0093,
+       0.0833
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.0093,
+       0.0,
+       0.0278
+      ],
+      "premium_over_voting": [
+       0.0093,
+       0.0,
+       0.0278
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.0556,
+       0.0093,
+       0.1111
+      ],
+      "premium_over_voting": [
+       0.0556,
+       0.0093,
+       0.1111
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.037,
+       0.0,
+       0.0833
+      ],
+      "premium_over_voting": [
+       0.037,
+       0.0,
+       0.0833
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.037,
+       0.0,
+       0.0833
+      ],
+      "premium_over_voting": [
+       0.037,
+       0.0,
+       0.0833
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.0463,
+       0.0,
+       0.1019
+      ],
+      "premium_over_voting": [
+       0.0463,
+       0.0,
+       0.1019
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.0463,
+       0.0,
+       0.1111
+      ],
+      "premium_over_voting": [
+       0.0463,
+       0.0,
+       0.1111
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.0463,
+       0.0093,
+       0.0833
+      ],
+      "premium_over_voting": [
+       0.0463,
+       0.0093,
+       0.0833
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.0463,
+       0.0,
+       0.1019
+      ],
+      "premium_over_voting": [
+       0.0463,
+       0.0,
+       0.1019
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.0093,
+       0.0,
+       0.0278
+      ],
+      "premium_over_voting": [
+       0.0093,
+       0.0,
+       0.0278
+      ]
+     }
+    }
+   },
+   "5 to 50%": {
+    "tasks": 15,
+    "pools": 45,
+    "solo": [
+     0.2711,
+     0.1978,
+     0.3489
+    ],
+    "voting": [
+     0.6,
+     0.3778,
+     0.8
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.5778,
+       0.3778,
+       0.7778
+      ],
+      "premium_over_voting": [
+       -0.0222,
+       -0.1778,
+       0.1556
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       0.6444,
+       0.4889,
+       0.8
+      ],
+      "premium_over_voting": [
+       0.0444,
+       -0.1111,
+       0.2
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       0.6667,
+       0.5111,
+       0.8222
+      ],
+      "premium_over_voting": [
+       0.0667,
+       -0.0444,
+       0.2
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       0.6444,
+       0.4222,
+       0.8444
+      ],
+      "premium_over_voting": [
+       0.0444,
+       -0.0667,
+       0.2
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.5333,
+       0.3556,
+       0.7111
+      ],
+      "premium_over_voting": [
+       -0.0667,
+       -0.2222,
+       0.1111
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.5333,
+       0.3556,
+       0.7333
+      ],
+      "premium_over_voting": [
+       -0.0667,
+       -0.2889,
+       0.1778
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.6,
+       0.4,
+       0.7778
+      ],
+      "premium_over_voting": [
+       0.0,
+       -0.2222,
+       0.2222
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.5111,
+       0.3111,
+       0.7333
+      ],
+      "premium_over_voting": [
+       -0.0889,
+       -0.2222,
+       0.0444
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       0.6444,
+       0.4222,
+       0.8444
+      ],
+      "premium_over_voting": [
+       0.0444,
+       -0.0667,
+       0.2
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       0.5778,
+       0.3778,
+       0.7778
+      ],
+      "premium_over_voting": [
+       -0.0222,
+       -0.1778,
+       0.1111
+      ]
+     }
+    }
+   },
+   "over 50%": {
+    "tasks": 8,
+    "pools": 24,
+    "solo": [
+     0.8167,
+     0.725,
+     0.9042
+    ],
+    "voting": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "arms": {
+     "half_all": {
+      "accuracy": [
+       0.9167,
+       0.7917,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.0833,
+       -0.2083,
+       0.0
+      ]
+     },
+     "half_two": {
+      "accuracy": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "half_all_verify": {
+      "accuracy": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "half_all_prc": {
+      "accuracy": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "eighty_all": {
+      "accuracy": [
+       0.9167,
+       0.7917,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.0833,
+       -0.2083,
+       0.0
+      ]
+     },
+     "no_peer": {
+      "accuracy": [
+       0.8333,
+       0.5833,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.1667,
+       -0.4167,
+       0.0
+      ]
+     },
+     "blind_grid": {
+      "accuracy": [
+       0.875,
+       0.7083,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.125,
+       -0.2917,
+       0.0
+      ]
+     },
+     "half_all|everyone": {
+      "accuracy": [
+       0.9167,
+       0.7917,
+       1.0
+      ],
+      "premium_over_voting": [
+       -0.0833,
+       -0.2083,
+       0.0
+      ]
+     },
+     "half_all_prc|everyone": {
+      "accuracy": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "eighty_all|everyone": {
+      "accuracy": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "premium_over_voting": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "confirmation": {
+  "arc1": {
+   "tasks": 24,
+   "pools": 240,
+   "solo": [
+    0.2512,
+    0.1858,
+    0.3163
+   ],
+   "voting": [
+    0.4458,
+    0.2958,
+    0.6
+   ],
+   "arms": {
+    "half_all": {
+     "accuracy": [
+      0.4333,
+      0.2958,
+      0.575
+     ],
+     "premium_over_voting": [
+      -0.0125,
+      -0.1083,
+      0.0667
+     ]
+    },
+    "half_all_prc": {
+     "accuracy": [
+      0.4625,
+      0.3292,
+      0.6
+     ],
+     "premium_over_voting": [
+      0.0167,
+      -0.0667,
+      0.0958
+     ]
+    },
+    "half_all|everyone": {
+     "accuracy": [
+      0.45,
+      0.3083,
+      0.5958
+     ],
+     "premium_over_voting": [
+      0.0042,
+      -0.0542,
+      0.0583
+     ]
+    },
+    "half_all_prc|everyone": {
+     "accuracy": [
+      0.4667,
+      0.3167,
+      0.6208
+     ],
+     "premium_over_voting": [
+      0.0208,
+      -0.0458,
+      0.0875
+     ]
+    }
+   }
+  },
+  "arc2": {
+   "tasks": 15,
+   "pools": 150,
+   "solo": [
+    0.3007,
+    0.2073,
+    0.398
+   ],
+   "voting": [
+    0.5067,
+    0.34,
+    0.68
+   ],
+   "arms": {
+    "half_all": {
+     "accuracy": [
+      0.6333,
+      0.4533,
+      0.8067
+     ],
+     "premium_over_voting": [
+      0.1267,
+      0.0333,
+      0.24
+     ]
+    },
+    "half_all_prc": {
+     "accuracy": [
+      0.68,
+      0.5267,
+      0.8267
+     ],
+     "premium_over_voting": [
+      0.1733,
+      0.0333,
+      0.3
+     ]
+    },
+    "half_all|everyone": {
+     "accuracy": [
+      0.6133,
+      0.42,
+      0.7933
+     ],
+     "premium_over_voting": [
+      0.1067,
+      0.0267,
+      0.1933
+     ]
+    },
+    "half_all_prc|everyone": {
+     "accuracy": [
+      0.6933,
+      0.54,
+      0.84
+     ],
+     "premium_over_voting": [
+      0.1867,
+      0.0533,
+      0.3133
+     ]
+    }
+   }
+  }
+ },
+ "primary": {
+  "rule": "ARC-AGI-1 confirmation pools: 5+5 reasons-and-confidence board minus voting among 10 > 0, lower end > 0",
+  "estimate": [
+   0.0167,
+   -0.0667,
+   0.0958
+  ],
+  "met": false
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": "openai/gpt-6-luna",
+ "versions": [
+  "A",
+  "C"
+ ],
+ "refuters": 2,
+ "deciders": 3,
+ "boards": 2286,
+ "seed": 117001,
+ "calls": 11430,
+ "refuter_calls": 4572,
+ "refuter_unreadable": 0,
+ "refuter_incomplete": 1,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "cost_usd_incl_length_outs": 31.49,
+ "elapsed_minutes": 55.2
+}

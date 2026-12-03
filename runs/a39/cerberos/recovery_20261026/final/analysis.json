@@ -1,0 +1,95 @@
+{
+ "note": "A39 analysis (registration: docs/exploratory_a39_gemma_confirmation_2026-10-20.md; fake-tested before any call).",
+ "confirmation": {
+  "arc1": {
+   "tasks": 25,
+   "pools": 250,
+   "voting": 0.468,
+   "board": 0.448,
+   "board_minus_voting": [
+    -0.02,
+    -0.124,
+    0.084
+   ]
+  },
+  "arc2": {
+   "tasks": 12,
+   "pools": 120,
+   "voting": 0.7,
+   "board": 0.75,
+   "board_minus_voting": [
+    0.05,
+    -0.0667,
+    0.2
+   ]
+  },
+  "all": {
+   "tasks": 37,
+   "pools": 370,
+   "voting": 0.5432,
+   "board": 0.5459,
+   "board_minus_voting": [
+    0.0027,
+    -0.0811,
+    0.0892
+   ]
+  }
+ },
+ "atlas": {
+  "arc1": {
+   "mu": 0.0031,
+   "tau": 0.1775,
+   "tasks_with_shrunk_premium": 25
+  },
+  "arc2": {
+   "mu": 0.0705,
+   "tau": 0.1278,
+   "tasks_with_shrunk_premium": 12
+  }
+ },
+ "cells": {
+  "rule_applies": true,
+  "size": 12,
+  "hill": [
+   "1acc24af_00",
+   "20981f0e_00",
+   "3391f8c0_00",
+   "3490cc26_00",
+   "62ab2642_00",
+   "73c3b0d8_00",
+   "963f59bc_00",
+   "aee291af_00",
+   "bd14c3bf_00",
+   "c87289bb_00",
+   "d47aa2ff_00",
+   "f5aa3634_00"
+  ],
+  "noreward": [
+   "2f0c5170_00",
+   "40f6cd08_00",
+   "414297c0_00",
+   "42a15761_00",
+   "5ffb2104_00",
+   "9b365c51_00",
+   "a57f2f04_00",
+   "ac3e2b04_00",
+   "baf41dbf_00",
+   "c97c0139_00",
+   "d304284e_00",
+   "e41c6fd3_00"
+  ],
+  "hill_means": {
+   "solo": 0.189,
+   "voting": 0.378,
+   "prc_D": 0.583,
+   "h_eb": 0.124
+  },
+  "noreward_means": {
+   "solo": 0.222,
+   "voting": 0.506,
+   "prc_D": 0.333,
+   "h_eb": -0.094
+  },
+  "sizes_that_failed": []
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "luna": {
+  "natural": {
+   "readable": {
+    "boards": 565,
+    "of": 640,
+    "deep_board": 0.7575,
+    "long_judge": 0.6655,
+    "deep_board_minus_long_judge": {
+     "mean": 0.092,
+     "ci95": [
+      0.0628,
+      0.1212
+     ],
+     "tasks_positive": 36,
+     "tasks_negative": 4
+    },
+    "distinct_answers": {
+     "deep_board": 2.1434,
+     "medium_board_same_boards": 2.71
+    }
+   },
+   "per_judge_readable_accuracy": {
+    "long_judge": {
+     "answers": 632,
+     "accuracy": 0.6646
+    },
+    "judges_2_to_5": {
+     "answers": 2356,
+     "accuracy": 0.6375
+    }
+   },
+   "breadth": {
+    "plurality_of_k": {
+     "1": 0.6006,
+     "2": 0.6266,
+     "3": 0.6839,
+     "4": 0.7209,
+     "5": 0.75
+    },
+    "five_minus_one": {
+     "mean": 0.1494,
+     "ci95": [
+      0.1162,
+      0.1841
+     ],
+     "tasks_positive": 57,
+     "tasks_negative": 6
+    }
+   },
+   "any_correct": 0.8656
+  },
+  "planted": {
+   "readable": {
+    "boards": 157,
+    "of": 192,
+    "deep_board": 0.7643,
+    "long_judge": 0.6879,
+    "deep_board_minus_long_judge": {
+     "mean": 0.0764,
+     "ci95": [
+      0.0,
+      0.1509
+     ],
+     "tasks_positive": 19,
+     "tasks_negative": 8
+    },
+    "distinct_answers": {
+     "deep_board": 2.1656,
+     "medium_board_same_boards": 2.7677
+    }
+   },
+   "per_judge_readable_accuracy": {
+    "long_judge": {
+     "answers": 186,
+     "accuracy": 0.6774
+    },
+    "judges_2_to_5": {
+     "answers": 671,
+     "accuracy": 0.6423
+    }
+   },
+   "breadth": {
+    "plurality_of_k": {
+     "1": 0.5802,
+     "2": 0.6104,
+     "3": 0.6813,
+     "4": 0.7365,
+     "5": 0.75
+    },
+    "five_minus_one": {
+     "mean": 0.1698,
+     "ci95": [
+      0.1115,
+      0.2302
+     ],
+     "tasks_positive": 46,
+     "tasks_negative": 13
+    }
+   },
+   "any_correct": 0.9062
+  }
+ },
+ "haiku": {
+  "natural": {
+   "readable": {
+    "boards": 447,
+    "of": 468,
+    "deep_board": 0.7315,
+    "long_judge": 0.6085,
+    "deep_board_minus_long_judge": {
+     "mean": 0.123,
+     "ci95": [
+      0.0766,
+      0.17
+     ],
+     "tasks_positive": 25,
+     "tasks_negative": 3
+    },
+    "distinct_answers": {
+     "deep_board": 2.0805,
+     "medium_board_same_boards": 2.5526
+    }
+   },
+   "per_judge_readable_accuracy": {
+    "long_judge": {
+     "answers": 459,
+     "accuracy": 0.5926
+    },
+    "judges_2_to_5": {
+     "answers": 1838,
+     "accuracy": 0.6311
+    }
+   },
+   "breadth": {
+    "plurality_of_k": {
+     "1": 0.612,
+     "2": 0.6058,
+     "3": 0.6662,
+     "4": 0.688,
+     "5": 0.7051
+    },
+    "five_minus_one": {
+     "mean": 0.0932,
+     "ci95": [
+      0.0568,
+      0.1299
+     ],
+     "tasks_positive": 30,
+     "tasks_negative": 9
+    }
+   },
+   "any_correct": 0.8761
+  }
+ }
+}

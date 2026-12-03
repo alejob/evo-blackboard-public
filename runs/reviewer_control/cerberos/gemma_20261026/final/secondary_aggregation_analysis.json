@@ -1,0 +1,32 @@
+{
+  "analysis_status": "post-hoc analysis of preregistered descriptive secondary aggregation; not a new primary",
+  "groups": {
+    "arc1": {
+      "sequential_plurality_minus_parallel": [
+        -0.024,
+        -0.092,
+        0.044
+      ],
+      "sequential_plurality": 0.452,
+      "parallel_plurality": 0.476
+    },
+    "arc2": {
+      "sequential_plurality_minus_parallel": [
+        0.0,
+        -0.075,
+        0.066667
+      ],
+      "sequential_plurality": 0.775,
+      "parallel_plurality": 0.775
+    },
+    "all": {
+      "sequential_plurality_minus_parallel": [
+        -0.016216,
+        -0.067568,
+        0.035135
+      ],
+      "sequential_plurality": 0.5567567567567567,
+      "parallel_plurality": 0.572972972972973
+    }
+  }
+}

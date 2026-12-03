@@ -1,0 +1,420 @@
+{
+  "observed_at_utc": "2026-10-20T15:04:43.978422+00:00",
+  "source_host": "cerberos",
+  "export_root": "/home/tperezacle/a16_handoffs/kevin_20261020_v1",
+  "curves": {
+    "curve10_arc1": {
+      "benchmark": "arc1",
+      "agents": 10,
+      "pools": 144,
+      "tasks": 48,
+      "proposal_attempts": 1440,
+      "bank_eligible": 1319,
+      "excluded_failed_or_no_grid": 121,
+      "proposal_serving_origins": {
+        "a16_cerberos_bf16_elastic_curve_v1": 1440
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1/rows.jsonl",
+          "bytes": 66904,
+          "sha256": "b127ef2b420c6bf31c5563e9dcdd10c18816e4d7d7c8db1e3819314790b9a685"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1/summary.json",
+          "bytes": 5730,
+          "sha256": "51af2f99ee7d84973a71b371637444ef32c69c29b44464e9d700eaedfea165dc"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1/calls.jsonl",
+          "bytes": 11514022,
+          "sha256": "c4d011f3a8a34c81338fc35c45ca173d4450ffaa63777f4261e1651608ea159e"
+        }
+      }
+    },
+    "curve10_arc1_mid": {
+      "benchmark": "arc1",
+      "agents": 10,
+      "pools": 153,
+      "tasks": 51,
+      "proposal_attempts": 1530,
+      "bank_eligible": 1504,
+      "excluded_failed_or_no_grid": 26,
+      "proposal_serving_origins": {
+        "a16_cerberos_bf16_elastic_curve_recovery_v2": 1530
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1_mid/rows.jsonl",
+          "bytes": 66129,
+          "sha256": "edc5562498a8f3d9f5ff732761df2da56bcd45d5ce62bc3326e1669f73d5c4ea"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1_mid/summary.json",
+          "bytes": 5948,
+          "sha256": "ecfc7d6a9b1dd1dcf722a42f64ee4f45cbbb47118f05aac952b8fa83829036c2"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc1_mid/calls.jsonl",
+          "bytes": 8455107,
+          "sha256": "cbfebc7240d647eff312d75d953b356b89aa72f0da497338a52fe3f1a5b73432"
+        }
+      }
+    },
+    "curve10_arc2": {
+      "benchmark": "arc2",
+      "agents": 10,
+      "pools": 177,
+      "tasks": 59,
+      "proposal_attempts": 1770,
+      "bank_eligible": 1677,
+      "excluded_failed_or_no_grid": 93,
+      "proposal_serving_origins": {
+        "a16_cerberos_bf16_elastic_curve_recovery_v2": 1770
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc2/rows.jsonl",
+          "bytes": 77725,
+          "sha256": "7af22a4fcb29fd964f1df1520063c9161ec2cb019e91c78144edb5bb448fed96"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc2/summary.json",
+          "bytes": 6640,
+          "sha256": "867bca6cf063e2ca21abd4946ba3741434e9b89bfd91aeeae40907b485961ef6"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve10_bf16_recovery_v2/runs/curve10_arc2/calls.jsonl",
+          "bytes": 14481100,
+          "sha256": "042f20bdaa9de9fe8d2a3ff6ed31aea59d2b8cba6f14e66725da1624aa45816f"
+        }
+      }
+    },
+    "curve25_arc1": {
+      "benchmark": "arc1",
+      "agents": 25,
+      "pools": 144,
+      "tasks": 48,
+      "proposal_attempts": 3600,
+      "bank_eligible": 3287,
+      "excluded_failed_or_no_grid": 313,
+      "proposal_serving_origins": {
+        "a16_cerberos_bf16_curve25_v1": 3600
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/rows.jsonl",
+          "bytes": 67324,
+          "sha256": "e9b038828ad1fd1c259daeefde8d2a6ded3b04a1611adfd788608330f9b7ae27"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/summary.json",
+          "bytes": 5736,
+          "sha256": "65bebc463463291b48bf0b8fd82c08285dad947433feed497b139b8fe44902a4"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1/calls.jsonl",
+          "bytes": 28010520,
+          "sha256": "b78ca540e43548e1f2c55ddd00bb48ae00221327690e9592cb494e143fa3da9c"
+        }
+      }
+    },
+    "curve25_arc1_mid": {
+      "benchmark": "arc1",
+      "agents": 25,
+      "pools": 153,
+      "tasks": 51,
+      "proposal_attempts": 3825,
+      "bank_eligible": 3764,
+      "excluded_failed_or_no_grid": 61,
+      "proposal_serving_origins": {
+        "a16_gemma_bf16_curve25_reboot_recovery_20261009_v1": 579,
+        "a16_gemma_bf16_curve25_signal_recovery_20261012_v1": 3246
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/rows.jsonl",
+          "bytes": 68605,
+          "sha256": "beb87919f4069cb549fd3e460d5951f079aed447a66a76f370d8e18146a33d33"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/summary.json",
+          "bytes": 6036,
+          "sha256": "308c95526735494e14f0ec20580c08d256330fa84d2ed9b6ea1d025604cca01e"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc1_mid/calls.jsonl",
+          "bytes": 20758890,
+          "sha256": "406de1be43699abf4b26f43a0c9081df9988bdf0931fe07b36a9f16038429226"
+        }
+      }
+    },
+    "curve25_arc2": {
+      "benchmark": "arc2",
+      "agents": 25,
+      "pools": 177,
+      "tasks": 59,
+      "proposal_attempts": 4425,
+      "bank_eligible": 4145,
+      "excluded_failed_or_no_grid": 280,
+      "proposal_serving_origins": {
+        "a16_gemma_bf16_curve25_signal_recovery_20261012_v1": 4425
+      },
+      "source_files": {
+        "rows.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/rows.jsonl",
+          "bytes": 78964,
+          "sha256": "c23c07d5ca46bcfc9bef0e938fe9c9faca4485d32573ec7dc4ec44b2c7466172"
+        },
+        "summary.json": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/summary.json",
+          "bytes": 6662,
+          "sha256": "a67457f5661c8999131752d1c305a9097a4dc91e815f4a0ef7ef262894fc4ecc"
+        },
+        "calls.jsonl": {
+          "source_path": "/home/tperezacle/a16_curve25_bf16_signal_20261012_v1/runs/curve25_arc2/calls.jsonl",
+          "bytes": 35303536,
+          "sha256": "c559344a45a73c785ded21ece65c53cd01c3aec648bf651dab670039b2076c9e"
+        }
+      }
+    }
+  },
+  "repo_source_commit": "f0794bd9d721e705657b98e469031187816029a6",
+  "bank_script": "scripts/cerberos/bank.py",
+  "bank_script_sha256": "7f837d980b6c0a8c079d857c76beca989d33c56f7e812f1ca564c8814b6325c8",
+  "bank_proposals": 15696,
+  "proposal_attempts": 16590,
+  "excluded_from_bank": 894,
+  "bank_tasks": 158,
+  "answers_per_task": {
+    "00dbd492_00": 104,
+    "09c534e7_00": 103,
+    "0a1d4ef5_00": 105,
+    "0b17323b_00": 105,
+    "0bb8deee_00": 105,
+    "0c9aba6e_00": 105,
+    "0d87d2a6_00": 105,
+    "103eff5b_00": 63,
+    "136b0064_00": 104,
+    "13713586_00": 105,
+    "142ca369_01": 99,
+    "14754a24_00": 104,
+    "15663ba9_00": 66,
+    "16de56c4_01": 105,
+    "18419cfa_00": 98,
+    "195ba7dc_00": 105,
+    "195c6913_00": 91,
+    "1a2e2828_00": 105,
+    "1acc24af_00": 104,
+    "1ae2feb7_00": 105,
+    "1ae2feb7_01": 104,
+    "1ae2feb7_02": 91,
+    "1da012fc_00": 105,
+    "1e97544e_00": 104,
+    "20270e3b_00": 104,
+    "20270e3b_01": 105,
+    "20981f0e_00": 100,
+    "247ef758_00": 105,
+    "25094a63_00": 43,
+    "291dc1e1_00": 56,
+    "2b83f449_00": 100,
+    "2ba387bc_00": 105,
+    "2c737e39_00": 105,
+    "2f0c5170_00": 105,
+    "31f7f899_00": 105,
+    "332f06d7_00": 88,
+    "3391f8c0_00": 105,
+    "3490cc26_00": 88,
+    "34b99a2b_00": 105,
+    "35ab12c3_00": 104,
+    "3dc255db_00": 101,
+    "3e6067c3_00": 89,
+    "3e6067c3_01": 94,
+    "3ed85e70_00": 64,
+    "40f6cd08_00": 105,
+    "414297c0_00": 105,
+    "42a15761_00": 105,
+    "456873bc_00": 105,
+    "45a5af55_00": 64,
+    "45bbe264_00": 105,
+    "4852f2fa_00": 105,
+    "4a21e3da_00": 98,
+    "4b6b68e5_00": 104,
+    "4c416de3_00": 98,
+    "4c7dc4dd_00": 105,
+    "4e469f39_00": 105,
+    "4ff4c9da_00": 95,
+    "55059096_00": 105,
+    "58490d8a_00": 105,
+    "58f5dbd5_00": 99,
+    "5a5a2103_00": 105,
+    "5ffb2104_00": 104,
+    "60a26a3e_00": 105,
+    "62593bfd_01": 97,
+    "62ab2642_00": 105,
+    "642248e4_00": 105,
+    "64a7c07e_00": 105,
+    "65b59efc_01": 92,
+    "67636eac_00": 105,
+    "67e490f4_00": 91,
+    "6ffbe589_00": 103,
+    "712bf12e_00": 103,
+    "71e489b6_00": 105,
+    "73c3b0d8_00": 105,
+    "79fb03f4_00": 104,
+    "7c8af763_00": 105,
+    "7d18a6fb_00": 105,
+    "7d1f7ee8_00": 73,
+    "7ed72f31_00": 105,
+    "7ed72f31_01": 103,
+    "80a900e0_00": 105,
+    "81c0276b_00": 105,
+    "845d6e51_00": 104,
+    "84db8fc4_00": 105,
+    "8698868d_00": 97,
+    "8719f442_00": 105,
+    "88e364bc_01": 96,
+    "896d5239_00": 88,
+    "8b7bacbf_01": 94,
+    "8ba14f53_00": 105,
+    "8cb8642d_00": 74,
+    "8e2edd66_00": 105,
+    "8e5c0c38_00": 104,
+    "8f215267_00": 105,
+    "9356391f_00": 104,
+    "94133066_00": 94,
+    "963f59bc_00": 103,
+    "99306f82_00": 81,
+    "9b365c51_00": 102,
+    "9bebae7a_00": 92,
+    "9c1e755f_00": 105,
+    "9caba7c3_00": 102,
+    "a096bf4d_00": 105,
+    "a251c730_00": 102,
+    "a25697e4_01": 103,
+    "a395ee82_00": 105,
+    "a57f2f04_00": 97,
+    "aa300dc3_00": 105,
+    "aa4ec2a5_00": 99,
+    "ac0c5833_00": 21,
+    "ac3e2b04_00": 105,
+    "aee291af_00": 105,
+    "b10624e5_00": 102,
+    "b20f7c8b_00": 102,
+    "b6f77b65_00": 105,
+    "b6f77b65_01": 105,
+    "b99e7126_00": 105,
+    "baf41dbf_00": 102,
+    "bd14c3bf_00": 104,
+    "bf45cf4b_00": 91,
+    "c4d067a0_00": 101,
+    "c7f57c3e_00": 76,
+    "c87289bb_00": 105,
+    "c92b942c_00": 105,
+    "c97c0139_00": 104,
+    "cd3c21df_00": 105,
+    "d017b73f_00": 99,
+    "d304284e_00": 103,
+    "d35bdbdc_00": 105,
+    "d35bdbdc_02": 105,
+    "d47aa2ff_00": 105,
+    "d56f2372_00": 105,
+    "d59b0160_00": 105,
+    "d8e07eb2_00": 96,
+    "d931c21c_00": 83,
+    "da515329_00": 96,
+    "db695cfb_00": 105,
+    "dc2aa30b_00": 103,
+    "dd6b8c4b_00": 105,
+    "de809cff_00": 81,
+    "df8cc377_00": 105,
+    "e12f9a14_00": 101,
+    "e133d23d_00": 105,
+    "e2092e0c_00": 105,
+    "e345f17b_00": 105,
+    "e41c6fd3_00": 104,
+    "e633a9e5_00": 105,
+    "e69241bd_00": 105,
+    "e7639916_00": 105,
+    "e8686506_00": 105,
+    "e9b4f6fc_00": 105,
+    "ed98d772_00": 105,
+    "eee78d87_00": 102,
+    "f5aa3634_00": 105,
+    "f83cb3f6_00": 105,
+    "f8be4b64_00": 105,
+    "fd096ab6_00": 102,
+    "fea12743_00": 98
+  },
+  "bank_environments": {
+    "Easy": 46,
+    "Hard": 74,
+    "Hill": 32,
+    "Trap": 6
+  },
+  "bank_classification_rule": "A25/A28 via scripts/a32/common.py; NOT A10 HILL/NO-REWARD selection",
+  "evolution_launched": false,
+  "new_model_calls": 0,
+  "exported_files": {
+    "bank.jsonl.gz": {
+      "bytes": 1349305,
+      "sha256": "8fc2bbe98311b24edb6a6c33d6ff9888208b6b005447c12f0b8238ffc08082a0"
+    },
+    "curve10_arc1/rows.jsonl": {
+      "bytes": 66904,
+      "sha256": "b127ef2b420c6bf31c5563e9dcdd10c18816e4d7d7c8db1e3819314790b9a685"
+    },
+    "curve10_arc1/summary.json": {
+      "bytes": 5730,
+      "sha256": "51af2f99ee7d84973a71b371637444ef32c69c29b44464e9d700eaedfea165dc"
+    },
+    "curve10_arc1_mid/rows.jsonl": {
+      "bytes": 66129,
+      "sha256": "edc5562498a8f3d9f5ff732761df2da56bcd45d5ce62bc3326e1669f73d5c4ea"
+    },
+    "curve10_arc1_mid/summary.json": {
+      "bytes": 5948,
+      "sha256": "ecfc7d6a9b1dd1dcf722a42f64ee4f45cbbb47118f05aac952b8fa83829036c2"
+    },
+    "curve10_arc2/rows.jsonl": {
+      "bytes": 77725,
+      "sha256": "7af22a4fcb29fd964f1df1520063c9161ec2cb019e91c78144edb5bb448fed96"
+    },
+    "curve10_arc2/summary.json": {
+      "bytes": 6640,
+      "sha256": "867bca6cf063e2ca21abd4946ba3741434e9b89bfd91aeeae40907b485961ef6"
+    },
+    "curve25_arc1/rows.jsonl": {
+      "bytes": 67324,
+      "sha256": "e9b038828ad1fd1c259daeefde8d2a6ded3b04a1611adfd788608330f9b7ae27"
+    },
+    "curve25_arc1/summary.json": {
+      "bytes": 5736,
+      "sha256": "65bebc463463291b48bf0b8fd82c08285dad947433feed497b139b8fe44902a4"
+    },
+    "curve25_arc1_mid/rows.jsonl": {
+      "bytes": 68605,
+      "sha256": "beb87919f4069cb549fd3e460d5951f079aed447a66a76f370d8e18146a33d33"
+    },
+    "curve25_arc1_mid/summary.json": {
+      "bytes": 6036,
+      "sha256": "308c95526735494e14f0ec20580c08d256330fa84d2ed9b6ea1d025604cca01e"
+    },
+    "curve25_arc2/rows.jsonl": {
+      "bytes": 78964,
+      "sha256": "c23c07d5ca46bcfc9bef0e938fe9c9faca4485d32573ec7dc4ec44b2c7466172"
+    },
+    "curve25_arc2/summary.json": {
+      "bytes": 6662,
+      "sha256": "a67457f5661c8999131752d1c305a9097a4dc91e815f4a0ef7ef262894fc4ecc"
+    },
+    "solo_attempts.jsonl.gz": {
+      "bytes": 2154123,
+      "sha256": "7ebc87e1a74eb073585454079eeb7a0c65feb16536da6969422d06bbdfe55e40"
+    },
+    "task_classes.json": {
+      "bytes": 33738,
+      "sha256": "27306b7abe4aa3f609f843f29dce4283cf363a9aa58ec66ec439f5478bbb6ba0"
+    }
+  }
+}

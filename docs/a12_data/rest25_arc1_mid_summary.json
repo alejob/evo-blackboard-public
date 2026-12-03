@@ -1,0 +1,69 @@
+{
+ "model": "openai/gpt-6-luna",
+ "agents": 25,
+ "arms": {
+  "half_all": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   13,
+   12,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   13,
+   12,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   20,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 117,
+ "calls": 11934,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "accuracy": {
+  "voting": 0.991,
+  "half_all": 1.0,
+  "half_all|everyone": 1.0,
+  "half_two": 1.0,
+  "half_all_verify": 1.0,
+  "half_all_prc": 1.0,
+  "half_all_prc|everyone": 1.0,
+  "eighty_all": 1.0,
+  "eighty_all|everyone": 1.0,
+  "no_peer": 0.991,
+  "blind_grid": 0.974,
+  "solo_rate": 0.772
+ },
+ "cost_usd_incl_length_outs": 17.51
+}

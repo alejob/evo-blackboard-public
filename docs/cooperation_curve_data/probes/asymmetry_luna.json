@@ -1,0 +1,15 @@
+{
+ "pools": 46,
+ "calls": 1380,
+ "expected_calls": 1380,
+ "failed": 0,
+ "full10": 0.63,
+ "part10": 0.5,
+ "part5+5_grid": 0.478,
+ "part5+5_prc": 0.543,
+ "full_worker_acc": 0.324,
+ "part_worker_acc": 0.235,
+ "part5+5_grid_worker_acc": 0.422,
+ "part5+5_prc_worker_acc": 0.43,
+ "cost_usd": 6.26
+}

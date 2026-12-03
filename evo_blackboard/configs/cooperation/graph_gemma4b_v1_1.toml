@@ -1,0 +1,50 @@
+# New calibration/interface condition; preserve failed v1.0 artifacts.
+protocol = "cooperation_v1.1.0"
+condition_id = "cooperation_graph_gemma4b_v1_1"
+family = "graph_coloring"
+seed = 2026090703
+output_dir = "../evo_blackboard_artifacts/cooperation_graph_gemma4b_v1_1"
+workers = 5
+token_budget = 65536
+min_completion_tokens = 256
+bootstrap_samples = 2000
+parse_error_limit = 0.10
+window_low = 0.05
+window_high = 0.80
+consumption_tolerance = 0.10
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+endpoint = "http://127.0.0.1:11434/api/generate"
+temperature = 0.0
+top_p = 1.0
+num_predict = 2048
+num_ctx = 32768
+concurrency_limit = 5
+timeout = 600
+max_call_attempts = 1
+seed = 2026090703
+
+[dataset]
+seed = 1710000000
+calibration_count = 12
+calibration_attempts = 4
+evolution_count = 40
+validation_count = 8
+final_count = 24
+graph_node_counts = [7, 8, 10, 12, 16, 20]
+graph_transfer_nodes = 28
+graph_edge_probability = 0.28
+
+[search]
+population = 6
+survivors = 2
+generations = 4
+tasks_per_generation = 4
+replicates = 3
+
+[checkpoint]
+format = "durable_v1"
+wall_time_seconds = 172800
+safety_margin_seconds = 1800

@@ -1,0 +1,11 @@
+Use the blackboard as a shared search notebook across rounds.
+
+On the first round, construct a complete coloring using a deliberate heuristic
+such as highest-degree-first, saturation ordering, or color-class reasoning.
+On later rounds, inspect the other worker's exact assignment and work log.
+Identify concrete conflicting edges, preserve assignments that already work,
+and repair the smallest useful set of vertices. Recheck all edges incident to
+every changed vertex before submitting the next complete assignment.
+
+Make the work_log detailed enough to audit the chosen ordering, the conflicts
+checked, and each revision. Keep it focused on reproducible graph operations.

@@ -1,0 +1,76 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "observed_unix": 1793167540.862096,
+  "stage": "ready",
+  "durable_requests": 112,
+  "durable_responses": 0,
+  "scored_calls": 0,
+  "failed_calls": 0,
+  "length_outs": 0,
+  "payloads_verified": true,
+  "max_model_len": 90112,
+  "max_output_tokens": 65536,
+  "replicas": [
+    {
+      "port": 18513,
+      "uuid": "GPU-1cb8d4f9-cc0a-93b6-e81f-c40c8e422def",
+      "health": 200,
+      "running": 12.0,
+      "waiting": 4.0,
+      "generated_tokens": 49039.0
+    },
+    {
+      "port": 18514,
+      "uuid": "GPU-2aff4139-b225-1c75-9207-4d83ac31a059",
+      "health": 200,
+      "running": 15.0,
+      "waiting": 1.0,
+      "generated_tokens": 62798.0
+    },
+    {
+      "port": 18515,
+      "uuid": "GPU-dee0b096-9800-8746-23ff-a35d87f51f3e",
+      "health": 200,
+      "running": 15.0,
+      "waiting": 1.0,
+      "generated_tokens": 61278.0
+    },
+    {
+      "port": 18511,
+      "uuid": "GPU-0e020cc2-0349-03c6-a8a0-c5adc618d119",
+      "health": 200,
+      "running": 10.0,
+      "waiting": 6.0,
+      "generated_tokens": 44988.0
+    },
+    {
+      "port": 18516,
+      "uuid": "GPU-111ed888-86b2-a405-7188-2b07ab139466",
+      "health": 200,
+      "running": 15.0,
+      "waiting": 1.0,
+      "generated_tokens": 61355.0
+    },
+    {
+      "port": 18512,
+      "uuid": "GPU-1c09d521-7a5a-1730-bb9a-b4b49ce8e127",
+      "health": 200,
+      "running": 8.0,
+      "waiting": 8.0,
+      "generated_tokens": 40456.0
+    },
+    {
+      "port": 18517,
+      "uuid": "GPU-c5fa1451-329b-d326-e70b-1626265b3e80",
+      "health": 200,
+      "running": 12.0,
+      "waiting": 4.0,
+      "generated_tokens": 49417.0
+    }
+  ],
+  "night_job_end": "2026-10-28T06:58:29-03:00",
+  "night_job": "4605",
+  "master_job": "4606",
+  "gpu_reduction_target": "2026-10-28T07:00:00-03:00"
+}

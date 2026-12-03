@@ -1,0 +1,735 @@
+{
+ "note": "A34 analysis (registration: docs/exploratory_a34_variety_within_model_2026-10-11.md; fake-tested before it was run",
+ "luna": {
+  "boards": 20736,
+  "tasks": 62,
+  "H1_board_minus_voting": {
+   "all": {
+    "slope": -0.0026,
+    "lo": -0.0202,
+    "hi": 0.0156,
+    "supported": false,
+    "boards": 17621,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   },
+   "Trap": {
+    "slope": -0.0126,
+    "lo": -0.0428,
+    "hi": 0.019,
+    "supported": false,
+    "boards": 9007,
+    "tasks": 13,
+    "tasks_with_variation": 13
+   },
+   "Easy": {
+    "slope": 0.0098,
+    "lo": 0.0028,
+    "hi": 0.0171,
+    "supported": true,
+    "boards": 8614,
+    "tasks": 49,
+    "tasks_with_variation": 49
+   }
+  },
+  "H2_advocate_minus_board": {
+   "all": {
+    "slope": 0.0044,
+    "lo": -0.0113,
+    "hi": 0.0203,
+    "supported": false,
+    "boards": 8943,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   },
+   "Trap": {
+    "slope": 0.0071,
+    "lo": -0.0218,
+    "hi": 0.0364,
+    "supported": false,
+    "boards": 5000,
+    "tasks": 13,
+    "tasks_with_variation": 13
+   },
+   "Easy": {
+    "slope": 0.0012,
+    "lo": -0.0019,
+    "hi": 0.004,
+    "supported": false,
+    "boards": 3943,
+    "tasks": 49,
+    "tasks_with_variation": 49
+   }
+  },
+  "sides": {
+   "voting_on_variety_all_boards": {
+    "slope": 0.0028,
+    "lo": -0.0049,
+    "hi": 0.0109,
+    "supported": false,
+    "boards": 20736,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   },
+   "board_on_variety": {
+    "slope": 0.0003,
+    "lo": -0.0148,
+    "hi": 0.0184,
+    "supported": false,
+    "boards": 17621,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   },
+   "plain_board_on_variety_consensus": {
+    "slope": 0.019,
+    "lo": -0.0095,
+    "hi": 0.0577,
+    "supported": false,
+    "boards": 8943,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   },
+   "advocate_board_on_variety_consensus": {
+    "slope": 0.0234,
+    "lo": -0.0028,
+    "hi": 0.0656,
+    "supported": false,
+    "boards": 8943,
+    "tasks": 62,
+    "tasks_with_variation": 62
+   }
+  },
+  "H1_variety_among_ten": {
+   "slope": -0.005,
+   "lo": -0.0149,
+   "hi": 0.0046,
+   "supported": false,
+   "boards": 17621,
+   "tasks": 62,
+   "tasks_with_variation": 62
+  },
+  "by_reach": {
+   "right_answer_posted": {
+    "H1": {
+     "slope": -0.0131,
+     "lo": -0.0348,
+     "hi": 0.007,
+     "supported": false,
+     "boards": 12760,
+     "tasks": 58,
+     "tasks_with_variation": 58
+    },
+    "H2": {
+     "slope": 0.0034,
+     "lo": -0.0099,
+     "hi": 0.0181,
+     "supported": false,
+     "boards": 6338,
+     "tasks": 58,
+     "tasks_with_variation": 58
+    }
+   },
+   "right_answer_not_posted": {
+    "H1": {
+     "slope": 0.0033,
+     "lo": -0.0084,
+     "hi": 0.0226,
+     "supported": false,
+     "boards": 4861,
+     "tasks": 32,
+     "tasks_with_variation": 20
+    },
+    "H2": {
+     "slope": 0.0012,
+     "lo": -0.0257,
+     "hi": 0.0253,
+     "supported": false,
+     "boards": 2605,
+     "tasks": 19,
+     "tasks_with_variation": 13
+    }
+   }
+  },
+  "levels": {
+   "Trap": {
+    "board_minus_voting": {
+     "1": {
+      "boards": 569,
+      "tasks": 13,
+      "share": 0.0632,
+      "payoff": [
+       0.0984,
+       0.0077,
+       0.2721
+      ]
+     },
+     "2": {
+      "boards": 3410,
+      "tasks": 13,
+      "share": 0.3786,
+      "payoff": [
+       0.2129,
+       0.0905,
+       0.3417
+      ]
+     },
+     "3": {
+      "boards": 3037,
+      "tasks": 13,
+      "share": 0.3372,
+      "payoff": [
+       0.1692,
+       0.0363,
+       0.3297
+      ]
+     },
+     "4": {
+      "boards": 1583,
+      "tasks": 13,
+      "share": 0.1758,
+      "payoff": [
+       0.1074,
+       -0.0141,
+       0.2758
+      ]
+     },
+     "5": {
+      "boards": 408,
+      "tasks": 12,
+      "share": 0.0453,
+      "payoff": [
+       0.0368,
+       -0.0751,
+       0.1894
+      ]
+     }
+    },
+    "advocate_minus_board": {
+     "1": {
+      "boards": 477,
+      "tasks": 13,
+      "share": 0.0954,
+      "payoff": [
+       0.0755,
+       0.0156,
+       0.1432
+      ]
+     },
+     "2": {
+      "boards": 2709,
+      "tasks": 13,
+      "share": 0.5418,
+      "payoff": [
+       0.1377,
+       0.0466,
+       0.218
+      ]
+     },
+     "3": {
+      "boards": 1814,
+      "tasks": 13,
+      "share": 0.3628,
+      "payoff": [
+       0.0617,
+       0.0083,
+       0.1261
+      ]
+     }
+    }
+   },
+   "Easy": {
+    "board_minus_voting": {
+     "1": {
+      "boards": 3160,
+      "tasks": 49,
+      "share": 0.3668,
+      "payoff": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "2": {
+      "boards": 2686,
+      "tasks": 49,
+      "share": 0.3118,
+      "payoff": [
+       0.0,
+       -0.0104,
+       0.01
+      ]
+     },
+     "3": {
+      "boards": 1822,
+      "tasks": 41,
+      "share": 0.2115,
+      "payoff": [
+       0.0071,
+       -0.0081,
+       0.0277
+      ]
+     },
+     "4": {
+      "boards": 745,
+      "tasks": 35,
+      "share": 0.0865,
+      "payoff": [
+       0.0148,
+       -0.0062,
+       0.0334
+      ]
+     },
+     "5": {
+      "boards": 201,
+      "tasks": 24,
+      "share": 0.0233,
+      "payoff": [
+       0.0498,
+       0.0055,
+       0.0882
+      ]
+     }
+    },
+    "advocate_minus_board": {
+     "1": {
+      "boards": 1683,
+      "tasks": 49,
+      "share": 0.4268,
+      "payoff": [
+       -0.0006,
+       -0.002,
+       0.0
+      ]
+     },
+     "2": {
+      "boards": 1433,
+      "tasks": 49,
+      "share": 0.3634,
+      "payoff": [
+       -0.007,
+       -0.0145,
+       0.0
+      ]
+     },
+     "3": {
+      "boards": 827,
+      "tasks": 39,
+      "share": 0.2097,
+      "payoff": [
+       0.0012,
+       -0.0111,
+       0.0144
+      ]
+     }
+    }
+   }
+  }
+ },
+ "haiku": {
+  "boards": 20736,
+  "tasks": 96,
+  "H1_board_minus_voting": {
+   "all": {
+    "slope": 0.0114,
+    "lo": 0.0028,
+    "hi": 0.0207,
+    "supported": true,
+    "boards": 17298,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   },
+   "Trap": {
+    "slope": 0.0167,
+    "lo": 0.0059,
+    "hi": 0.0307,
+    "supported": true,
+    "boards": 9119,
+    "tasks": 35,
+    "tasks_with_variation": 35
+   },
+   "Easy": {
+    "slope": 0.0021,
+    "lo": -0.0097,
+    "hi": 0.0119,
+    "supported": false,
+    "boards": 8179,
+    "tasks": 61,
+    "tasks_with_variation": 57
+   }
+  },
+  "H2_advocate_minus_board": {
+   "all": {
+    "slope": -0.0078,
+    "lo": -0.0145,
+    "hi": -0.0015,
+    "supported": false,
+    "boards": 8813,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   },
+   "Trap": {
+    "slope": -0.0101,
+    "lo": -0.0206,
+    "hi": -0.0012,
+    "supported": false,
+    "boards": 4388,
+    "tasks": 35,
+    "tasks_with_variation": 35
+   },
+   "Easy": {
+    "slope": -0.0052,
+    "lo": -0.0137,
+    "hi": 0.0029,
+    "supported": false,
+    "boards": 4425,
+    "tasks": 61,
+    "tasks_with_variation": 57
+   }
+  },
+  "sides": {
+   "voting_on_variety_all_boards": {
+    "slope": -0.0042,
+    "lo": -0.0091,
+    "hi": 0.0004,
+    "supported": false,
+    "boards": 20736,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   },
+   "board_on_variety": {
+    "slope": 0.0078,
+    "lo": -0.0014,
+    "hi": 0.0179,
+    "supported": false,
+    "boards": 17298,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   },
+   "plain_board_on_variety_consensus": {
+    "slope": 0.0126,
+    "lo": 0.0029,
+    "hi": 0.0255,
+    "supported": true,
+    "boards": 8813,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   },
+   "advocate_board_on_variety_consensus": {
+    "slope": 0.0048,
+    "lo": -0.0034,
+    "hi": 0.0148,
+    "supported": false,
+    "boards": 8813,
+    "tasks": 96,
+    "tasks_with_variation": 92
+   }
+  },
+  "H1_variety_among_ten": {
+   "slope": 0.0037,
+   "lo": -0.0018,
+   "hi": 0.0092,
+   "supported": false,
+   "boards": 17298,
+   "tasks": 96,
+   "tasks_with_variation": 92
+  },
+  "by_reach": {
+   "right_answer_posted": {
+    "H1": {
+     "slope": 0.0036,
+     "lo": -0.0072,
+     "hi": 0.0132,
+     "supported": false,
+     "boards": 9839,
+     "tasks": 75,
+     "tasks_with_variation": 71
+    },
+    "H2": {
+     "slope": -0.0122,
+     "lo": -0.0225,
+     "hi": -0.0025,
+     "supported": false,
+     "boards": 5169,
+     "tasks": 75,
+     "tasks_with_variation": 69
+    }
+   },
+   "right_answer_not_posted": {
+    "H1": {
+     "slope": 0.0048,
+     "lo": 0.001,
+     "hi": 0.0097,
+     "supported": true,
+     "boards": 7459,
+     "tasks": 45,
+     "tasks_with_variation": 37
+    },
+    "H2": {
+     "slope": -0.0029,
+     "lo": -0.0117,
+     "hi": 0.0036,
+     "supported": false,
+     "boards": 3644,
+     "tasks": 38,
+     "tasks_with_variation": 34
+    }
+   }
+  },
+  "levels": {
+   "Trap": {
+    "board_minus_voting": {
+     "1": {
+      "boards": 953,
+      "tasks": 35,
+      "share": 0.1045,
+      "payoff": [
+       0.0105,
+       0.0,
+       0.028
+      ]
+     },
+     "2": {
+      "boards": 2900,
+      "tasks": 35,
+      "share": 0.318,
+      "payoff": [
+       0.069,
+       0.029,
+       0.1131
+      ]
+     },
+     "3": {
+      "boards": 3084,
+      "tasks": 35,
+      "share": 0.3382,
+      "payoff": [
+       0.0814,
+       0.0297,
+       0.1426
+      ]
+     },
+     "4": {
+      "boards": 1668,
+      "tasks": 34,
+      "share": 0.1829,
+      "payoff": [
+       0.0665,
+       0.0155,
+       0.1372
+      ]
+     },
+     "5": {
+      "boards": 514,
+      "tasks": 28,
+      "share": 0.0564,
+      "payoff": [
+       0.0603,
+       0.0081,
+       0.1369
+      ]
+     }
+    },
+    "advocate_minus_board": {
+     "1": {
+      "boards": 672,
+      "tasks": 35,
+      "share": 0.1531,
+      "payoff": [
+       0.003,
+       -0.0146,
+       0.0255
+      ]
+     },
+     "2": {
+      "boards": 2097,
+      "tasks": 35,
+      "share": 0.4779,
+      "payoff": [
+       0.0072,
+       -0.0067,
+       0.0247
+      ]
+     },
+     "3": {
+      "boards": 1619,
+      "tasks": 35,
+      "share": 0.369,
+      "payoff": [
+       0.0043,
+       -0.0198,
+       0.0319
+      ]
+     }
+    }
+   },
+   "Easy": {
+    "board_minus_voting": {
+     "1": {
+      "boards": 3628,
+      "tasks": 61,
+      "share": 0.4436,
+      "payoff": [
+       -0.0022,
+       -0.0056,
+       0.0002
+      ]
+     },
+     "2": {
+      "boards": 2780,
+      "tasks": 57,
+      "share": 0.3399,
+      "payoff": [
+       0.0101,
+       -0.0104,
+       0.0318
+      ]
+     },
+     "3": {
+      "boards": 1299,
+      "tasks": 48,
+      "share": 0.1588,
+      "payoff": [
+       -0.0023,
+       -0.0336,
+       0.0266
+      ]
+     },
+     "4": {
+      "boards": 401,
+      "tasks": 38,
+      "share": 0.049,
+      "payoff": [
+       -0.005,
+       -0.0412,
+       0.0314
+      ]
+     },
+     "5": {
+      "boards": 71,
+      "tasks": 18,
+      "share": 0.0087,
+      "payoff": [
+       0.0141,
+       -0.0877,
+       0.1136
+      ]
+     }
+    },
+    "advocate_minus_board": {
+     "1": {
+      "boards": 2164,
+      "tasks": 61,
+      "share": 0.489,
+      "payoff": [
+       -0.0005,
+       -0.0041,
+       0.003
+      ]
+     },
+     "2": {
+      "boards": 1646,
+      "tasks": 57,
+      "share": 0.372,
+      "payoff": [
+       0.0006,
+       -0.0065,
+       0.0075
+      ]
+     },
+     "3": {
+      "boards": 615,
+      "tasks": 45,
+      "share": 0.139,
+      "payoff": [
+       -0.0146,
+       -0.0391,
+       0.007
+      ]
+     }
+    }
+   }
+  }
+ },
+ "trap_at_the_other_models_variety": {
+  "board_minus_voting": {
+   "luna_actual": [
+    0.1644,
+    0.0516,
+    0.2985
+   ],
+   "haiku_actual": [
+    0.0661,
+    0.0267,
+    0.1142
+   ],
+   "haiku_at_lunas_variety": {
+    "value": 0.0686,
+    "lo": 0.0278,
+    "hi": 0.1176,
+    "weight_covered": 1.0,
+    "levels": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "luna_at_haikus_variety": {
+    "value": 0.1569,
+    "lo": 0.0491,
+    "hi": 0.291,
+    "weight_covered": 1.0,
+    "levels": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "mean_variety": {
+    "luna": 2.761,
+    "haiku": 2.769
+   }
+  },
+  "advocate_minus_board": {
+   "luna_actual": [
+    0.1042,
+    0.0369,
+    0.1777
+   ],
+   "haiku_actual": [
+    0.0055,
+    -0.0101,
+    0.0252
+   ],
+   "haiku_at_lunas_variety": {
+    "value": 0.0057,
+    "lo": -0.0102,
+    "hi": 0.0258,
+    "weight_covered": 1.0,
+    "levels": [
+     1,
+     2,
+     3
+    ]
+   },
+   "luna_at_haikus_variety": {
+    "value": 0.1001,
+    "lo": 0.0369,
+    "hi": 0.1654,
+    "weight_covered": 1.0,
+    "levels": [
+     1,
+     2,
+     3
+    ]
+   },
+   "mean_variety": {
+    "luna": 2.267,
+    "haiku": 2.216
+   }
+  }
+ }
+}

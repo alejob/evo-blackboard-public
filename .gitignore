@@ -1,0 +1,51 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Coverage and test reports
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Type-checker and linter caches
+.hypothesis/
+.tox/
+.nox/
+
+# Local benchmark inputs and licensed datasets
+/data/
+/datasets/
+
+# Local experiment artifacts. The repository stores only deliberately curated,
+# lightweight summaries; use `git add -f` after checking size and provenance.
+runs/*
+!runs/README.md
+
+# Machine-local or generated research material
+*.orig
+docs/presentation/*.pptx
+documents/private_sources/

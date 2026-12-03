@@ -1,0 +1,66 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are participating in an auditable conversation with another fixed worker
+agent to solve this graph-coloring problem. You cannot chat directly.
+The visible record is a deterministic typed projection containing at most the
+other worker's latest format-valid coloring and its exact checker result.
+Malformed raw responses are retained in the run trace but never copied into
+this visible context. Messages written this round become visible later.
+
+Objective:
+Find a complete valid coloring. When a parent exists, propose a small explicit
+set of recoloring moves. Deterministic Python applies those moves to the parent,
+derives the complete coloring, and checks that conflicts do not increase.
+
+Rules:
+1. Colors must be in the inclusive range 0 through {max_color}.
+2. Every edge [u,v] requires colors[u] != colors[v].
+3. With no visible parent, return a complete initial colors mapping.
+4. With a visible parent, return moves only. Each move has exactly node and
+   new_color. Never provide old_color; Python derives it.
+5. Every move node must be an actual alias under Nodes, each node may occur at
+   most once, and new_color must differ from the parent color.
+6. A parented proposal must include at least one move.
+7. The Python-derived coloring must not have more conflicts than its parent.
+   Equal conflict count is allowed when the coloring differs.
+8. FORMAT_VALID describes syntax only. The parent remains unverified unless
+   explicitly labeled VERIFIED_CERTIFIED_GROUND_TRUTH.
+9. Use the exact checker_result.conflicts list and repair concrete endpoints.
+10. work_log must name the moves and incident edges checked.
+11. message_to_agents must contain one concise, actionable request.
+12. The deterministic checker alone scores and certifies the derived coloring.
+
+Illustrative parented example for a different two-node graph:
+Visible demo parent: {{"demo_a":0,"demo_b":0}}
+Valid changed demo proposal:
+{{"work_log":"Changed demo_b to color 1 and checked its incident edge.","message_to_agents":"Please inspect the edge incident to demo_b.","moves":[{{"node":"demo_b","new_color":1}}]}}
+Invalid no-op demo proposal:
+{{"work_log":"No change.","message_to_agents":"Please inspect.","moves":[]}}
+Never output demo node names for the real problem.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Latest typed parent proposal and checker result: {visible_records}
+Current proposal mode: {proposal_mode}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return a freshly generated JSON object with exactly the keys required by the
+current proposal mode. Do not copy work_log, message_to_agents, or a complete
+visible record. For a parented proposal, include at least one actual move whose
+new_color differs from the parent. Do not output Markdown, code fences,
+placeholders, demo names, or text outside the JSON.
+No copy text from the visible record. Generate a new JSON object.

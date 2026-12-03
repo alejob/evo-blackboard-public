@@ -1,0 +1,46 @@
+{
+  "board_beat_voting": false,
+  "board_tokens": 54314834,
+  "by_benchmark": {
+    "arc1": {
+      "ci95": [
+        -0.19599999999999998,
+        0.02
+      ],
+      "difference": -0.08800000000000001,
+      "families": 25
+    },
+    "arc2": {
+      "ci95": [
+        -0.02,
+        0.12
+      ],
+      "difference": 0.039999999999999994,
+      "families": 10
+    }
+  },
+  "call_failure_rate": 0.0,
+  "call_matched": {
+    "ci95": [
+      -0.09714285714285714,
+      0.06857142857142857
+    ],
+    "difference": -0.014285714285714285,
+    "families": 35
+  },
+  "condition": "gemma_fresh_a39_tokens_v1",
+  "physical_calls": 10730,
+  "physical_tokens": 151139922,
+  "pools": 370,
+  "primary": {
+    "ci95": [
+      -0.13428571428571429,
+      0.03142857142857143
+    ],
+    "difference": -0.05142857142857143,
+    "families": 35
+  },
+  "task_instances": 37,
+  "token_coverage": 1.0,
+  "voting_tokens": 56931257
+}

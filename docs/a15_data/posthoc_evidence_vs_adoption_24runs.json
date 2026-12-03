@@ -1,0 +1,255 @@
+{
+ "note": "POST HOC test (2026-09-29, specified before computing; not registered before any run). Question: does the evidence",
+ "runs": [
+  {
+   "size": 10,
+   "seed": 105001,
+   "E_early": 0.0639,
+   "early_gens_with_both": 3,
+   "E_all": 0.0614,
+   "L": 0.896
+  },
+  {
+   "size": 10,
+   "seed": 105002,
+   "E_early": 0.075,
+   "early_gens_with_both": 3,
+   "E_all": 0.0144,
+   "L": 0.958
+  },
+  {
+   "size": 10,
+   "seed": 105003,
+   "E_early": 0.0463,
+   "early_gens_with_both": 3,
+   "E_all": -0.0288,
+   "L": 0.188
+  },
+  {
+   "size": 10,
+   "seed": 105004,
+   "E_early": 0.0555,
+   "early_gens_with_both": 3,
+   "E_all": 0.0315,
+   "L": 0.292
+  },
+  {
+   "size": 10,
+   "seed": 105005,
+   "E_early": -0.007,
+   "early_gens_with_both": 2,
+   "E_all": 0.0208,
+   "L": 0.646
+  },
+  {
+   "size": 10,
+   "seed": 105006,
+   "E_early": -0.0463,
+   "early_gens_with_both": 3,
+   "E_all": 0.0575,
+   "L": 0.125
+  },
+  {
+   "size": 10,
+   "seed": 105007,
+   "E_early": -0.0331,
+   "early_gens_with_both": 3,
+   "E_all": -0.003,
+   "L": 0.458
+  },
+  {
+   "size": 10,
+   "seed": 105008,
+   "E_early": -0.0667,
+   "early_gens_with_both": 2,
+   "E_all": 0.0517,
+   "L": 0.729
+  },
+  {
+   "size": 25,
+   "seed": 105001,
+   "E_early": 0.0069,
+   "early_gens_with_both": 3,
+   "E_all": 0.0098,
+   "L": 0.146
+  },
+  {
+   "size": 25,
+   "seed": 105002,
+   "E_early": -0.0628,
+   "early_gens_with_both": 3,
+   "E_all": -0.0731,
+   "L": 0.146
+  },
+  {
+   "size": 25,
+   "seed": 105003,
+   "E_early": -0.125,
+   "early_gens_with_both": 3,
+   "E_all": -0.1332,
+   "L": 0.083
+  },
+  {
+   "size": 25,
+   "seed": 105004,
+   "E_early": 0.0833,
+   "early_gens_with_both": 3,
+   "E_all": 0.0667,
+   "L": 0.104
+  },
+  {
+   "size": 25,
+   "seed": 105005,
+   "E_early": 0.0139,
+   "early_gens_with_both": 2,
+   "E_all": -0.0648,
+   "L": 0.188
+  },
+  {
+   "size": 25,
+   "seed": 105006,
+   "E_early": -0.0486,
+   "early_gens_with_both": 3,
+   "E_all": -0.0327,
+   "L": 0.042
+  },
+  {
+   "size": 25,
+   "seed": 105007,
+   "E_early": -0.0509,
+   "early_gens_with_both": 3,
+   "E_all": 0.0193,
+   "L": 0.167
+  },
+  {
+   "size": 25,
+   "seed": 105008,
+   "E_early": -0.0583,
+   "early_gens_with_both": 2,
+   "E_all": -0.0113,
+   "L": 0.354
+  },
+  {
+   "size": 50,
+   "seed": 105001,
+   "E_early": 0.0333,
+   "early_gens_with_both": 3,
+   "E_all": 0.0879,
+   "L": 0.875
+  },
+  {
+   "size": 50,
+   "seed": 105002,
+   "E_early": -0.125,
+   "early_gens_with_both": 2,
+   "E_all": -0.0389,
+   "L": 0.188
+  },
+  {
+   "size": 50,
+   "seed": 105003,
+   "E_early": 0.0718,
+   "early_gens_with_both": 3,
+   "E_all": 0.0373,
+   "L": 0.208
+  },
+  {
+   "size": 50,
+   "seed": 105004,
+   "E_early": 0.0694,
+   "early_gens_with_both": 3,
+   "E_all": -0.0301,
+   "L": 0.042
+  },
+  {
+   "size": 50,
+   "seed": 105005,
+   "E_early": 0.0069,
+   "early_gens_with_both": 2,
+   "E_all": 0.0243,
+   "L": 0.188
+  },
+  {
+   "size": 50,
+   "seed": 105006,
+   "E_early": 0.009,
+   "early_gens_with_both": 3,
+   "E_all": 0.0108,
+   "L": 0.271
+  },
+  {
+   "size": 50,
+   "seed": 105007,
+   "E_early": -0.0,
+   "early_gens_with_both": 3,
+   "E_all": -0.0211,
+   "L": 0.167
+  },
+  {
+   "size": 50,
+   "seed": 105008,
+   "E_early": -0.0292,
+   "early_gens_with_both": 2,
+   "E_all": 0.0105,
+   "L": 0.583
+  }
+ ],
+ "tests": {
+  "E_early": {
+   "n": 24,
+   "pooled": {
+    "rho": 0.179,
+    "p": 0.4023
+   },
+   "size_stratified": {
+    "rho": 0.179,
+    "p": 0.4502
+   },
+   "within_size": {
+    "10": {
+     "rho": 0.452,
+     "p": 0.2704,
+     "n": 8
+    },
+    "25": {
+     "rho": 0.048,
+     "p": 0.9157,
+     "n": 8
+    },
+    "50": {
+     "rho": 0.012,
+     "p": 0.9883,
+     "n": 8
+    }
+   }
+  },
+  "E_all": {
+   "n": 24,
+   "pooled": {
+    "rho": 0.456,
+    "p": 0.0266
+   },
+   "size_stratified": {
+    "rho": 0.456,
+    "p": 0.109
+   },
+   "within_size": {
+    "10": {
+     "rho": 0.143,
+     "p": 0.7532,
+     "n": 8
+    },
+    "25": {
+     "rho": 0.168,
+     "p": 0.7031,
+     "n": 8
+    },
+    "50": {
+     "rho": 0.659,
+     "p": 0.0822,
+     "n": 8
+    }
+   }
+  }
+ }
+}

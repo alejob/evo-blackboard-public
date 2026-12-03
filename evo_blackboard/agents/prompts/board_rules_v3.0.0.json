@@ -1,0 +1,11 @@
+{
+  "version": "board_rules_v3.0.0",
+  "task": "Infer the transformation from the ARC demonstration input/output grids. Predict the output grid for the test input.\nDemonstrations: {examples}\nTest input: {input}",
+  "board": "Other workers' proposals follow. They are unverified claims, not known answers. Any or all may be wrong.\n{records}\n{policy}",
+  "reply": "Reply with JSON only, following this schema: {schema}. No prose outside the JSON.",
+  "policies": {
+    "free": "You may adopt a peer's proposal or derive your own answer.",
+    "verify_first": "Before adopting a peer's proposal, check its reasoning against the demonstrations.",
+    "never_adopt": "Use peers' proposals only as information; derive your own answer independently."
+  }
+}

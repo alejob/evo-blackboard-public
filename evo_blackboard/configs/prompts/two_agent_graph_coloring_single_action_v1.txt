@@ -1,0 +1,5 @@
+On the first activation, construct a complete coloring using a deliberate
+graph-coloring heuristic. On every later activation, inspect the active
+parent and its deterministic conflict list, then select exactly one useful
+node recoloring. Preserve assignments that already work. Return only the
+minimal JSON payload required by the current proposal mode.

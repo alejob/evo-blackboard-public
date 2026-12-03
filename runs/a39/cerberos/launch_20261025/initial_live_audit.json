@@ -1,0 +1,61 @@
+{
+  "artifact_root": "/home/tperezacle/a39_gemma_confirmation_20261025_v1",
+  "gpu_metrics": [
+    {
+      "port": 18513,
+      "uuid": "GPU-1cb8d4f9-cc0a-93b6-e81f-c40c8e422def",
+      "vllm:generation_tokens_total": 17228.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    },
+    {
+      "port": 18515,
+      "uuid": "GPU-dee0b096-9800-8746-23ff-a35d87f51f3e",
+      "vllm:generation_tokens_total": 17378.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    },
+    {
+      "port": 18516,
+      "uuid": "GPU-111ed888-86b2-a405-7188-2b07ab139466",
+      "vllm:generation_tokens_total": 17048.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    },
+    {
+      "port": 18511,
+      "uuid": "GPU-0e020cc2-0349-03c6-a8a0-c5adc618d119",
+      "vllm:generation_tokens_total": 16996.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    },
+    {
+      "port": 18517,
+      "uuid": "GPU-c5fa1451-329b-d326-e70b-1626265b3e80",
+      "vllm:generation_tokens_total": 17244.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    },
+    {
+      "port": 18512,
+      "uuid": "GPU-1c09d521-7a5a-1730-bb9a-b4b49ce8e127",
+      "vllm:generation_tokens_total": 17343.0,
+      "vllm:num_requests_running": 16.0,
+      "vllm:num_requests_waiting": 0.0
+    }
+  ],
+  "job_id": "4227",
+  "max_inflight_per_gpu": 16,
+  "observed_unix": 1792970202.1628485,
+  "ready_replicas": 6,
+  "requests_persisted": 96,
+  "responses_persisted": 0,
+  "scheduler": {
+    "Deadline": "2026-10-26T07:00:00",
+    "EndTime": "2026-10-26T06:58:20",
+    "JobState": "RUNNING",
+    "TimeLimit": "10:44:00"
+  },
+  "settings_audited": true,
+  "source_host": "cerberos"
+}

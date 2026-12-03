@@ -1,0 +1,48 @@
+{
+  "artifact_root": "/home/tperezacle/gpqa_gemma31b_solo_20261026_v1",
+  "controller_pid": 2803265,
+  "gpus": [
+    {
+      "endpoint": "http://127.0.0.1:18517/v1/chat/completions",
+      "port": 18517,
+      "uuid": "GPU-c5fa1451-329b-d326-e70b-1626265b3e80"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18514/v1/chat/completions",
+      "port": 18514,
+      "uuid": "GPU-2aff4139-b225-1c75-9207-4d83ac31a059"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18515/v1/chat/completions",
+      "port": 18515,
+      "uuid": "GPU-dee0b096-9800-8746-23ff-a35d87f51f3e"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18511/v1/chat/completions",
+      "port": 18511,
+      "uuid": "GPU-0e020cc2-0349-03c6-a8a0-c5adc618d119"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18516/v1/chat/completions",
+      "port": 18516,
+      "uuid": "GPU-111ed888-86b2-a405-7188-2b07ab139466"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18512/v1/chat/completions",
+      "port": 18512,
+      "uuid": "GPU-1c09d521-7a5a-1730-bb9a-b4b49ce8e127"
+    }
+  ],
+  "job_id": "4468",
+  "max_inflight": 96,
+  "observed_unix": 1793043622.6726356,
+  "planned_calls": 1584,
+  "ready_replicas": 6,
+  "saved_calls": 40,
+  "server_pids": [
+    2803398
+  ],
+  "source_host": "cerberos",
+  "stage": "screening",
+  "transport_timeout_seconds": null
+}

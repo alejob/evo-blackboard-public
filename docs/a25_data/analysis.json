@@ -1,0 +1,136 @@
+{
+ "note": "A25 analysis (registration: docs/exploratory_a25_trap_task_payoff_2026-10-04.md; fake-tested before any live call).",
+ "trap": {
+  "boards": 325,
+  "tasks": 13,
+  "plain": [
+   0.3169,
+   0.1538,
+   0.4831
+  ],
+  "advocate": [
+   0.4123,
+   0.2062,
+   0.6215
+  ],
+  "advocate_minus_plain": [
+   0.0954,
+   0.0246,
+   0.1754
+  ],
+  "share_wrong_leader": 0.852,
+  "arc1": {
+   "boards": 175,
+   "tasks": 7,
+   "plain": [
+    0.4286,
+    0.2057,
+    0.6343
+   ],
+   "advocate": [
+    0.5486,
+    0.2857,
+    0.8
+   ],
+   "advocate_minus_plain": [
+    0.12,
+    0.0057,
+    0.2514
+   ],
+   "share_wrong_leader": 0.829
+  },
+  "arc2": {
+   "boards": 150,
+   "tasks": 6,
+   "plain": [
+    0.1867,
+    0.0,
+    0.3867
+   ],
+   "advocate": [
+    0.2533,
+    0.0,
+    0.5333
+   ],
+   "advocate_minus_plain": [
+    0.0667,
+    0.0,
+    0.1467
+   ],
+   "share_wrong_leader": 0.88
+  },
+  "mean_p_consensus": 0.709,
+  "edge_per_random_board_points": 6.76
+ },
+ "reliable": {
+  "boards": 336,
+  "tasks": 42,
+  "plain": [
+   0.9911,
+   0.9762,
+   1.0
+  ],
+  "advocate": [
+   0.9881,
+   0.9673,
+   1.0
+  ],
+  "advocate_minus_plain": [
+   -0.003,
+   -0.0089,
+   0.0
+  ],
+  "share_wrong_leader": 0.009,
+  "arc1": {
+   "boards": 296,
+   "tasks": 37,
+   "plain": [
+    0.9899,
+    0.973,
+    1.0
+   ],
+   "advocate": [
+    0.9865,
+    0.9628,
+    1.0
+   ],
+   "advocate_minus_plain": [
+    -0.0034,
+    -0.0101,
+    0.0
+   ],
+   "share_wrong_leader": 0.01
+  },
+  "arc2": {
+   "boards": 40,
+   "tasks": 5,
+   "plain": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "advocate": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "advocate_minus_plain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "share_wrong_leader": 0.0
+  },
+  "mean_p_consensus": 0.876,
+  "edge_per_random_board_points": -0.26
+ },
+ "go_rule": {
+  "rule": "trap edge per consensus board >= +5 points with its 95% interval above 0",
+  "trap_edge": [
+   0.0954,
+   0.0246,
+   0.1754
+  ],
+  "go": true
+ }
+}

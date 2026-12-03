@@ -1,0 +1,34 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "provider": {
+  "order": [
+   "anthropic"
+  ],
+  "allow_fallbacks": false
+ },
+ "effort": "medium",
+ "max_tokens": 32768,
+ "calls": 160,
+ "failed_after_retry": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "cost_usd_incl_length_outs": 0.58,
+ "temperature": 1.0,
+ "top_p": 1.0,
+ "rate_limit_events": 0,
+ "extra_body_json": "{\"top_p\":null,\"seed\":null}",
+ "arc1": {
+  "tasks": 40,
+  "mean_solo": 0.519,
+  "never": 11,
+  "always": 13,
+  "in_between": 16
+ },
+ "arc2": {
+  "tasks": 0,
+  "mean_solo": null,
+  "never": 0,
+  "always": 0,
+  "in_between": 0
+ }
+}

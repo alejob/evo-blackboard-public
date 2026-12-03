@@ -1,0 +1,98 @@
+{
+ "luna_on_haiku|Trap": {
+  "tasks": 35,
+  "boards": 9119,
+  "board_premium_predicted": 0.1061,
+  "board_premium_measured": 0.0661,
+  "board_error": 0.04,
+  "advocate_gain_predicted": 0.0428,
+  "advocate_gain_measured": 0.0055,
+  "per_task_spearman_board": 0.411,
+  "per_task_mae_board": 0.1001,
+  "tasks_in_per_task": 35
+ },
+ "luna_on_haiku|Easy": {
+  "tasks": 61,
+  "boards": 8179,
+  "board_premium_predicted": 0.0117,
+  "board_premium_measured": 0.002,
+  "board_error": 0.0097,
+  "advocate_gain_predicted": -0.0019,
+  "advocate_gain_measured": -0.002,
+  "per_task_spearman_board": 0.335,
+  "per_task_mae_board": 0.0202,
+  "tasks_in_per_task": 61
+ },
+ "haiku_on_luna|Trap": {
+  "tasks": 13,
+  "boards": 9007,
+  "board_premium_predicted": 0.1487,
+  "board_premium_measured": 0.1644,
+  "board_error": -0.0157,
+  "advocate_gain_predicted": 0.0049,
+  "advocate_gain_measured": 0.1042,
+  "per_task_spearman_board": 0.745,
+  "per_task_mae_board": 0.1105,
+  "tasks_in_per_task": 13
+ },
+ "haiku_on_luna|Easy": {
+  "tasks": 49,
+  "boards": 8614,
+  "board_premium_predicted": -0.007,
+  "board_premium_measured": 0.0039,
+  "board_error": -0.011,
+  "advocate_gain_predicted": -0.0013,
+  "advocate_gain_measured": -0.0025,
+  "per_task_spearman_board": 0.335,
+  "per_task_mae_board": 0.0192,
+  "tasks_in_per_task": 49
+ },
+ "luna_on_luna|Trap": {
+  "tasks": 13,
+  "boards": 9007,
+  "board_premium_predicted": 0.1639,
+  "board_premium_measured": 0.1644,
+  "board_error": -0.0005,
+  "advocate_gain_predicted": 0.0805,
+  "advocate_gain_measured": 0.1042,
+  "per_task_spearman_board": 0.522,
+  "per_task_mae_board": 0.1366,
+  "tasks_in_per_task": 13
+ },
+ "luna_on_luna|Easy": {
+  "tasks": 49,
+  "boards": 8614,
+  "board_premium_predicted": 0.0035,
+  "board_premium_measured": 0.0039,
+  "board_error": -0.0004,
+  "advocate_gain_predicted": -0.0021,
+  "advocate_gain_measured": -0.0025,
+  "per_task_spearman_board": 0.336,
+  "per_task_mae_board": 0.0125,
+  "tasks_in_per_task": 49
+ },
+ "haiku_on_haiku|Trap": {
+  "tasks": 35,
+  "boards": 9119,
+  "board_premium_predicted": 0.0654,
+  "board_premium_measured": 0.0661,
+  "board_error": -0.0008,
+  "advocate_gain_predicted": 0.004,
+  "advocate_gain_measured": 0.0055,
+  "per_task_spearman_board": 0.714,
+  "per_task_mae_board": 0.0525,
+  "tasks_in_per_task": 35
+ },
+ "haiku_on_haiku|Easy": {
+  "tasks": 61,
+  "boards": 8179,
+  "board_premium_predicted": 0.0012,
+  "board_premium_measured": 0.002,
+  "board_error": -0.0007,
+  "advocate_gain_predicted": -0.0018,
+  "advocate_gain_measured": -0.002,
+  "per_task_spearman_board": 0.335,
+  "per_task_mae_board": 0.025,
+  "tasks_in_per_task": 61
+ }
+}

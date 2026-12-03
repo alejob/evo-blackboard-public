@@ -1,0 +1,15 @@
+{
+ "arc1": [
+  "103eff5b_00",
+  "cd3c21df_00"
+ ],
+ "cell": {
+  "103eff5b_00": "hill12",
+  "cd3c21df_00": "spread16"
+ },
+ "luna6_solo": {
+  "103eff5b_00": 0.2667,
+  "cd3c21df_00": 1.0
+ },
+ "note": "A29 smoke only: the first and last of A16's 40 screen tasks; smoke answers are not part of the screen"
+}

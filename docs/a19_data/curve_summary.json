@@ -1,0 +1,47 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "curve",
+ "pools": 474,
+ "tasks": 158,
+ "cells": [
+  "S1",
+  "G1"
+ ],
+ "seed": 119002,
+ "calls": 5214,
+ "calls_by_role": {
+  "S1/coder": 948,
+  "S1/decider": 1422,
+  "G1/generalist_code": 1422,
+  "G1/generalist_decide": 1422
+ },
+ "coder_unreadable": 10,
+ "coder_incomplete": 210,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "programs": 11850,
+ "box_status": {
+  "ok": 11495,
+  "rejected": 15,
+  "timeout": 10
+ },
+ "verdicts": {
+  "G1": {
+   "COULD NOT VERIFY": 4079,
+   "FAILS": 1357,
+   "FITS": 1674
+  },
+  "S1": {
+   "COULD NOT VERIFY": 2688,
+   "FAILS": 895,
+   "FITS": 1157
+  }
+ },
+ "box_seconds": 1581.5,
+ "box_peak_mb_max": 15.0,
+ "box_timeout_s": 6.0,
+ "box_parallel": 8,
+ "cost_usd_incl_length_outs": 17.39,
+ "elapsed_minutes": 36.5
+}

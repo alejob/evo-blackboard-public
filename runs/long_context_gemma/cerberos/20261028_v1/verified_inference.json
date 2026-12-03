@@ -1,0 +1,27 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "observed_unix": 1793167701.2809136,
+  "stage": "long_context",
+  "planned_calls": 1184,
+  "requests": 123,
+  "responses": 11,
+  "scored_calls": 11,
+  "failed_calls": 0,
+  "length_outs": 0,
+  "per_arm": {
+    "a41": {
+      "requested": 63,
+      "saved_responses": 9
+    },
+    "a42_one_context": {
+      "requested": 60,
+      "saved_responses": 2
+    }
+  },
+  "verified_healthy_gpus": 7,
+  "master_job": "4606",
+  "night_helper_job": "4605",
+  "night_helper_end": "2026-10-28T06:58:29-03:00",
+  "reduce_by": "2026-10-28T07:00:00-03:00"
+}

@@ -1,0 +1,26 @@
+{
+ "test": "one_context",
+ "model_set": "haiku",
+ "model": "anthropic/claude-haiku-5.5",
+ "mode": "live",
+ "seed": 142001,
+ "boards": 468,
+ "tasks": 39,
+ "calls": 468,
+ "calls_by_role": {
+  "one_context": 468
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_completion_by_role": {
+  "one_context": 12930
+ },
+ "cost_usd_incl_length_outs": 1.7357,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a42/one_context_haiku/batch_ledger.jsonl\", \"cache\": \"runs/a42/one_context_haiku/cache\", \"sync_below\": 50}",
+ "elapsed_minutes": 13.1
+}

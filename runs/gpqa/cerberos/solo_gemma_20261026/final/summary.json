@@ -1,0 +1,81 @@
+{
+  "all": {
+    "in_between": 23,
+    "no_answer": 0,
+    "plurality_accuracy": 0.859,
+    "questions": 198,
+    "reliable": 156,
+    "solo_rate": 0.85,
+    "some_but_not_all_correct": 46,
+    "trap": 19
+  },
+  "artifact_root": "/home/tperezacle/gpqa_gemma31b_solo_20261026_v1",
+  "attempts": 8,
+  "by_domain": {
+    "Biology": {
+      "in_between": 1,
+      "no_answer": 0,
+      "plurality_accuracy": 0.737,
+      "questions": 19,
+      "reliable": 14,
+      "solo_rate": 0.743,
+      "some_but_not_all_correct": 1,
+      "trap": 4
+    },
+    "Chemistry": {
+      "in_between": 20,
+      "no_answer": 0,
+      "plurality_accuracy": 0.796,
+      "questions": 93,
+      "reliable": 62,
+      "solo_rate": 0.781,
+      "some_but_not_all_correct": 38,
+      "trap": 11
+    },
+    "Physics": {
+      "in_between": 2,
+      "no_answer": 0,
+      "plurality_accuracy": 0.953,
+      "questions": 86,
+      "reliable": 80,
+      "solo_rate": 0.949,
+      "some_but_not_all_correct": 7,
+      "trap": 4
+    }
+  },
+  "calls": 1584,
+  "completion_tokens": 7407317,
+  "data_sha256": "41d1213cd7a4998605a26c2798500652572007161b3a92817ba46b35befcd305",
+  "dataset_provenance": {
+    "bytes": 1373492,
+    "filename": "gpqa_diamond.csv",
+    "git_blob_sha1": "7589e3e467d69a1dceb126a60c4108d6d4f1d166",
+    "questions": 198,
+    "repo": "Idavidrein/gpqa",
+    "retrieval": "user manually downloaded through authorized browser session",
+    "revision": "83022cefff930aea54f654c0b282e74b9eeda5c6",
+    "sha256": "41d1213cd7a4998605a26c2798500652572007161b3a92817ba46b35befcd305"
+  },
+  "enable_thinking": true,
+  "failed_after_retry": 0,
+  "if_the_model_guessed": {
+    "in_between": 0.988,
+    "reliable": 0.0,
+    "solo_rate": 0.25,
+    "some_but_not_all_correct": 0.901,
+    "trap": 0.012
+  },
+  "length_outs": 0,
+  "max_tokens": 32768,
+  "mean_completion_tokens": 4676,
+  "mode": "live",
+  "model": "google/gemma-4-31b-it",
+  "prompt_tokens": 430736,
+  "retried": 0,
+  "room_by_A37_rule": false,
+  "seed": 131001,
+  "source_host": "cerberos",
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "unreadable_answers": 0
+}

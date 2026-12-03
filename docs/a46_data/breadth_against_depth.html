@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breadth Against Depth</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a referee's brief. Question, then thesis and challenge face to face, then the evidence ladder,
+   then the compute frontier, then the decisive test, then a claims ledger. Two semantic hues run through
+   everything: breadth (separate agents) and depth (one agent, one context). */
+:root{
+  --paper:#F2F4F1; --sheet:#FBFCFA; --ink:#18233A; --muted:#5A6476; --rule:#D3D9D3;
+  --breadth:#2B63C9; --breadth-wash:#E3EBF8; --depth:#B8741F; --depth-wash:#F6EBDC;
+  --even:#6B7385; --even-wash:#E8EAEE;
+  --display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --data:"JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0F141D; --sheet:#151C28; --ink:#E5E9F0; --muted:#9AA4B5; --rule:#2A3342;
+  --breadth:#7DA6F5; --breadth-wash:#1A2840; --depth:#E2A55B; --depth-wash:#2E2416;
+  --even:#A3ABBA; --even-wash:#222A37; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0F141D; --sheet:#151C28; --ink:#E5E9F0; --muted:#9AA4B5; --rule:#2A3342;
+  --breadth:#7DA6F5; --breadth-wash:#1A2840; --depth:#E2A55B; --depth-wash:#2E2416;
+  --even:#A3ABBA; --even-wash:#222A37; color-scheme:dark }
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
+.wrap{max-width:980px;margin:0 auto}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-0.01em}
+h1{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.05;font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem);font-weight:600;line-height:1.2}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0}
+.eyebrow{font-family:var(--data);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--data);font-variant-numeric:tabular-nums}
+section{display:grid;gap:18px;padding-block:44px;border-top:1px solid var(--rule)}
+header.top{display:grid;gap:18px;padding-block:52px 40px}
+.lede{font-size:1.18rem;max-width:62ch}
+.b{color:var(--breadth)} .d{color:var(--depth)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;font-family:var(--data);font-size:.8rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:12px;height:12px;border-radius:50%;display:inline-block}
+.face{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:22px 22px 20px;display:grid;gap:10px;min-width:0}
+.card.thesis{border-top:4px solid var(--breadth);border-radius:0 0 10px 10px}
+.card.challenge{border-top:4px solid var(--depth);border-radius:0 0 10px 10px}
+.card blockquote{margin:0;font-size:1.12rem;font-style:italic}
+.who{font-family:var(--data);font-size:.76rem;color:var(--muted);letter-spacing:.04em}
+.defn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.defn div{min-width:0}
+.ladder{display:grid;gap:0;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.rung{display:grid;grid-template-columns:5.2rem minmax(0,1fr) minmax(0,15rem);gap:16px;padding:16px 18px;border-top:1px solid var(--rule);align-items:start}
+.rung:first-child{border-top:0}
+.rung .id{font-family:var(--data);font-weight:600;font-size:.9rem;padding-top:2px}
+.rung .q{display:grid;gap:4px;min-width:0}
+.rung .q p{color:var(--muted);font-size:.95rem}
+.rung .out{display:grid;gap:6px;justify-items:start;min-width:0}
+.rung .out .num{font-family:var(--data);font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip{font-family:var(--data);font-size:.72rem;letter-spacing:.04em;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.g{background:var(--breadth-wash);color:var(--breadth)}
+.chip.s{background:var(--depth-wash);color:var(--depth)}
+.chip.n{background:var(--even-wash);color:var(--even)}
+.rung.today{background:color-mix(in srgb, var(--breadth-wash) 45%, transparent)}
+@media (max-width:640px){ .rung{grid-template-columns:minmax(0,1fr)} }
+.figure{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:18px;display:grid;gap:12px}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px}
+.panel{min-width:0;overflow-x:auto}
+.panel h3{font-size:.95rem;margin-bottom:4px}
+.cap{font-size:.92rem;color:var(--muted);max-width:75ch}
+svg text{font-family:var(--data)}
+.tablewrap{overflow-x:auto;background:var(--sheet);border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:560px}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--rule);vertical-align:top}
+thead th{border-top:0;font-family:var(--data);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:400}
+td.n{font-family:var(--data);font-variant-numeric:tabular-nums;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.step{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:16px;display:grid;gap:6px;min-width:0}
+.step .k{font-family:var(--data);font-size:.74rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.readings{display:grid;gap:10px}
+.reading{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
+.ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.col{display:grid;gap:10px;align-content:start;min-width:0}
+.col h3{display:flex;align-items:center;gap:8px}
+.col ul{margin:0;padding-left:1.1em;display:grid;gap:8px}
+.col li{font-size:.97rem}
+.qs ol{margin:0;padding-left:1.3em;display:grid;gap:10px;max-width:72ch}
+.result{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--breadth);border-radius:0 10px 10px 0;padding:22px;display:grid;gap:12px}
+.result.pending{border-left-color:var(--even)}
+.result.concede{border-left-color:var(--depth)}
+.verdict{display:grid;gap:8px;background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--depth);border-radius:0 10px 10px 0;padding:16px 18px;max-width:72ch}
+.verdict .k{font-family:var(--data);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--depth)}
+.status{font-family:var(--data);font-size:.78rem;color:var(--depth);border-top:1px dashed var(--rule);padding-top:10px}
+.forest svg{min-width:540px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.fact{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:18px;display:grid;gap:8px;align-content:start;min-width:0}
+.fact .k{font-family:var(--data);font-size:.74rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.fact .n{font-family:var(--data);font-size:.86rem;font-variant-numeric:tabular-nums}
+.fact p{font-size:.96rem}
+.caveats{background:var(--even-wash);border-radius:10px;padding:18px 20px;display:grid;gap:8px}
+.caveats ul{margin:0;padding-left:1.1em;display:grid;gap:6px;font-size:.95rem}
+td.win{color:var(--depth);font-weight:600}
+.big{font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);font-weight:600;line-height:1.25;text-wrap:balance}
+footer{padding-top:28px;border-top:1px solid var(--rule);color:var(--muted);font-size:.86rem;display:grid;gap:6px}
+a{color:var(--breadth)}
+:focus-visible{outline:2px solid var(--breadth);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="top">
+  <div class="eyebrow">evo-blackboard · Santiago working session · 29 October 2026 · draft for the team, please do not circulate</div>
+  <h1>Can a group reach what one agent thinking longer cannot?</h1>
+  <p class="lede">Alejandro's challenge is that a board of model calls is only an efficient way for one agent to think. This page sets out our thesis, his challenge, the tests run against it, and A46, the test built today against its strongest form: one agent offered the group's entire budget.</p>
+  <div class="legend" aria-label="Colour key">
+    <span><i class="sw" style="background:var(--breadth)"></i>Breadth: separate agents, separate contexts</span>
+    <span><i class="sw" style="background:var(--depth)"></i>Depth: one agent, one context</span>
+  </div>
+  <div class="verdict">
+    <div class="k">A46 answer · <a href="#result">details below</a></div>
+    <p><strong>Not distinguished on either model.</strong> One judge that keeps reconsidering in a single conversation comes within a few points of five deep judges (ahead of them on planted boards, within the noise) while writing half (Luna) to a third (Haiku) of their tokens. By the reading fixed before the runs, we stop claiming that the group beats depth.</p>
+    <p><strong>But averages are not everything.</strong> A post hoc look at how success is spread across tasks is mixed: on Luna the group is clearly steadier than the continuing judge, on Haiku the two are not distinguished. <a href="#spread">See below.</a></p>
+  </div>
+</header>
+
+<section aria-labelledby="s-claims">
+  <div class="eyebrow">The disagreement</div>
+  <h2 id="s-claims">Thesis and challenge</h2>
+  <div class="face">
+    <div class="card thesis">
+      <div class="who b">OUR THESIS</div>
+      <blockquote>The board's gain comes from combining the judgments of separate agents, and no single agent reproduces it with the same compute.</blockquote>
+      <p>This sits under the paper's main result: groups that start as pure voters evolve a division of labour (proposers and judges, later a devil's advocate) where it pays and keep voting where it does not, at 10, 25 and 50 agents and on two models.</p>
+      <p class="status">After A46: the claim that no single agent reproduces the gain is not supported.</p>
+    </div>
+    <div class="card challenge">
+      <div class="who d">ALEJANDRO'S CHALLENGE</div>
+      <blockquote>A group of calls to one model is only a series of calls. What we call collective intelligence is indistinguishable from one agent reasoning more efficiently.</blockquote>
+      <p>In its strongest form: give one agent the group's compute, let it think in sequence in one context, and it will do as well as the group.</p>
+      <p class="status">After A46: survives on these boards. The single agent was not distinguished from the group, without even spending the group's budget.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="s-agent">
+  <div class="eyebrow">Before the evidence</div>
+  <h2 id="s-agent">What counts as an agent</h2>
+  <p class="prose">We individuate agents by <strong>information state</strong>, not by calls. An agent is a separate context: it reasons privately and reaches the others only through what is posted on the board. A sequence of calls inside one context is one agent thinking longer.</p>
+  <div class="defn">
+    <div class="card"><h3 class="d">Depth</h3><p>One context. The agent sees its own earlier reasoning and builds on it. Thinking longer raises its competence.</p></div>
+    <div class="card"><h3 class="b">Breadth</h3><p>Separate contexts. Errors are independent, so a vote can recover an answer no single member reliably gives. Only separate agents supply this.</p></div>
+    <div class="card"><h3>Why the line is not arbitrary</h3><p>The two behave differently in our data. Five judgments written in one context are near-copies, about one distinct answer per board. Five separate deep judges give about two. Eight rounds of one conversation give 1.2.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="s-ladder">
+  <div class="eyebrow">Tests A40 to A44, today's look, and A46 · same boards, Luna and Haiku</div>
+  <h2 id="s-ladder">The evidence so far</h2>
+  <p class="prose">Each test pits a form of depth against a form of breadth on the same ARC boards: five proposals posted, judges decide. Numbers are percentage points with 95% intervals that resample whole tasks.</p>
+  <div class="ladder">
+    <div class="rung">
+      <div class="id">A40</div>
+      <div class="q"><h3>Reviewers in sequence</h3><p>A chain of five reviewers, each seeing the one before, against five judges voting. Same number of calls.</p></div>
+      <div class="out"><span class="chip n">Not distinguished</span><span class="num">Luna +4.5 [0.0, +9.1] · Haiku −2.6 [−7.5, +2.6]</span></div>
+    </div>
+    <div class="rung">
+      <div class="id">A41</div>
+      <div class="q"><h3>One judge told to think hard</h3><p>One judge at the highest setting against five medium judges. The model would think only about twice as long, not five times.</p></div>
+      <div class="out"><span class="chip s">One agent ahead</span><span class="num">Board minus long judge: Luna −11.4 [−17.0, −5.9] · Haiku −7.7 [−13.5, −1.9], at a third of the cost</span></div>
+    </div>
+    <div class="rung">
+      <div class="id">A42</div>
+      <div class="q"><h3>Five judgments in one context</h3><p>One call writes five assessments, which then vote. Each is as accurate as a separate judge, but they are near-copies.</p></div>
+      <div class="out"><span class="chip g">Group ahead on Luna</span><span class="num">Luna +8.9 [+4.1, +13.6] · planted +13.5 [+5.2, +21.9] · Haiku +4.3 [−0.6, +9.4]</span></div>
+    </div>
+    <div class="rung">
+      <div class="id">A43</div>
+      <div class="q"><h3>Five deep judges against one deep judge</h3><p>Every judge at the long judge's depth. Accuracy rises with each judge added. But the group writes about five times the tokens.</p></div>
+      <div class="out"><span class="chip g">Group ahead</span><span class="num">Luna +9.4 [+6.6, +12.2] · planted +9.4 [+2.6, +16.2] · Haiku +12.4 [+7.9, +16.9]</span></div>
+    </div>
+    <div class="rung">
+      <div class="id">A44</div>
+      <div class="q"><h3>A round of review against more judges</h3><p>Five judges read each other's verdicts and vote again, against simply asking five more judges.</p></div>
+      <div class="out"><span class="chip n">Not distinguished</span><span class="num">Luna −0.5 [−3.9, +2.9] · Haiku +2.0 [−3.2, +7.1]</span></div>
+    </div>
+    <div class="rung">
+      <div class="id">Post hoc</div>
+      <div class="q"><h3>Where does the group beat depth? (post hoc)</h3><p>Split A43 by how stuck the long judge is. Where it gives the same wrong answer across a task's boards, the group does not rescue it. The edge lives where the long judge usually succeeds but slips, or varies.</p></div>
+      <div class="out"><span class="chip n">Variance, not bias</span><span class="num">Rank correlation of stuck-on-wrong with the group's edge: Luna −0.26 · Haiku −0.39</span></div>
+    </div>
+    <div class="rung today">
+      <div class="id">A46</div>
+      <div class="q"><h3>Five deep judges against one judge that keeps going</h3><p>The long judge reconsiders in one conversation, offered the group's budget, up to eight rounds. It wrote half to a third of the group's tokens and still came within the noise of the group.</p></div>
+      <div class="out"><span class="chip n">Not distinguished</span><span class="num">Luna +1.4 [−3.0, +5.8] · planted −5.7 [−13.5, +1.6] · Haiku +6.2 [−1.9, +14.7]</span></div>
+    </div>
+    <div class="rung today">
+      <div class="id">A46 post hoc</div>
+      <div class="q"><h3>Same average, different spread?</h3><p>Is the group's success more all-or-nothing by task, as the jury theorem predicts of a vote? Registered after a descriptive look, before any interval.</p></div>
+      <div class="out"><span class="chip n">Mixed</span><span class="num">Concentration, group minus conversation: Luna +0.15 [+0.05, +0.24] · Haiku +0.03 [−0.12, +0.18]</span></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="s-frontier">
+  <div class="eyebrow">Accuracy against what each arrangement writes</div>
+  <h2 id="s-frontier">The compute frontier</h2>
+  <p class="prose">Each point is one way of judging the same boards, placed by the tokens it writes per board. A single call stops near 9,000 to 13,000 tokens however hard it is pushed, which is why the five deep judges sat alone at the top right. The dashed point is A46: the same judge, kept reconsidering in one conversation. It lands within a few points of the group while writing about half (Luna) or a third (Haiku) as much.</p>
+  <div class="figure">
+    <div class="legend">
+      <span><i class="sw" style="background:var(--depth)"></i>One agent, one context</span>
+      <span><i class="sw" style="background:var(--breadth)"></i>Separate agents</span>
+      <span><i class="sw" style="border:2px dashed var(--depth);background:transparent"></i>A46: one agent offered the group's budget</span>
+    </div>
+    <div class="panels">
+      <div class="panel"><h3>GPT-6 Luna · 640 natural boards</h3><svg id="f-luna" role="img" aria-label="Luna accuracy against output tokens per board" viewBox="0 0 460 300" width="100%"></svg></div>
+      <div class="panel"><h3>Claude Haiku 5.5 · 468 natural boards</h3><svg id="f-haiku" role="img" aria-label="Haiku accuracy against output tokens per board" viewBox="0 0 460 300" width="100%"></svg></div>
+    </div>
+    <p class="cap">Output tokens per board on a log scale. Accuracy is the share of boards answered correctly. Sources: A40 (one judge, five medium judges), A41 (long judge), A42 (one context), A43 (five deep judges), A46 (one agent offered the group's budget, placed at the tokens it actually wrote; it also read four to five times the group's input, because each round rereads the conversation).</p>
+  </div>
+</section>
+
+<section aria-labelledby="s-test">
+  <div class="eyebrow">A46 · registered before any full-run call</div>
+  <h2 id="s-test">The test: one agent offered the group's whole budget</h2>
+  <p class="prose">A43 showed that five deep judges beat one deep judge. It did not show they beat one judge allowed the same tokens, because a single call will not think that long on request. A46 removes that excuse. The judge keeps working in one conversation: each time it answers, it is asked to reconsider from scratch and answer again, until it has written as many tokens as the five deep judges did on that board, or eight rounds have passed.</p>
+  <p class="prose"><strong>What the smoke tests changed.</strong> Asked to continue, neither model writes much after its first answer: later rounds ran about 1,500 tokens on Luna and 1,000 on Haiku, against 4,000 to 11,000 for a first answer. Reaching the group's budget would have taken about 24 rounds on Luna and 50 on Haiku, mostly restatements. So the registration keeps the eight-round cap and states plainly that A46 compares the group with one agent <em>offered</em> the group's budget and asked to keep using it, not one that actually spent it. The readings below were written for that.</p>
+  <div class="steps">
+    <div class="step"><div class="k">Boards</div><p>Exactly A43's: Luna 640 natural and 192 planted, Haiku 468 natural.</p></div>
+    <div class="step"><div class="k">The single agent</div><p>A41's long judge, same prompt and setting. Reconsiders in the same context until it matches that board's group budget, at most eight rounds.</p></div>
+    <div class="step"><div class="k">Primary comparison</div><p>Five deep judges minus the single agent's final answer, paired on each board.</p></div>
+    <div class="step"><div class="k">Also measured</div><p>What extra rounds buy over its first answer, a vote over its own rounds, how often it changes its mind, and what carries between rounds.</p></div>
+  </div>
+  <div class="readings">
+    <h3>Readings fixed in advance</h3>
+    <div class="reading"><span class="chip g">Group ahead on both</span><p>On these boards one agent cannot match the group by continuing its own chain of thought, because it does not use the budget when asked. Breadth beats depth as these models can be made to deliver depth. Not to be called a comparison at equal tokens.</p></div>
+    <div class="reading"><span class="chip s">Not distinguished or behind on both</span><p>We stop claiming the group beats depth. We say only that breadth gets around the limit on how long one call will think. This is the stronger reading here, since the single agent would have matched the group while writing fewer tokens.</p></div>
+    <div class="reading"><span class="chip n">Mixed</span><p>Reported as mixed, model by model.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="s-result" id="result">
+  <div class="eyebrow">A46 · result</div>
+  <h2 id="s-result">What happened</h2>
+  <div class="result concede" id="result-box">
+    <p class="big">Not distinguished on all three sets. The group's lead over one deep call does not survive letting that call keep going.</p>
+    <p>Against one long call (A43), five deep judges led by 9 to 12 points with intervals well clear of zero. Against the same judge kept reconsidering in one conversation (A46), the lead shrinks to between −6 and +6 points and every interval crosses zero. The registered reading for this outcome: <strong>we stop claiming the group beats depth, and say only that breadth gets around the limit on how long one call will think.</strong></p>
+  </div>
+  <div class="figure forest">
+    <div class="legend">
+      <span><i class="sw" style="background:var(--muted)"></i>A43: group minus one long call</span>
+      <span><i class="sw" style="background:var(--depth)"></i>A46: group minus one conversation, final answer</span>
+    </div>
+    <div class="panel"><svg id="forest" role="img" aria-label="Group minus single agent, percentage points with 95% intervals, A43 and A46 on three sets" viewBox="0 0 680 270" width="100%"></svg></div>
+    <p class="cap">Five deep judges minus the single agent, in percentage points of boards answered correctly, with 95% intervals that resample whole tasks (10,000 draws). Right of zero, the group is ahead. Hover a bar for its numbers.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Boards</th><th>Five deep judges</th><th>One conversation, final</th><th>Its first round</th><th>Group minus final [95%]</th><th>Reading</th></tr></thead>
+      <tbody>
+        <tr><td>Luna · natural<br><span class="mono" style="font-size:.8rem;color:var(--muted)">640 boards, 64 tasks</span></td><td class="n">75.0%</td><td class="n">73.6%</td><td class="n">62.8%</td><td class="n">+1.4 [−3.0, +5.8]</td><td>Not distinguished</td></tr>
+        <tr><td>Luna · planted<br><span class="mono" style="font-size:.8rem;color:var(--muted)">192 boards, 64 tasks</span></td><td class="n">75.0%</td><td class="n win">80.7%</td><td class="n">67.7%</td><td class="n">−5.7 [−13.5, +1.6]</td><td>Not distinguished</td></tr>
+        <tr><td>Haiku · natural<br><span class="mono" style="font-size:.8rem;color:var(--muted)">468 boards, 39 tasks</span></td><td class="n">70.5%</td><td class="n">64.3%</td><td class="n">62.6%</td><td class="n">+6.2 [−1.9, +14.7]</td><td>Not distinguished</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>What else the run showed</h3>
+  <div class="facts">
+    <div class="fact"><div class="k">Continuing pays on Luna, barely on Haiku</div><p>Final round minus first round:</p><p class="n">Luna +10.8 [+7.0, +14.5] · planted +13.0 [+8.3, +18.2] · Haiku +1.7 [−4.1, +6.4]</p><p>On Luna's natural boards answers moved from wrong to right 104 times and from right to wrong 35 times. On Haiku, 34 and 26.</p></div>
+    <div class="fact"><div class="k">It did not use the budget</div><p>Output tokens per board, written against the group's:</p><p class="n">Luna 23,900 of 43,700 (55%) · planted 23,500 of 40,100 (59%) · Haiku 22,400 of 66,100 (34%)</p><p>After the first answer, rounds ran 1,000 to 1,500 tokens. Only 12% of Luna's boards, 18% of planted and none of Haiku's reached the group's total.</p></div>
+    <div class="fact"><div class="k">But it read far more</div><p>Each round rereads the whole conversation, so input per board is four to five times the group's:</p><p class="n">Luna 174,000 vs 39,300 · Haiku 204,600 vs 45,800</p><p>At list prices the two cost about the same per board: Luna 2.9¢ against the group's 2.6¢, Haiku 3.2¢ against 3.8¢.</p></div>
+    <div class="fact"><div class="k">Its own reasoning carried</div><p>Each round's full hidden reasoning went back into the conversation, encrypted on Luna and as signed text on Haiku. A probe confirmed both providers count it as input. It carried on every Luna conversation and 97.9% of Haiku's.</p></div>
+    <div class="fact"><div class="k">Where the group still wins</div><p>When exactly one of the five posted proposals is right, the group picks it out more often:</p><p class="n">Luna 75.5% vs 67.5% · Haiku 80.0% vs 61.5%</p><p>When no proposal is right, the conversation does as well or better (Luna 62.4% vs 58.1%, Haiku 50.6% vs 48.8%). Descriptive only, not a registered test.</p></div>
+    <div class="fact"><div class="k">Two predictions failed</div><p>The registration predicted that the group would win and that the final answer would not beat the first round. Both failed: the group did not win, and on Luna continuing added about 11 points.</p><p class="n">Voting over its own rounds did worse than its final answer: group minus that vote, Luna +4.2 [+0.5, +8.3].</p></div>
+  </div>
+  <div class="caveats">
+    <h3>What this is not</h3>
+    <ul>
+      <li><strong>Not a comparison at equal tokens.</strong> The single agent was offered the group's budget and asked to keep using it. Neither model will spend it on request; reaching it would take about 24 rounds on Luna and 50 on Haiku, mostly restatements.</li>
+      <li><strong>Not equal on every measure of compute.</strong> It wrote less but read four to five times more. The group's five calls can run side by side; the conversation's eight rounds cannot.</li>
+      <li>One Luna board lost its only round to a failed call and counts against the single agent, as registered. Dropping it changes the Luna difference from +1.4 to +1.3.</li>
+      <li>Haiku ran at list price, not the half-price batch tier, because the batch cache keeps only the visible answer and the next round needs the reasoning. Total $26.95 at registered prices ($21.75 as billed), under the $60 approved. No stop rule fired.</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="s-spread" id="spread">
+  <div class="eyebrow">A46 post hoc · registered after a descriptive look, before any interval</div>
+  <h2 id="s-spread">Beyond the average: how success is spread</h2>
+  <p class="prose">A46's verdict compares only average accuracy. Two arrangements with the same average can still differ in <em>where</em> they succeed. The Condorcet jury theorem predicts one such difference: a majority vote pushes each task toward always solved (where a single judge usually gets it) or never solved (where it usually does not). A single agent that keeps reasoning has no such mechanism.</p>
+  <p class="prose"><strong>Concentration</strong> measures this. It is the share of an arrangement's success that varies between tasks rather than within them, from 0 to 1. At 1, every task is all-or-nothing: solved on every board or on none. At 0, success is scattered across boards as if at random. It is adjusted for average accuracy, so arrangements with slightly different averages compare fairly.</p>
+  <div class="result" style="border-left-color:var(--even)">
+    <p class="big">Mixed. On Luna the group is steadier than the continuing judge at the same average; on Haiku they are not distinguished.</p>
+    <p>On Luna, continuing raised the judge's average by 11 points but left its success as scattered as one long call's; the vote concentrated it. On Haiku the conversation is already nearly as concentrated as the group. The jury-theorem prediction, that the group is more concentrated than one long call, held on both models.</p>
+  </div>
+  <div class="figure forest">
+    <div class="legend">
+      <span><i class="sw" style="background:var(--muted)"></i>One long call (A41)</span>
+      <span><i class="sw" style="background:var(--depth)"></i>One conversation, final (A46)</span>
+      <span><i class="sw" style="background:var(--breadth)"></i>Five deep judges, vote (A43)</span>
+    </div>
+    <div class="panel"><svg id="conc" role="img" aria-label="Concentration of success across tasks for the long call, the conversation and the group, on three sets" viewBox="0 0 680 300" width="100%"></svg></div>
+    <p class="cap">Concentration of success across tasks; further right means more all-or-nothing by task. Hover a dot for its value. Luna planted has only three boards per task, so it is secondary.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Boards</th><th>Group minus conversation [95%]</th><th>Group minus long call</th><th>Conversation minus long call</th><th>Reading</th></tr></thead>
+      <tbody>
+        <tr><td>Luna · natural<br><span class="mono" style="font-size:.8rem;color:var(--muted)">primary, 10 boards per task</span></td><td class="n win" style="color:var(--breadth)">+0.146 [+0.051, +0.236]</td><td class="n">+0.149 [+0.068, +0.224]</td><td class="n">+0.003 [−0.095, +0.103]</td><td>Group steadier</td></tr>
+        <tr><td>Haiku · natural<br><span class="mono" style="font-size:.8rem;color:var(--muted)">primary, 12 boards per task</span></td><td class="n">+0.034 [−0.120, +0.181]</td><td class="n">+0.173 [+0.083, +0.259]</td><td class="n">+0.139 [+0.008, +0.269]</td><td>Not distinguished</td></tr>
+        <tr><td>Luna · planted<br><span class="mono" style="font-size:.8rem;color:var(--muted)">secondary, 3 boards per task</span></td><td class="n">+0.292 [+0.148, +0.434]</td><td class="n">+0.175 [+0.049, +0.305]</td><td class="n">−0.117 [−0.269, +0.033]</td><td>Group steadier</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="facts">
+    <div class="fact"><div class="k">Tasks solved on every board</div><p>Group minus conversation, share of tasks:</p><p class="n">Luna +10.9 [0.0, +21.9] · Haiku +15.4 [0.0, +30.8] · planted +6.2 [−6.2, +18.8] points</p></div>
+    <div class="fact"><div class="k">A vote locks in failure too</div><p>On planted boards the group misses 7 tasks on every board, the conversation 1. The jury theorem predicts both halves: a vote turns "usually right" into "always right" and "usually wrong" into "always wrong".</p></div>
+    <div class="fact"><div class="k">They get different boards right</div><p>Share of boards where at least one of the two is right:</p><p class="n">Luna 84.7% · Haiku 80.8% · planted 89.6%</p><p>That is about 10 points above either alone, against 2 to 5 points for the group paired with one long call, or for the conversation's first and final rounds. The two are doing different things. Picking whichever is right is not a usable method, so this gets no win or lose reading.</p></div>
+  </div>
+  <div class="caveats">
+    <h3>Limits</h3>
+    <ul>
+      <li>Post hoc: the measures and readings were written after a descriptive look at the same rows, though before any interval was computed (local commits 72e3ef8, then 5ead664).</li>
+      <li>"Within a task" includes differences between that task's boards in what the proposers posted, not only the judges' own randomness.</li>
+      <li>Concentration becomes unstable near 0% or 100% accuracy; here accuracies run from 58% to 81%. A correction for few boards per task leaves every interval on the same side of zero.</li>
+      <li>Numbers were recomputed independently from the rows; they match.</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="s-ledger">
+  <div class="eyebrow">Where the claims stand</div>
+  <h2 id="s-ledger">Claims ledger</h2>
+  <div class="ledger" id="ledger">
+    <div class="col"><h3><span class="chip g">Stands</span></h3><ul>
+      <li>Separate agents combined by a vote beat one call at the same depth per agent (A43).</li>
+      <li>Breadth gets around the limit on how long one call will think: five deep judges reach accuracy no single call reaches on request (A41, A43).</li>
+      <li>One head cannot fake independence: five judgments in one context are near-copies (A42).</li>
+      <li>Selection evolves the board where it pays and withholds it where it does not, at every size and on two models.</li>
+    </ul></div>
+    <div class="col"><h3><span class="chip s">Conceded</span></h3><ul>
+      <li>At the judging step, one judge thinking harder beats five medium judges, at a third of the cost (A41).</li>
+      <li>Deliberation adds nothing beyond more votes (A44). The collective gain is of the jury kind, not the deliberative kind.</li>
+      <li>Same-model judges share systematic errors. A vote does not rescue them (today's look).</li>
+      <li><strong>The group does not beat depth.</strong> One judge that keeps reconsidering in one conversation is not distinguished from five deep judges on either model, at half to a third of their output tokens (A46).</li>
+    </ul></div>
+    <div class="col"><h3><span class="chip n">Open</span></h3><ul id="open-list">
+      <li>Would the group win at truly equal tokens, if one agent could be made to spend them? Neither model will on request.</li>
+      <li>Is the group's distinctive contribution steadiness rather than a higher average? Post hoc and mixed: yes on Luna, not distinguished on Haiku. Needs a registered replication.</li>
+      <li>The group picks out a lone correct proposal more often (Luna +8, Haiku +18 points, descriptive). Is recognition a real edge, worth a test of its own?</li>
+      <li>Can agents that differ in information, tools or model escape the shared errors that same-model copies cannot?</li>
+      <li>Is there a task class where depth should win, such as long serial chains, and does it?</li>
+    </ul></div>
+  </div>
+</section>
+
+<section aria-labelledby="s-qs" class="qs">
+  <div class="eyebrow">For the room</div>
+  <h2 id="s-qs">Questions for assessment</h2>
+  <ol id="qs-list">
+    <li>Does A46 settle Alejandro's challenge for these boards? If so, what is left of the claim beyond a way around the limit on how long one call will think?</li>
+    <li>Which budget is the fair one: tokens written, tokens read, price, or time? The conversation wrote less, read more, cost about the same, and cannot run in parallel.</li>
+    <li>The paper's main result is that selection discovers a division of labour where it pays. Does that result need the group to beat depth, or does it stand on its own?</li>
+    <li>If what a vote adds is steadiness, solving reliably what it can solve at all, rather than a higher average, is that the collective-intelligence property the paper should claim?</li>
+    <li>Is individuation by information state the right criterion for an agent, or does a collective intelligence theorist need more: persistence, private goals, memory across tasks?</li>
+    <li>If the group's edge is variance reduction and not escape from shared bias, is that collective intelligence in the sense the paper needs, or an ensemble?</li>
+    <li>What would count, for Alejandro, as a group doing something one agent cannot? The leading candidate: agents that differ in information, tools or model, on the errors that same-model copies share.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>Sources: registrations and results A40 to A44 and A46 in the evo-blackboard repository (docs/exploratory_a4*.md); today's post hoc look at A43 is in A46's motivation. Models: GPT-6 Luna and Claude Haiku 5.5. Intervals: task-clustered bootstrap, 95%, 10,000 draws. A46 is on the local branch exploratory/a46-one-context-at-group-budget (registration faa868b, results f12f991; post hoc spread analysis 72e3ef8 and 5ead664); its headline numbers were recomputed independently from the raw call records.</p>
+  <p>Prepared by Claude for Kevin Vallier and Alejandro Bernardin. Draft for the team.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  const DATA = {
+    luna: { pts:[
+      {k:"s", x:4378,  y:42.2, label:"One judge", dx:8, dy:16},
+      {k:"s", x:8599,  y:45.3, label:"Five in one context", dx:8, dy:16},
+      {k:"s", x:8930,  y:65.6, label:"Long judge", dx:-8, dy:-10, anchor:"end"},
+      {k:"g", x:21765, y:54.2, label:"Five medium judges", dx:8, dy:16},
+      {k:"g", x:43720, y:75.0, label:"Five deep judges", dx:-8, dy:-10, anchor:"end"}
+    ], a46:{x:23926, y:73.6, label:"A46: 8 rounds", dx:10, dy:20, anchor:"start"} },
+    haiku: { pts:[
+      {k:"s", x:7776,  y:41.5, label:"One judge", dx:8, dy:16},
+      {k:"s", x:12930, y:46.2, label:"Five in one context", dx:8, dy:16},
+      {k:"s", x:13254, y:58.1, label:"Long judge", dx:-8, dy:-10, anchor:"end"},
+      {k:"g", x:38547, y:50.4, label:"Five medium judges", dx:-10, dy:-8, anchor:"end"},
+      {k:"g", x:66059, y:70.5, label:"Five deep judges", dx:-8, dy:-10, anchor:"end"}
+    ], a46:{x:22435, y:64.3, label:"A46: 8 rounds", dx:10, dy:20, anchor:"start"} }
+  };
+  const NS="http://www.w3.org/2000/svg";
+  const W=460,H=300,L=46,R=14,T=14,B=40, X0=3000,X1=90000, Y0=30,Y1=85;
+  const sx=v=>L+(Math.log(v)-Math.log(X0))/(Math.log(X1)-Math.log(X0))*(W-L-R);
+  const sy=v=>T+(Y1-v)/(Y1-Y0)*(H-T-B);
+  function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||null)&&p.appendChild(e);return e}
+  function draw(id,d){
+    const s=document.getElementById(id); if(!s) return;
+    [30,40,50,60,70,80].forEach(v=>{
+      el("line",{x1:L,x2:W-R,y1:sy(v),y2:sy(v),stroke:"var(--rule)","stroke-width":1},s);
+      const t=el("text",{x:L-8,y:sy(v)+4,"text-anchor":"end","font-size":10,fill:"var(--muted)"},s);t.textContent=v+"%";
+    });
+    [5000,10000,20000,50000].forEach(v=>{
+      el("line",{x1:sx(v),x2:sx(v),y1:H-B,y2:H-B+4,stroke:"var(--muted)","stroke-width":1},s);
+      const t=el("text",{x:sx(v),y:H-B+16,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);t.textContent=(v/1000)+"k";
+    });
+    el("line",{x1:L,x2:W-R,y1:H-B,y2:H-B,stroke:"var(--muted)","stroke-width":1},s);
+    const xt=el("text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);xt.textContent="output tokens per board";
+    d.pts.forEach(p=>{
+      const c=p.k==="g"?"var(--breadth)":"var(--depth)";
+      el("circle",{cx:sx(p.x),cy:sy(p.y),r:6,fill:c,stroke:"var(--sheet)","stroke-width":2},s);
+      const t=el("text",{x:sx(p.x)+p.dx,y:sy(p.y)+p.dy,"text-anchor":p.anchor||"start","font-size":10.5,fill:"var(--ink)"},s);
+      t.textContent=p.label+" "+p.y.toFixed(1);
+    });
+    if(d.a46){
+      const p=d.a46;
+      el("circle",{cx:sx(p.x),cy:sy(p.y),r:7,fill:"var(--sheet)",stroke:"var(--depth)","stroke-width":2.5,"stroke-dasharray":"3 2"},s);
+      const t=el("text",{x:sx(p.x)+(p.dx||-10),y:sy(p.y)+(p.dy||18),"text-anchor":p.anchor||"end","font-size":10.5,"font-weight":600,fill:"var(--depth)"},s);
+      t.textContent=(p.label||"One agent at group budget")+" "+p.y.toFixed(1);
+    }
+  }
+  draw("f-luna",DATA.luna); draw("f-haiku",DATA.haiku);
+
+  const FOREST=[
+    {set:"Luna · natural", a43:[9.4,6.6,12.2], a46:[1.4,-3.0,5.8]},
+    {set:"Luna · planted", a43:[9.4,2.6,16.2], a46:[-5.7,-13.5,1.6]},
+    {set:"Haiku · natural", a43:[12.4,7.9,16.9], a46:[6.2,-1.9,14.7]}
+  ];
+  (function(){
+    const s=document.getElementById("forest"); if(!s) return;
+    const FW=680, FL=140, FR=520, V0=-16, V1=20, top=34, rowH=66;
+    const fx=v=>FL+(v-V0)/(V1-V0)*(FR-FL);
+    const yEnd=top+FOREST.length*rowH;
+    [-15,-10,-5,5,10,15,20].forEach(v=>{
+      el("line",{x1:fx(v),x2:fx(v),y1:top-8,y2:yEnd,stroke:"var(--rule)","stroke-width":1},s);
+      const t=el("text",{x:fx(v),y:yEnd+16,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);t.textContent=(v>0?"+":"")+v;
+    });
+    el("line",{x1:fx(0),x2:fx(0),y1:top-12,y2:yEnd,stroke:"var(--ink)","stroke-width":1.5},s);
+    const z=el("text",{x:fx(0),y:yEnd+16,"text-anchor":"middle","font-size":10,fill:"var(--ink)"},s);z.textContent="0";
+    const lt=el("text",{x:fx(0)-8,y:top-16,"text-anchor":"end","font-size":10.5,fill:"var(--depth)"},s);lt.textContent="← single agent ahead";
+    const rt=el("text",{x:fx(0)+8,y:top-16,"text-anchor":"start","font-size":10.5,fill:"var(--breadth)"},s);rt.textContent="group ahead →";
+    const ax=el("text",{x:(FL+FR)/2,y:yEnd+32,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);ax.textContent="percentage points, group minus single agent";
+    const fmt=v=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1);
+    FOREST.forEach((r,i)=>{
+      const y0=top+i*rowH+18;
+      const lab=el("text",{x:0,y:y0+10,"font-size":11.5,"font-weight":600,fill:"var(--ink)"},s);lab.textContent=r.set;
+      [["a43","var(--muted)",0,"A43, against one long call"],["a46","var(--depth)",22,"A46, against one conversation"]].forEach(([k,c,dy,name])=>{
+        const [m,lo,hi]=r[k], y=y0+dy;
+        const g=el("g",{},s);
+        const tt=el("title",{},g);tt.textContent=r.set+" · "+name+": "+fmt(m)+" ["+fmt(lo)+", "+fmt(hi)+"]";
+        el("rect",{x:fx(lo)-4,y:y-9,width:fx(hi)-fx(lo)+8,height:18,fill:"transparent"},g);
+        el("line",{x1:fx(lo),x2:fx(hi),y1:y,y2:y,stroke:c,"stroke-width":2.5,"stroke-linecap":"round"},g);
+        el("circle",{cx:fx(m),cy:y,r:5.5,fill:c,stroke:"var(--sheet)","stroke-width":2},g);
+        const v=el("text",{x:FR+14,y:y+4,"font-size":10.5,fill:"var(--ink)"},s);v.textContent=fmt(m)+" ["+fmt(lo)+", "+fmt(hi)+"]";
+      });
+    });
+  })();
+
+  const CONC=[
+    {set:"Luna · natural", v:[["One long call",0.354,"var(--muted)"],["One conversation",0.358,"var(--depth)"],["Five deep judges",0.503,"var(--breadth)"]]},
+    {set:"Haiku · natural", v:[["One long call",0.366,"var(--muted)"],["One conversation",0.506,"var(--depth)"],["Five deep judges",0.539,"var(--breadth)"]]},
+    {set:"Luna · planted", v:[["One long call",0.492,"var(--muted)"],["One conversation",0.375,"var(--depth)"],["Five deep judges",0.667,"var(--breadth)"]]}
+  ];
+  (function(){
+    const s=document.getElementById("conc"); if(!s) return;
+    const CL=140, CR=560, V0=0.2, V1=0.8, top=24, rowH=84;
+    const cx=v=>CL+(v-V0)/(V1-V0)*(CR-CL);
+    const yEnd=top+CONC.length*rowH-10;
+    [0.2,0.3,0.4,0.5,0.6,0.7,0.8].forEach(v=>{
+      el("line",{x1:cx(v),x2:cx(v),y1:top-6,y2:yEnd,stroke:"var(--rule)","stroke-width":1},s);
+      const t=el("text",{x:cx(v),y:yEnd+16,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);t.textContent=v.toFixed(1);
+    });
+    const a=el("text",{x:(CL+CR)/2,y:yEnd+32,"text-anchor":"middle","font-size":10,fill:"var(--muted)"},s);a.textContent="concentration: share of success that varies between tasks";
+    const l1=el("text",{x:CL,y:top-10,"font-size":10.5,fill:"var(--muted)"},s);l1.textContent="← scattered";
+    const l2=el("text",{x:CR,y:top-10,"text-anchor":"end","font-size":10.5,fill:"var(--muted)"},s);l2.textContent="all-or-nothing by task →";
+    CONC.forEach((r,i)=>{
+      const y0=top+i*rowH+14;
+      const lab=el("text",{x:0,y:y0+20,"font-size":11.5,"font-weight":600,fill:"var(--ink)"},s);lab.textContent=r.set;
+      const lo=Math.min(...r.v.map(x=>x[1])), hi=Math.max(...r.v.map(x=>x[1]));
+      r.v.forEach(([name,val,c],j)=>{
+        const y=y0+j*18;
+        el("line",{x1:cx(V0),x2:cx(val),y1:y,y2:y,stroke:c,"stroke-width":1,"stroke-opacity":0.35},s);
+        const g=el("g",{},s);
+        const tt=el("title",{},g);tt.textContent=r.set+" · "+name+": "+val.toFixed(3);
+        el("circle",{cx:cx(val),cy:y,r:9,fill:"transparent"},g);
+        el("circle",{cx:cx(val),cy:y,r:5.5,fill:c,stroke:"var(--sheet)","stroke-width":2},g);
+        const t=el("text",{x:cx(val)+10,y:y+4,"font-size":10,fill:"var(--ink)"},s);t.textContent=val.toFixed(2);
+      });
+    });
+  })();
+})();
+</script>
+</body>
+</html>

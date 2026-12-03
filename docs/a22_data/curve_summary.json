@@ -1,0 +1,30 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "curve",
+ "mode": "live",
+ "boards": 474,
+ "tasks": 158,
+ "seed": 122001,
+ "calls": 2370,
+ "calls_by_role": {
+  "advocate": 474,
+  "decider": 1896
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "advocate_unreadable": 0,
+ "advocate_named_alternative": 183,
+ "mean_tokens": {
+  "advocate": {
+   "prompt": 7621,
+   "completion": 2362
+  },
+  "decider": {
+   "prompt": 7829,
+   "completion": 3950
+  }
+ },
+ "cost_usd_incl_length_outs": 6.15,
+ "elapsed_minutes": 15.3
+}

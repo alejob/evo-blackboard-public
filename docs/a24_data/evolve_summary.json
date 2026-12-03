@@ -1,0 +1,2112 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "evolve",
+ "mode": "live",
+ "envs": {
+  "Lo0": 0,
+  "Hi": 27
+ },
+ "boards_per_generation": 36,
+ "initial": 0.5,
+ "tag": 124100,
+ "generations": 8,
+ "seeds": [
+  124101,
+  124102,
+  124103,
+  124104,
+  124105,
+  124106,
+  124107,
+  124108,
+  124109,
+  124110,
+  124111,
+  124112,
+  124113,
+  124114,
+  124115,
+  124116,
+  124117,
+  124118,
+  124119,
+  124120,
+  124121,
+  124122,
+  124123,
+  124124
+ ],
+ "populations": [
+  {
+   "env": "Lo0",
+   "seed": 124101,
+   "D": -0.6785714285714286,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 0.9166666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124102,
+   "D": -0.6547619047619048,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 1.0
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 1.0
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124103,
+   "D": 0.5595238095238095,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.6666666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124104,
+   "D": -0.8571428571428571,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 0.9166666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124105,
+   "D": -0.36904761904761907,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124106,
+   "D": -0.41666666666666663,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 0.75
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.75
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124107,
+   "D": 0.41666666666666663,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.4166666666666667
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.4166666666666667
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124108,
+   "D": -0.630952380952381,
+   "final_share": {
+    "selection": 0.0,
+    "random_parents": 0.8333333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124109,
+   "D": -0.6547619047619048,
+   "final_share": {
+    "selection": 0.16666666666666666,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124110,
+   "D": -0.4404761904761905,
+   "final_share": {
+    "selection": 0.25,
+    "random_parents": 0.5
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.5
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124111,
+   "D": 0.6428571428571429,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.25
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124112,
+   "D": 0.20238095238095236,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.8333333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.3333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.8333333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124113,
+   "D": -0.4404761904761905,
+   "final_share": {
+    "selection": 0.08333333333333333,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124114,
+   "D": 0.619047619047619,
+   "final_share": {
+    "selection": 0.8333333333333334,
+    "random_parents": 0.16666666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.16666666666666666
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124115,
+   "D": -0.2619047619047619,
+   "final_share": {
+    "selection": 0.25,
+    "random_parents": 0.3333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.3333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124116,
+   "D": -0.36904761904761907,
+   "final_share": {
+    "selection": 0.5,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124117,
+   "D": -0.2857142857142857,
+   "final_share": {
+    "selection": 0.08333333333333333,
+    "random_parents": 0.8333333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.8333333333333334
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124118,
+   "D": 0.5,
+   "final_share": {
+    "selection": 0.6666666666666666,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.3333333333333333,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124119,
+   "D": 0.09523809523809523,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.5
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124120,
+   "D": 0.6547619047619048,
+   "final_share": {
+    "selection": 0.5,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124121,
+   "D": -0.14285714285714285,
+   "final_share": {
+    "selection": 0.16666666666666666,
+    "random_parents": 0.4166666666666667
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.4166666666666667
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124122,
+   "D": 0.4404761904761904,
+   "final_share": {
+    "selection": 0.08333333333333333,
+    "random_parents": 0.3333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.3333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124123,
+   "D": -0.42857142857142855,
+   "final_share": {
+    "selection": 0.08333333333333333,
+    "random_parents": 0.75
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.5833333333333334,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    }
+   ]
+  },
+  {
+   "env": "Lo0",
+   "seed": 124124,
+   "D": -0.619047619047619,
+   "final_share": {
+    "selection": 0.25,
+    "random_parents": 0.5
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.5
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124101,
+   "D": 0.4761904761904762,
+   "final_share": {
+    "selection": 0.5833333333333334,
+    "random_parents": 0.16666666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.5833333333333334,
+     "random_parents": 0.16666666666666666
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124102,
+   "D": -0.41666666666666663,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124103,
+   "D": 0.6904761904761905,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124104,
+   "D": 0.75,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124105,
+   "D": 0.11904761904761903,
+   "final_share": {
+    "selection": 0.4166666666666667,
+    "random_parents": 0.5
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.5
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124106,
+   "D": 0.38095238095238093,
+   "final_share": {
+    "selection": 0.5833333333333334,
+    "random_parents": 0.75
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.5833333333333334,
+     "random_parents": 0.75
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124107,
+   "D": 0.47619047619047616,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.3333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.3333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124108,
+   "D": 0.42857142857142855,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.9166666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.9166666666666666
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124109,
+   "D": 0.32142857142857145,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 1.0
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 1.0
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124110,
+   "D": 0.6547619047619048,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.0
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124111,
+   "D": -0.11904761904761904,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.3333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.16666666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.4166666666666667,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.3333333333333333,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.3333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124112,
+   "D": 0.5833333333333333,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.25
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124113,
+   "D": 0.09523809523809525,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.08333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.25,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124114,
+   "D": 0.01190476190476191,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.6666666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124115,
+   "D": 0.41666666666666663,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124116,
+   "D": 0.5714285714285714,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124117,
+   "D": 0.16666666666666666,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.4166666666666667
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.3333333333333333,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124118,
+   "D": 0.38095238095238093,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124119,
+   "D": 0.08333333333333336,
+   "final_share": {
+    "selection": 0.6666666666666666,
+    "random_parents": 0.9166666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 1.0
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.9166666666666666
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124120,
+   "D": 0.38095238095238093,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.5833333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.75
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5833333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124121,
+   "D": 0.7142857142857143,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.25
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.4166666666666667
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 0.6666666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124122,
+   "D": 0.14285714285714285,
+   "final_share": {
+    "selection": 0.9166666666666666,
+    "random_parents": 0.8333333333333334
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    },
+    {
+     "selection": 0.8333333333333334,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.9166666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.8333333333333334
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124123,
+   "D": 0.39285714285714285,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.6666666666666666
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.5833333333333334
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.6666666666666666
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.6666666666666666
+    }
+   ]
+  },
+  {
+   "env": "Hi",
+   "seed": 124124,
+   "D": 0.75,
+   "final_share": {
+    "selection": 1.0,
+    "random_parents": 0.08333333333333333
+   },
+   "history_share": [
+    {
+     "selection": 0.5,
+     "random_parents": 0.5
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.3333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 0.9166666666666666,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.16666666666666666
+    },
+    {
+     "selection": 0.75,
+     "random_parents": 0.08333333333333333
+    },
+    {
+     "selection": 1.0,
+     "random_parents": 0.08333333333333333
+    }
+   ]
+  }
+ ],
+ "calls": 137880,
+ "evaluations": 27576,
+ "failed_after_retry": 0,
+ "retried": 3,
+ "length_outs": 1,
+ "cost_usd_incl_length_outs": 307.05,
+ "elapsed_minutes": 181.2
+}

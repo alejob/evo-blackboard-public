@@ -1,0 +1,62 @@
+# V9A isolated diagnostic condition. It preserves the V8 benchmark, model,
+# decoding, topology, schedule, provider endpoint, context ceiling, and seed.
+# The parent remains a complete typed coloring, malformed raw responses stay
+# trace-only, Ollama receives an exact JSON schema, and a bounded same-parent
+# circuit breaker follows two exhausted two-retry waves. This file defines the
+# condition only; creating it does not execute or deploy an experiment.
+experiment_type = "graph_coloring_two_agent_audit"
+seed = 20260724
+output_dir = "/home/tperezacle/evo_blackboard_zopi_quality_v1/runs/two_agent_graph_coloring_audit_zopi_v9a_typed_full_colors_ctx131k"
+input_prompt_file = "../prompts/two_agent_graph_coloring_input_v1.txt"
+continue_after_verified = true
+context_policy = "latest_other_valid_proposal_v9a_typed_nonworsening_retry_v1"
+no_change_retry_limit = 2
+same_parent_stall_exhaustion_limit = 2
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260724
+problem_count = 1
+partition = "held_out"
+
+[benchmark.graph_generator]
+version = "two_agent_audit_v1"
+min_nodes = 20
+max_nodes = 20
+color_count = 3
+cross_color_edge_probability = 0.28
+ensure_chromatic_clique = true
+problem_token_budget = 50000000
+problem_max_steps = 50
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 2
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 600
+num_predict = 2048
+num_ctx = 131072
+max_call_attempts = 3
+retry_backoff_seconds = 2.0
+structured_output_policy = "graph_coloring_v9a_full_colors_v1"
+seed = 20260724
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 50
+max_tokens = 50000000
+transitive_visibility = false
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 1
+worker_concurrency_limit = 2
+seed = 20260724
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 50000000
+comparable = true
+matching_strategy = "concrete_consumed_target"
+seed = 20260724

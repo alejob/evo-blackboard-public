@@ -1,0 +1,32 @@
+{
+  "jobs": [
+    "4342",
+    "4343",
+    "4344",
+    "4345",
+    "4346",
+    "4347"
+  ],
+  "master": "4347",
+  "submitted_unix": 1793023405.05187,
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/a39_gemma_confirmation_recovery_20261026_v1",
+  "inherited_responses": 895,
+  "remaining_calls": 955,
+  "transport_timeout_seconds": null,
+  "startup_replacement": {
+    "failed_job": "4343",
+    "replacement_job": "4348",
+    "reason": "GPU occupancy guard refused transient occupied device before model startup",
+    "inference_calls": 0,
+    "submitted_unix": 1793023463.291684
+  },
+  "active_jobs": [
+    "4342",
+    "4348",
+    "4344",
+    "4345",
+    "4346",
+    "4347"
+  ]
+}

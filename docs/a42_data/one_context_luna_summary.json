@@ -1,0 +1,26 @@
+{
+ "test": "one_context",
+ "model_set": "luna",
+ "model": "openai/gpt-6-luna",
+ "mode": "live",
+ "seed": 142001,
+ "boards": 832,
+ "tasks": 64,
+ "calls": 832,
+ "calls_by_role": {
+  "one_context": 832
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_completion_by_role": {
+  "one_context": 8593
+ },
+ "cost_usd_incl_length_outs": 2.1408,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "provider_json": "{\"order\":[\"openai/flex\"],\"allow_fallbacks\":false}",
+ "elapsed_minutes": 22.6
+}

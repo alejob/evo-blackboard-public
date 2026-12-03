@@ -1,0 +1,32 @@
+{
+ "model": "openai/gpt-6-luna",
+ "agents": 50,
+ "arms_run": [
+  "half_all_prc"
+ ],
+ "skip_blind_grid": true,
+ "arms": {
+  "half_all_prc": [
+   25,
+   25,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ]
+ },
+ "pools": 120,
+ "calls": 9000,
+ "failed_after_retry": 0,
+ "retried": 1,
+ "length_outs": 0,
+ "other_failures": [
+  "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi"
+ ],
+ "accuracy": {
+  "voting": 0.467,
+  "half_all_prc": 0.925,
+  "half_all_prc|everyone": 0.833,
+  "solo_rate": 0.201
+ },
+ "cost_usd_incl_length_outs": 32.37
+}

@@ -1,0 +1,30 @@
+{
+ "test": "advocate",
+ "model_set": "haiku",
+ "model": "anthropic/claude-haiku-5.5",
+ "mode": "live",
+ "seed": 142001,
+ "boards": 490,
+ "tasks": 65,
+ "calls": 4900,
+ "calls_by_role": {
+  "advocate": 490,
+  "decider": 1960,
+  "self_advocate": 2450
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_completion_by_role": {
+  "advocate": 2953,
+  "decider": 4872,
+  "self_advocate": 5643
+ },
+ "cost_usd_incl_length_outs": 8.4001,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a42/advocate_haiku/batch_ledger.jsonl\", \"cache\": \"runs/a42/advocate_haiku/cache\", \"sync_below\": 50}",
+ "elapsed_minutes": 23.0
+}

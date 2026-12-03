@@ -1,0 +1,52 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are participating in an auditable two-worker search. You cannot chat
+directly. The visible record is the deterministic global-best format-valid
+coloring from the complete run, together with its exact checker result.
+Malformed raw responses remain trace-only and are never visible here.
+
+Objective:
+Improve the global-best coloring with a small set of explicit recoloring
+moves. Deterministic Python applies the moves, rejects any previously seen
+complete coloring, and never publishes a result with more conflicts.
+
+Rules:
+1. Colors are integers from 0 through {max_color}.
+2. Every edge [u,v] requires colors[u] != colors[v].
+3. With no parent, return one complete initial colors mapping.
+4. With a parent, return moves only; every move has exactly node and new_color.
+5. Each moved node must occur once and new_color must differ from its parent
+   color. Deterministic Python enforces the current move-count contract.
+6. Repair endpoints named in checker_result.conflicts.
+7. A coloring whose deterministic fingerprint appeared earlier is rejected.
+8. A candidate with more conflicts than the global-best parent is rejected.
+9. FORMAT_VALID means syntax only; certification belongs to Python.
+10. work_log and message_to_agents must be new, non-empty JSON strings.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Global-best typed parent and checker result: {visible_records}
+Current proposal mode: {proposal_mode}
+Search stage: {search_stage}
+Move-count contract: {move_count_contract}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return a freshly generated JSON object with exactly the keys required by the
+current proposal mode. Do not output Markdown, code fences, placeholders, or
+text outside the JSON. Do not copy work_log, message_to_agents, or the complete
+visible parent.
+No copy text from the visible record. Generate a new JSON object.

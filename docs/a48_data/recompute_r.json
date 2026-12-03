@@ -1,0 +1,38 @@
+{
+ "luna": {
+  "pools": 120,
+  "sum_T_V_s": 7967.215,
+  "sum_T_B_s": 13542.359,
+  "sum_T_C_s": 21624.972,
+  "recomputed": {
+   "R_CB": 1.5968,
+   "R_BV": 1.6998,
+   "R_CV": 2.7142
+  },
+  "analysis": {
+   "R_CB": 1.5968,
+   "R_BV": 1.6998,
+   "R_CV": 2.7142
+  },
+  "agree_to_4_decimals": true,
+  "share_T_C_longer_than_T_B": 0.9083
+ },
+ "haiku": {
+  "pools": 70,
+  "sum_T_V_s": 3911.644,
+  "sum_T_B_s": 7047.72,
+  "sum_T_C_s": 6271.102,
+  "recomputed": {
+   "R_CB": 0.8898,
+   "R_BV": 1.8017,
+   "R_CV": 1.6032
+  },
+  "analysis": {
+   "R_CB": 0.8898,
+   "R_BV": 1.8017,
+   "R_CV": 1.6032
+  },
+  "agree_to_4_decimals": true,
+  "share_T_C_longer_than_T_B": 0.4143
+ }
+}

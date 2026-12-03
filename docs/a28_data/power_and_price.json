@@ -1,0 +1,170 @@
+{
+ "note": "A28 power and price (offline, no calls; computed before any registration): the three-role evolution replayed on",
+ "generations": 12,
+ "tasks": {
+  "Trap": 13,
+  "Hill": 51,
+  "Easy": 49
+ },
+ "bank_means_by_environment": {
+  "Trap": {
+   "V": 0.128,
+   "B": 0.333,
+   "A": 0.41
+  },
+  "Hill": {
+   "V": 0.431,
+   "B": 0.575,
+   "A": 0.608
+  },
+  "Easy": {
+   "V": 0.98,
+   "B": 0.993,
+   "A": 0.993
+  }
+ },
+ "P1_board": {
+  "contrast": "Hill - Easy",
+  "null_mode": "null_board",
+  "T_null_97_5": 0.2112,
+  "power_bank": 0.996,
+  "power_half": 1.0,
+  "mean_contrast": {
+   "null": 0.1061,
+   "bank": 0.3747,
+   "half": 0.4346
+  }
+ },
+ "P2_advocate": {
+  "contrast": "Trap - Hill",
+  "null_mode": "null_adv",
+  "T_null_97_5": 0.1324,
+  "power_bank": 0.569,
+  "power_half": 0.367,
+  "mean_contrast": {
+   "null": 0.0017,
+   "bank": 0.1418,
+   "half": 0.1063
+  }
+ },
+ "mean_S": {
+  "bank/Trap": {
+   "board": 0.732,
+   "advocate_given_board": 0.562,
+   "final_board": 0.933,
+   "final_A": 0.842
+  },
+  "bank/Hill": {
+   "board": 0.687,
+   "advocate_given_board": 0.419,
+   "final_board": 0.917,
+   "final_A": 0.649
+  },
+  "bank/Easy": {
+   "board": 0.313,
+   "advocate_given_board": 0.134,
+   "final_board": 0.468,
+   "final_A": 0.088
+  },
+  "half/Trap": {
+   "board": 0.727,
+   "advocate_given_board": 0.405,
+   "final_board": 0.932,
+   "final_A": 0.619
+  },
+  "half/Hill": {
+   "board": 0.627,
+   "advocate_given_board": 0.299,
+   "final_board": 0.874,
+   "final_A": 0.418
+  },
+  "half/Easy": {
+   "board": 0.192,
+   "advocate_given_board": 0.122,
+   "final_board": 0.258,
+   "final_A": 0.047
+  },
+  "null_board/Trap": {
+   "board": 0.255,
+   "advocate_given_board": 0.15,
+   "final_board": 0.356,
+   "final_A": 0.093
+  },
+  "null_board/Hill": {
+   "board": 0.283,
+   "advocate_given_board": 0.156,
+   "final_board": 0.411,
+   "final_A": 0.106
+  },
+  "null_board/Easy": {
+   "board": 0.178,
+   "advocate_given_board": 0.119,
+   "final_board": 0.232,
+   "final_A": 0.041
+  },
+  "null_adv/Trap": {
+   "board": 0.733,
+   "advocate_given_board": 0.255,
+   "final_board": 0.931,
+   "final_A": 0.354
+  },
+  "null_adv/Hill": {
+   "board": 0.689,
+   "advocate_given_board": 0.252,
+   "final_board": 0.914,
+   "final_A": 0.346
+  },
+  "null_adv/Easy": {
+   "board": 0.307,
+   "advocate_given_board": 0.124,
+   "final_board": 0.45,
+   "final_A": 0.072
+  }
+ },
+ "timing_bank": {
+  "Trap": {
+   "board_reaches_half_share": 1.0,
+   "median_gen_board_half": 3.0,
+   "advocate_reaches_half_of_boards": 0.972,
+   "median_gen_advocate_half": 6.0
+  },
+  "Hill": {
+   "board_reaches_half_share": 0.993,
+   "median_gen_board_half": 3,
+   "advocate_reaches_half_of_boards": 0.846,
+   "median_gen_advocate_half": 6.0
+  },
+  "Easy": {
+   "board_reaches_half_share": 0.742,
+   "median_gen_board_half": 5,
+   "advocate_reaches_half_of_boards": 0.463,
+   "median_gen_advocate_half": 5
+  }
+ },
+ "price": {
+  "bank": {
+   "mean_per_population_usd_list": {
+    "Trap": 6.04,
+    "Hill": 6.67,
+    "Easy": 3.2
+   },
+   "total_24_seeds_3_envs_usd_list": {
+    "mean": 382.0,
+    "p95": 388.9
+   }
+  },
+  "half": {
+   "mean_per_population_usd_list": {
+    "Trap": 6.04,
+    "Hill": 6.64,
+    "Easy": 3.1
+   },
+   "total_24_seeds_3_envs_usd_list": {
+    "mean": 378.5,
+    "p95": 385.7
+   }
+  },
+  "upper_bound_all_phenotypes_every_generation_usd_list": 473.3,
+  "key_usage_to_list_ratio_A25_A27": 0.96
+ }
+}

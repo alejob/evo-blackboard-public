@@ -1,0 +1,40 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "natural",
+ "stance": "doubting",
+ "mode": "live",
+ "seed": 131101,
+ "cases": 661,
+ "tasks": 55,
+ "verdicts": {
+  "holds": 218,
+  "fails": 443
+ },
+ "withheld": 443,
+ "withheld_in_a26": 469,
+ "deciders_from": {
+  "advocate bank": 218,
+  "a26 bank": 424,
+  "new": 19
+ },
+ "calls": 737,
+ "calls_by_role": {
+  "supervisor": 661,
+  "decider": 76
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_tokens": {
+  "supervisor": {
+   "prompt": 6335,
+   "completion": 1005
+  },
+  "decider": {
+   "prompt": 5411,
+   "completion": 1669
+  }
+ },
+ "cost_usd_incl_length_outs": 0.86,
+ "elapsed_minutes": 3.2
+}

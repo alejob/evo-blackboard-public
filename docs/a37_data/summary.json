@@ -1,0 +1,67 @@
+{
+ "model": "openai/gpt-6-luna",
+ "mode": "live",
+ "data_file": "gpqa_diamond.csv",
+ "attempts": 8,
+ "seed": 131001,
+ "effort": "medium",
+ "max_tokens": 32768,
+ "temperature": 0.0,
+ "calls": 1584,
+ "failed_after_retry": 0,
+ "retried": 2,
+ "unreadable_answers": 0,
+ "length_outs": 0,
+ "mean_completion_tokens": 980,
+ "median_seconds_per_call": 4.8,
+ "elapsed_minutes": 10.2,
+ "all": {
+  "questions": 198,
+  "solo_rate": 0.859,
+  "plurality_accuracy": 0.864,
+  "reliable": 155,
+  "in_between": 31,
+  "trap": 12,
+  "no_answer": 0,
+  "some_but_not_all_correct": 42
+ },
+ "by_domain": {
+  "Biology": {
+   "questions": 19,
+   "solo_rate": 0.743,
+   "plurality_accuracy": 0.737,
+   "reliable": 13,
+   "in_between": 5,
+   "trap": 1,
+   "no_answer": 0,
+   "some_but_not_all_correct": 4
+  },
+  "Chemistry": {
+   "questions": 93,
+   "solo_rate": 0.79,
+   "plurality_accuracy": 0.796,
+   "reliable": 60,
+   "in_between": 25,
+   "trap": 8,
+   "no_answer": 0,
+   "some_but_not_all_correct": 35
+  },
+  "Physics": {
+   "questions": 86,
+   "solo_rate": 0.959,
+   "plurality_accuracy": 0.965,
+   "reliable": 82,
+   "in_between": 1,
+   "trap": 3,
+   "no_answer": 0,
+   "some_but_not_all_correct": 3
+  }
+ },
+ "if_the_model_guessed": {
+  "reliable": 0.0,
+  "trap": 0.012,
+  "in_between": 0.988,
+  "some_but_not_all_correct": 0.901,
+  "solo_rate": 0.25
+ }
+}

@@ -1,0 +1,35 @@
+# Planning template, NOT a registered live experiment. Read docs/token_confirmation.md.
+protocol = "arc_token_confirmation_v1.0.0"
+condition_id = "arc25_tokens_example"
+seed = 2026092701
+execution_ready = false
+output_dir = "../evo_blackboard_artifacts/arc25_tokens_example"
+split_path = "evo_blackboard/configs/token_confirmation/split_example.json"
+data_root = "data/arc_agi_1"
+benchmark = "arc_agi_1"
+dataset_split = "evaluation"
+agents = 25
+proposers = 13
+# Illustrative ceilings only: choose on development data, then pass preflight.
+budgets = [2000000, 4000000]
+primary_budget = 2000000
+study_token_limit = 1000000000000
+replicates = 15
+bootstrap_samples = 10000
+max_rationale_chars = 300
+max_invalid_fraction = 0.10
+
+[worker]
+model = "openai/gpt-6-luna"
+provider = "REPLACE_WITH_CONFIRMED_PROVIDER"
+effort = "medium"
+temperature = 0.0
+top_p = 1.0
+concurrency = 1
+timeout = 900
+max_completion_tokens = 32768
+
+[checkpoint]
+format = "durable_v1"
+wall_time_seconds = 172800
+safety_margin_seconds = 1800

@@ -1,0 +1,334 @@
+{
+ "luna_stages": {
+  "calib": {
+   "label": "calibration (solo, 229 tasks)",
+   "runs": 1,
+   "calls": 916,
+   "input_M": 4.580444,
+   "output_M": 6.120327,
+   "cost_luna": 3.5182078999999997,
+   "slowest_run_hours": 0.5333333333333333
+  },
+  "curve10": {
+   "label": "reward curve, 10 agents (158 tasks x 3 pools)",
+   "runs": 3,
+   "calls": 19910,
+   "input_M": 113.456843,
+   "output_M": 100.207023,
+   "cost_luna": 61.449195800000005,
+   "slowest_run_hours": 3.9833333333333334
+  },
+  "confirm10": {
+   "label": "cell confirmation, 10 agents (64 tasks x 10 pools)",
+   "runs": 3,
+   "calls": 12801,
+   "input_M": 79.91134,
+   "output_M": 64.846992,
+   "cost_luna": 40.41463,
+   "slowest_run_hours": 2.95
+  },
+  "evo10": {
+   "label": "evolution, 10 agents (A11, 16 runs)",
+   "runs": 16,
+   "calls": 69261,
+   "input_M": 458.457267,
+   "output_M": 329.717839,
+   "cost_luna": 210.7046462,
+   "slowest_run_hours": 4.070555555555556
+  },
+  "curve25": {
+   "label": "reward curve, 25 agents (A12)",
+   "runs": 6,
+   "calls": 48355,
+   "input_M": 381.865422,
+   "output_M": 245.542532,
+   "cost_luna": 160.9578082,
+   "slowest_run_hours": 3.183333333333333
+  },
+  "evo25": {
+   "label": "evolution, 25 agents (A13, 16 runs)",
+   "runs": 16,
+   "calls": 160562,
+   "input_M": 1384.316647,
+   "output_M": 776.272394,
+   "cost_luna": 526.5678617,
+   "slowest_run_hours": 7.223
+  },
+  "map50": {
+   "label": "reward map, 50 agents (A14, incl. second look)",
+   "runs": 8,
+   "calls": 141262,
+   "input_M": 1424.200786,
+   "output_M": 715.128963,
+   "cost_luna": 499.9845601,
+   "slowest_run_hours": 4.833333333333333
+  },
+  "evo50": {
+   "label": "evolution, 50 agents (A15, 16 runs)",
+   "runs": 16,
+   "calls": 355147,
+   "input_M": 4424.319143,
+   "output_M": 1713.754197,
+   "cost_luna": 1299.3090128,
+   "slowest_run_hours": 20.86438888888889
+  }
+ },
+ "luna_reference_on_screen_tasks": {
+  "calls": 1200,
+  "prompt": 4010.45,
+  "output": 4488.0175,
+  "seconds": 46.08335833333334
+ },
+ "models": {
+  "gemma": {
+   "model": "google/gemma-4-31b-it",
+   "prices": [
+    0.14,
+    0.4
+   ],
+   "screen": {
+    "records": 168,
+    "slots": 160,
+    "length_outs": 0,
+    "answered_share": 1.0,
+    "prompt_per_slot": 3961.65,
+    "output_per_slot": 9172.81875,
+    "seconds_per_slot": 267.729375,
+    "complete": true,
+    "tasks": [
+     "0c9aba6e_00",
+     "103eff5b_00",
+     "13713586_00",
+     "14754a24_00",
+     "15663ba9_00",
+     "18419cfa_00",
+     "195ba7dc_00",
+     "25094a63_00",
+     "3391f8c0_00",
+     "3490cc26_00",
+     "34b99a2b_00",
+     "40f6cd08_00",
+     "414297c0_00",
+     "42a15761_00",
+     "5a5a2103_00",
+     "5ffb2104_00",
+     "60a26a3e_00",
+     "62ab2642_00",
+     "67636eac_00",
+     "712bf12e_00",
+     "73c3b0d8_00",
+     "7d1f7ee8_00",
+     "845d6e51_00",
+     "8cb8642d_00",
+     "94133066_00",
+     "9b365c51_00",
+     "9caba7c3_00",
+     "a57f2f04_00",
+     "aa300dc3_00",
+     "ac0c5833_00",
+     "aee291af_00",
+     "b20f7c8b_00",
+     "c87289bb_00",
+     "c97c0139_00",
+     "cd3c21df_00",
+     "df8cc377_00",
+     "e345f17b_00",
+     "e9b4f6fc_00",
+     "f5aa3634_00",
+     "fd096ab6_00"
+    ],
+    "luna_reference_same_tasks": {
+     "calls": 1200,
+     "prompt": 4010.45,
+     "output": 4488.0175,
+     "seconds": 46.08335833333334
+    }
+   },
+   "ratios_to_luna": {
+    "input": 0.9878317894500618,
+    "output": 2.043846475643199,
+    "time": 5.809675871785241
+   },
+   "stages": {
+    "calib": {
+     "cost": 5.637062654512977,
+     "hours": 3.0984937982854617
+    },
+    "curve10": {
+     "cost": 97.61378699174506,
+     "hours": 23.141875555944544
+    },
+    "confirm10": {
+     "cost": 64.06637310064241,
+     "hours": 17.13854382176646
+    },
+    "evo10": {
+     "cost": 332.96007002131597,
+     "hours": 23.64860839587248
+    },
+    "curve25": {
+     "cost": 253.5511278995538,
+     "hours": 18.49413485851635
+    },
+    "evo25": {
+     "cost": 826.0787173264163,
+     "hours": 41.9632888219048
+    },
+    "map50": {
+     "cost": 781.6074377990493,
+     "hours": 28.080100046961995
+    },
+    "evo50": {
+     "cost": 2012.9278237207757,
+     "hours": 121.21533670732185
+    }
+   },
+   "packages": {
+    "10 agents": {
+     "cost": 500.2772927682164,
+     "hours_if_sequential": 67.02752157186895
+    },
+    "10 and 25 agents": {
+     "cost": 1579.9071379941865,
+     "hours_if_sequential": 127.48494525229009
+    },
+    "10, 25 and 50 agents": {
+     "cost": 4374.442399514011,
+     "hours_if_sequential": 276.7803820065739
+    }
+   }
+  },
+  "qwen": {
+   "model": "qwen/qwen3.8-flash",
+   "prices": [
+    0.15,
+    0.47
+   ],
+   "screen": {
+    "records": 251,
+    "slots": 160,
+    "length_outs": 167,
+    "answered_share": 0.525,
+    "prompt_per_slot": 3756.1290922619046,
+    "output_per_slot": 44402.35625,
+    "seconds_per_slot": 722.50125,
+    "complete": true,
+    "tasks": [
+     "0c9aba6e_00",
+     "103eff5b_00",
+     "13713586_00",
+     "14754a24_00",
+     "15663ba9_00",
+     "18419cfa_00",
+     "195ba7dc_00",
+     "25094a63_00",
+     "3391f8c0_00",
+     "3490cc26_00",
+     "34b99a2b_00",
+     "40f6cd08_00",
+     "414297c0_00",
+     "42a15761_00",
+     "5a5a2103_00",
+     "5ffb2104_00",
+     "60a26a3e_00",
+     "62ab2642_00",
+     "67636eac_00",
+     "712bf12e_00",
+     "73c3b0d8_00",
+     "7d1f7ee8_00",
+     "845d6e51_00",
+     "8cb8642d_00",
+     "94133066_00",
+     "9b365c51_00",
+     "9caba7c3_00",
+     "a57f2f04_00",
+     "aa300dc3_00",
+     "ac0c5833_00",
+     "aee291af_00",
+     "b20f7c8b_00",
+     "c87289bb_00",
+     "c97c0139_00",
+     "cd3c21df_00",
+     "df8cc377_00",
+     "e345f17b_00",
+     "e9b4f6fc_00",
+     "f5aa3634_00",
+     "fd096ab6_00"
+    ],
+    "luna_reference_same_tasks": {
+     "calls": 1200,
+     "prompt": 4010.45,
+     "output": 4488.0175,
+     "seconds": 46.08335833333334
+    }
+   },
+   "ratios_to_luna": {
+    "input": 0.9365854435940867,
+    "output": 9.893534561752489,
+    "time": 15.678137968460414
+   },
+   "stages": {
+    "calib": {
+     "cost": 29.102779927091333,
+     "hours": 8.361673583178888
+    },
+    "curve10": {
+     "cost": 481.8980774734794,
+     "hours": 62.45124957436732
+    },
+    "confirm10": {
+     "cost": 312.7625692648276,
+     "hours": 46.25050700695822
+    },
+    "evo10": {
+     "cost": 1597.5828332305553,
+     "hours": 63.81873160828303
+    },
+    "curve25": {
+     "cost": 1195.4106969080085,
+     "hours": 49.90873919959898
+    },
+    "evo25": {
+     "cost": 3804.1161700412476,
+     "hours": 113.24319054618957
+    },
+    "map50": {
+     "cost": 3525.4048211672653,
+     "hours": 75.77766684755866
+    },
+    "evo50": {
+     "cost": 8590.453533905174,
+     "hours": 327.1147676276125
+    }
+   },
+   "packages": {
+    "10 agents": {
+     "cost": 2421.3462598959536,
+     "hours_if_sequential": 180.88216177278747
+    },
+    "10 and 25 agents": {
+     "cost": 7420.87312684521,
+     "hours_if_sequential": 344.034091518576
+    },
+    "10, 25 and 50 agents": {
+     "cost": 19536.73148191765,
+     "hours_if_sequential": 746.9265259937472
+    }
+   }
+  }
+ },
+ "luna_packages": {
+  "10 agents": {
+   "cost": 316.08667990000004,
+   "hours_if_sequential": 11.537222222222223
+  },
+  "10 and 25 agents": {
+   "cost": 1003.6123498,
+   "hours_if_sequential": 21.943555555555555
+  },
+  "10, 25 and 50 agents": {
+   "cost": 2802.9059227,
+   "hours_if_sequential": 47.64127777777778
+  }
+ }
+}

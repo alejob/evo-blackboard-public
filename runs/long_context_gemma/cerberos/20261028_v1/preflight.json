@@ -1,0 +1,12 @@
+{
+  "boards": 592,
+  "boards_sha256": "77f0c3fe88665ddb6c1c6b9882120d18a0bf546cff3a070ab06a601520d9ac04",
+  "calls_checked": 1184,
+  "largest_namespace": "arc1/40f6cd08_00/10/a42_one_context/blind/0",
+  "max_model_len": 90112,
+  "max_prompt_tokens": 22062,
+  "output_budget": 65536,
+  "overflows": [],
+  "plan_sha256": "e06ac2375159c9ea4f2b49e20fb8aa5ff97da6e866bd2f1161023a0be3394f34",
+  "tasks": 37
+}

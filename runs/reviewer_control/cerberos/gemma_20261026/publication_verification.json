@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-27",
+  "independent_static_review": {
+    "passed": true,
+    "security_concerns": [],
+    "logic_errors": []
+  },
+  "focused_offline_tests": {
+    "passed": 60,
+    "live_model_calls": 0
+  },
+  "source_host_historical_deployments": "not modified; local reliability fixes apply to future deployments",
+  "corrections": [
+    "GPQA length-outs count as failed answers while preserving usage; no actual length-outs in completed GPQA run",
+    "A39 per-source failure count derived from durable records; historical ARC2 one-failure correction recorded separately, no accuracy change",
+    "Launch-token acknowledgement, live readiness selection and bounded unacknowledged helpers prevent stale resume metadata shutdown/retention",
+    "GPQA preparer overlays and hashes matching shared helper in new root; parent remains unchanged"
+  ],
+  "future_runner_sha256": {
+    "scripts/cerberos/a39_durable.py": "69fe938a04a9b29c8c0fdc42e95befde93e9fee15ce7a81a24cb0e6c5a77e4e2",
+    "scripts/cerberos/reviewer_control.py": "3934ab3162a3f9f5a78e5767e85d9cedfdacedf4e2fb8b378b400de89954cbad",
+    "scripts/gpqa/durable_solo.py": "220496ec1c4fc6cd1baf7bea3a7febd20af73c605f84bf9c6f26b2767d4f3c4d",
+    "scripts/gpqa/prepare_durable.py": "8cf5d03abaedd7fa5375694338fe9c77bd73a9b4e141e69c39032d8661a3df9c"
+  },
+  "full_offline_suite": {
+    "passed": 924,
+    "skipped": 61,
+    "deselected": 1,
+    "seconds": 128.21,
+    "excluded_markers": [
+      "live_api",
+      "live_ollama"
+    ]
+  }
+}

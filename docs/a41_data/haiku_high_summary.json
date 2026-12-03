@@ -1,0 +1,36 @@
+{
+ "model_set": "haiku",
+ "setting": "high",
+ "effort": "high",
+ "reasoning": null,
+ "max_tokens": 65536,
+ "model": "anthropic/claude-haiku-5.5",
+ "mode": "live",
+ "parts": [
+  "natural"
+ ],
+ "boards": 468,
+ "tasks": 39,
+ "calls": 468,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean": {
+  "long_correct": 0.5812,
+  "board_correct": 0.5043,
+  "judge1_correct": 0.4145
+ },
+ "completion_tokens": {
+  "long_mean": 13254,
+  "long_max": 46912,
+  "board_five_judges_mean": 38547,
+  "judge1_medium_mean": 7776
+ },
+ "cost_usd_incl_length_outs": 1.7652,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a41/haiku_high/batch_ledger.jsonl\", \"cache\": \"runs/a41/haiku_high/cache\", \"sync_below\": 50}",
+ "elapsed_minutes": 9.5
+}

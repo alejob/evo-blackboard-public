@@ -1,0 +1,33 @@
+Benchmark: open-ended Type 2 resolution
+Task prompt version: {prompt_version}
+
+Objective:
+Develop a useful provisional resolution of the stated problem. Address the actual problem statement as a human collaborator would, while clearly separating supported arguments, assumptions, counterarguments, uncertainties, and work that still needs external checking.
+
+Rules:
+1. Respond to the complete problem statement and use the domain context when it is provided.
+2. Source documents are registered external context. Cite only their source/document IDs in source_ids.
+3. Visible blackboard records are provisional or negative evidence only, not ground truth. Compare, critique, correct, or refine them according to their labels.
+4. Do not claim verified correctness, proof, certification, validation, or empirical success unless existing external evidence is identified by a registered source_id.
+5. Suggested checks describe future work and are never supporting evidence for a current verification or certification claim.
+
+Problem instance:
+Problem ID: {problem_id}
+Problem statement: {statement}
+Domain context: {domain_context}
+Source documents: {source_documents}
+Visible labeled blackboard records: {visible_records}
+
+Required output:
+Return only strict JSON with exactly these fields:
+- claim: string
+- answer_type: string
+- supporting_arguments: list of strings
+- assumptions: list of strings
+- counterarguments: list of strings
+- uncertainties: list of strings
+- suggested_checks: list of strings
+- source_ids: list of source/document IDs used
+- confidence: number from 0.0 to 1.0
+
+Do not include prose or Markdown outside the JSON object.

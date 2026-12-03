@@ -1,0 +1,143 @@
+{
+ "note": "A27 analysis (registration: docs/exploratory_a27_natural_adversary_evolution_2026-10-05.md; fake-tested before any",
+ "seeds": [
+  127101,
+  127102,
+  127103,
+  127104,
+  127105,
+  127106,
+  127107,
+  127108,
+  127109,
+  127110,
+  127111,
+  127112,
+  127113,
+  127114,
+  127115,
+  127116,
+  127117,
+  127118,
+  127119,
+  127120,
+  127121,
+  127122,
+  127123,
+  127124
+ ],
+ "Reliable": {
+  "mean_S": 0.4975,
+  "S_seed_bootstrap_95": [
+   0.3507,
+   0.6463
+  ],
+  "mean_control_share": 0.4727,
+  "mean_D": 0.0248,
+  "final_at_or_above_75": 11,
+  "final_at_or_below_25": 10,
+  "selection_share_by_generation": [
+   0.5,
+   0.472,
+   0.479,
+   0.503,
+   0.531,
+   0.49,
+   0.51,
+   0.497
+  ],
+  "control_share_by_generation": [
+   0.5,
+   0.441,
+   0.517,
+   0.524,
+   0.472,
+   0.472,
+   0.472,
+   0.41
+  ],
+  "selection_minus_control_accuracy": -0.0015
+ },
+ "Trap": {
+  "mean_S": 0.8963,
+  "S_seed_bootstrap_95": [
+   0.8735,
+   0.9177
+  ],
+  "mean_control_share": 0.5164,
+  "mean_D": 0.38,
+  "final_at_or_above_75": 23,
+  "final_at_or_below_25": 0,
+  "selection_share_by_generation": [
+   0.5,
+   0.809,
+   0.865,
+   0.91,
+   0.924,
+   0.944,
+   0.91,
+   0.913
+  ],
+  "control_share_by_generation": [
+   0.5,
+   0.51,
+   0.507,
+   0.552,
+   0.576,
+   0.5,
+   0.49,
+   0.479
+  ],
+  "selection_minus_control_accuracy": 0.0324
+ },
+ "primary": {
+  "rule": "mean over seeds of S(Trap) - S(Reliable), seeds paired; met if it exceeds 0.1637 (A25-bank null, 95th percentile)",
+  "estimate": 0.3988,
+  "T": 0.1637,
+  "met": true,
+  "seeds_with_Trap_above_Reliable": 21,
+  "seeds": 24
+ },
+ "D_contrast": 0.3552,
+ "live_payoff": {
+  "Reliable": {
+   "pairs": 6804,
+   "advocate_minus_plain": [
+    -0.0024,
+    -0.0058,
+    0.0014
+   ],
+   "share_leader_wrong": 0.005,
+   "advocate_minus_plain_leader_right": [
+    -0.0021,
+    -0.005,
+    0.001
+   ],
+   "advocate_minus_plain_leader_wrong": [
+    -0.0645,
+    -0.3158,
+    0.1579
+   ]
+  },
+  "Trap": {
+   "pairs": 6804,
+   "advocate_minus_plain": [
+    0.0814,
+    0.0288,
+    0.1414
+   ],
+   "share_leader_wrong": 0.836,
+   "advocate_minus_plain_leader_right": [
+    0.115,
+    0.0532,
+    0.178
+   ],
+   "advocate_minus_plain_leader_wrong": [
+    0.0749,
+    0.0234,
+    0.1435
+   ]
+  }
+ },
+ "failed_calls": 0
+}

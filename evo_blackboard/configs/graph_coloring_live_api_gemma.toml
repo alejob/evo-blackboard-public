@@ -1,0 +1,48 @@
+experiment_type = "graph_coloring_evolution"
+seed = 20260624
+output_dir = "runs/graph_coloring_live_api_gemma"
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260624
+evolution_count = 5
+held_out_count = 5
+
+[worker]
+backend = "api"
+model_tag = "google/gemma-3-4b-it"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 1
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+timeout = 120
+api_key_env = "OPENROUTER_API_KEY"
+seed = 20260624
+
+[ga]
+population_size = 5
+generations = 2
+max_generations = 2
+early_stopping_enabled = false
+convergence_patience_generations = 3
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "scalar"
+min_nodes = 1
+max_nodes = 6
+fixed_node_count = false
+edge_probability = 0.35
+seed = 20260624
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 4096
+transitive_visibility = false
+seed = 20260624
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 4096
+comparable = true
+seed = 20260624

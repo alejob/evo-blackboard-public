@@ -1,0 +1,32 @@
+{
+ "model_set": "haiku",
+ "setting": "high",
+ "effort": "high",
+ "max_tokens": 65536,
+ "mode": "live",
+ "boards": 447,
+ "split_boards": 290,
+ "tasks": 39,
+ "new_calls": 2900,
+ "failed_after_retry": 0,
+ "retried": 4,
+ "length_outs": 4,
+ "mean": {
+  "first_correct": 0.7315,
+  "second_correct": 0.7696,
+  "ten_correct": 0.7494,
+  "chair_correct": 0.7427,
+  "first_any_correct": 0.8971
+ },
+ "output_tokens_mean": {
+  "second_round": 12916,
+  "extra_judge": 14087
+ },
+ "cost_usd_incl_length_outs": 11.2152,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a44/haiku/batch_ledger.jsonl\", \"cache\": \"runs/a44/haiku/cache\", \"sync_below\": 50}",
+ "elapsed_minutes": 21.4
+}

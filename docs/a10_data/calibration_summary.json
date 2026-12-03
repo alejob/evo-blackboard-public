@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-6-luna",
+ "provider": null,
+ "effort": "medium",
+ "max_tokens": 32768,
+ "calls": 916,
+ "failed_after_retry": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "cost_usd_incl_length_outs": 3.52,
+ "arc1": {
+  "tasks": 62,
+  "mean_solo": 0.121,
+  "never": 44,
+  "always": 2,
+  "in_between": 16
+ },
+ "arc2": {
+  "tasks": 167,
+  "mean_solo": 0.069,
+  "never": 138,
+  "always": 3,
+  "in_between": 26
+ }
+}

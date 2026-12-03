@@ -1,0 +1,14 @@
+study_id = "gc_topology_quality_then_efficiency_ollama_medusa_7gpu_100k_prompt_v3_n10_pilot"
+provider_condition_id = "ollama.gemma3-4b.medusa-7xrtx2070s.2parallel.budget100000.graph-prompt-v3.fixed-n10.quality-then-efficiency-v1"
+design_tier = "pilot"
+experiment_config = "../graph_coloring_topology_experiment_ollama_medusa_quality_then_efficiency_v1.toml"
+output_dir = "runs/gc_topology_quality_then_efficiency_ollama_medusa_7gpu_100k_prompt_v3_n10_pilot"
+replicate_seeds = [210001, 220001, 230001, 240001, 250001]
+
+[analysis]
+primary_endpoint = "paired_exact_verified_accuracy_difference"
+confidence_level = 0.95
+bootstrap_samples = 10000
+bootstrap_seed = 790210
+minimum_meaningful_accuracy_difference = 0.05
+decision_rule = "ci_lower_above_zero_and_point_estimate_meets_minimum_effect"

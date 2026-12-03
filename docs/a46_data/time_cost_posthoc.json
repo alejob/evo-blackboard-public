@@ -1,0 +1,441 @@
+{
+ "status": "post hoc, NOT registered; computed after A46's results with the registered bootstrap",
+ "write_up": "docs/exploratory_a46_time_cost_posthoc_2026-10-29.md",
+ "draws": 10000,
+ "seed": 20261026,
+ "price_per_million_dollars": {
+  "input": 0.1,
+  "output": 0.5
+ },
+ "wait_proxy": "completion tokens on the critical path: group = max over its judges that answered, conversation = sum over its turns; not seconds",
+ "complete_boards": "all four of A43's new deep judges answered (A41's long judge always did) and the conversation answered at least one turn",
+ "failures": {
+  "haiku": {
+   "a43_new_deep_judges": {
+    "failed_records": 0,
+    "failed_record_tokens": 0,
+    "first_attempts_failed": 0,
+    "recovered_on_retry": 0,
+    "not_recovered": 0
+   },
+   "a46_conversation_turns": {
+    "failed_records": 0,
+    "failed_record_tokens": 0,
+    "first_attempts_failed": 0,
+    "recovered_on_retry": 0,
+    "not_recovered": 0
+   },
+   "by_part": {
+    "natural": {
+     "boards_by_new_deep_judges_answered": {
+      "4": 468
+     },
+     "boards_without_a_conversation_answer": 0
+    }
+   }
+  },
+  "luna": {
+   "a43_new_deep_judges": {
+    "failed_records": 615,
+    "failed_record_tokens": 0,
+    "first_attempts_failed": 343,
+    "recovered_on_retry": 71,
+    "not_recovered": 272
+   },
+   "a46_conversation_turns": {
+    "failed_records": 41,
+    "failed_record_tokens": 0,
+    "first_attempts_failed": 38,
+    "recovered_on_retry": 35,
+    "not_recovered": 3
+   },
+   "by_part": {
+    "natural": {
+     "boards_by_new_deep_judges_answered": {
+      "0": 43,
+      "2": 2,
+      "3": 5,
+      "4": 590
+     },
+     "boards_without_a_conversation_answer": 1
+    },
+    "planted": {
+     "boards_by_new_deep_judges_answered": {
+      "0": 22,
+      "3": 3,
+      "4": 167
+     },
+     "boards_without_a_conversation_answer": 0
+    }
+   }
+  }
+ },
+ "sets": {
+  "haiku_natural": {
+   "all_boards": {
+    "boards": 468,
+    "tasks": 39,
+    "accuracy_group_minus_conversation": {
+     "mean": 0.062,
+     "ci95": [
+      -0.0192,
+      0.1474
+     ],
+     "tasks_positive": 18,
+     "tasks_negative": 11
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 17584.4,
+     "conversation_mean": 22434.6,
+     "ratio_conversation_over_group": {
+      "mean": 1.2758,
+      "ci95": [
+       1.192,
+       1.3703
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.7863,
+      "ci95": [
+       0.7201,
+       0.8462
+      ],
+      "tasks_positive": 39,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.3396,
+     "ci95": [
+      0.3173,
+      0.3652
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.4641,
+     "ci95": [
+      4.1293,
+      4.9102
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 3.7612,
+     "conversation": 3.1676
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": -0.5936,
+     "ci95": [
+      -0.8516,
+      -0.36
+     ],
+     "tasks_positive": 9,
+     "tasks_negative": 30
+    }
+   },
+   "complete_boards": {
+    "boards": 468,
+    "tasks": 39,
+    "accuracy_group_minus_conversation": {
+     "mean": 0.062,
+     "ci95": [
+      -0.0192,
+      0.1474
+     ],
+     "tasks_positive": 18,
+     "tasks_negative": 11
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 17584.4,
+     "conversation_mean": 22434.6,
+     "ratio_conversation_over_group": {
+      "mean": 1.2758,
+      "ci95": [
+       1.192,
+       1.3703
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.7863,
+      "ci95": [
+       0.7201,
+       0.8462
+      ],
+      "tasks_positive": 39,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.3396,
+     "ci95": [
+      0.3173,
+      0.3652
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.4641,
+     "ci95": [
+      4.1293,
+      4.9102
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 3.7612,
+     "conversation": 3.1676
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": -0.5936,
+     "ci95": [
+      -0.8516,
+      -0.36
+     ],
+     "tasks_positive": 9,
+     "tasks_negative": 30
+    }
+   }
+  },
+  "luna_natural": {
+   "all_boards": {
+    "boards": 640,
+    "tasks": 64,
+    "accuracy_group_minus_conversation": {
+     "mean": 0.0141,
+     "ci95": [
+      -0.0297,
+      0.0578
+     ],
+     "tasks_positive": 23,
+     "tasks_negative": 19
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 12845.3,
+     "conversation_mean": 23925.6,
+     "ratio_conversation_over_group": {
+      "mean": 1.8626,
+      "ci95": [
+       1.7366,
+       2.0053
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.9359,
+      "ci95": [
+       0.9047,
+       0.9641
+      ],
+      "tasks_positive": 64,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.5473,
+     "ci95": [
+      0.5193,
+      0.5782
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.4257,
+     "ci95": [
+      4.0244,
+      4.9376
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 2.5792,
+     "conversation": 2.9366
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": 0.3574,
+     "ci95": [
+      0.2366,
+      0.4762
+     ],
+     "tasks_positive": 54,
+     "tasks_negative": 10
+    }
+   },
+   "complete_boards": {
+    "boards": 589,
+    "tasks": 60,
+    "accuracy_group_minus_conversation": {
+     "mean": 0.0204,
+     "ci95": [
+      -0.024,
+      0.0658
+     ],
+     "tasks_positive": 23,
+     "tasks_negative": 16
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 13090.6,
+     "conversation_mean": 24997.9,
+     "ratio_conversation_over_group": {
+      "mean": 1.9096,
+      "ci95": [
+       1.7883,
+       2.0458
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.9372,
+      "ci95": [
+       0.9048,
+       0.966
+      ],
+      "tasks_positive": 60,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.5443,
+     "ci95": [
+      0.5194,
+      0.5706
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.4399,
+     "ci95": [
+      4.0347,
+      4.9658
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 2.7141,
+     "conversation": 3.1046
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": 0.3905,
+     "ci95": [
+      0.275,
+      0.5069
+     ],
+     "tasks_positive": 50,
+     "tasks_negative": 10
+    }
+   }
+  },
+  "luna_planted": {
+   "all_boards": {
+    "boards": 192,
+    "tasks": 64,
+    "accuracy_group_minus_conversation": {
+     "mean": -0.0573,
+     "ci95": [
+      -0.1354,
+      0.0156
+     ],
+     "tasks_positive": 13,
+     "tasks_negative": 18
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 12588.6,
+     "conversation_mean": 23542.7,
+     "ratio_conversation_over_group": {
+      "mean": 1.8702,
+      "ci95": [
+       1.6927,
+       2.0581
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.9427,
+      "ci95": [
+       0.901,
+       0.974
+      ],
+      "tasks_positive": 64,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.5872,
+     "ci95": [
+      0.544,
+      0.6338
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.4246,
+     "ci95": [
+      4.0072,
+      4.9739
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 2.3813,
+     "conversation": 2.844
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": 0.4627,
+     "ci95": [
+      0.3196,
+      0.6
+     ],
+     "tasks_positive": 55,
+     "tasks_negative": 9
+    }
+   },
+   "complete_boards": {
+    "boards": 167,
+    "tasks": 57,
+    "accuracy_group_minus_conversation": {
+     "mean": -0.0299,
+     "ci95": [
+      -0.103,
+      0.0427
+     ],
+     "tasks_positive": 12,
+     "tasks_negative": 14
+    },
+    "wait_proxy_tokens": {
+     "group_mean": 12829.0,
+     "conversation_mean": 24489.7,
+     "ratio_conversation_over_group": {
+      "mean": 1.9089,
+      "ci95": [
+       1.7131,
+       2.1183
+      ]
+     },
+     "share_conversation_longer": {
+      "mean": 0.9341,
+      "ci95": [
+       0.8896,
+       0.9706
+      ],
+      "tasks_positive": 57,
+      "tasks_negative": 0
+     }
+    },
+    "output_tokens_ratio_conversation_over_group": {
+     "mean": 0.5615,
+     "ci95": [
+      0.5195,
+      0.6057
+     ]
+    },
+    "input_tokens_ratio_conversation_over_group": {
+     "mean": 4.3726,
+     "ci95": [
+      3.9851,
+      4.88
+     ]
+    },
+    "price_cents_per_board_mean": {
+     "group": 2.5999,
+     "conversation": 3.0565
+    },
+    "price_cents_per_board_conversation_minus_group": {
+     "mean": 0.4567,
+     "ci95": [
+      0.2857,
+      0.6203
+     ],
+     "tasks_positive": 48,
+     "tasks_negative": 9
+    }
+   }
+  }
+ }
+}

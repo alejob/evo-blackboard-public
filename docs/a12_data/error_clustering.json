@@ -1,0 +1,310 @@
+{
+ "arc1_25": {
+  "agents": 25,
+  "pools_with_correct": 247,
+  "tasks": 88,
+  "voting_trapped": [
+   0.3,
+   0.216,
+   0.39
+  ],
+  "top_wrong_share": [
+   0.352,
+   0.303,
+   0.403
+  ],
+  "by_band": {
+   "0.00-0.10": {
+    "tasks_trapped": 16,
+    "pools_trapped": 34,
+    "voting_trapped": [
+     0.853,
+     0.742,
+     0.946
+    ],
+    "tasks_top": 27,
+    "top_wrong_share": [
+     0.152,
+     0.112,
+     0.199
+    ]
+   },
+   "0.10-0.30": {
+    "tasks_trapped": 19,
+    "pools_trapped": 54,
+    "voting_trapped": [
+     0.648,
+     0.473,
+     0.821
+    ],
+    "tasks_top": 19,
+    "top_wrong_share": [
+     0.352,
+     0.245,
+     0.464
+    ]
+   },
+   "0.30-0.50": {
+    "tasks_trapped": 11,
+    "pools_trapped": 33,
+    "voting_trapped": [
+     0.273,
+     0.061,
+     0.515
+    ],
+    "tasks_top": 11,
+    "top_wrong_share": [
+     0.404,
+     0.281,
+     0.546
+    ]
+   },
+   "0.50-1.00": {
+    "tasks_trapped": 42,
+    "pools_trapped": 126,
+    "voting_trapped": [
+     0.008,
+     0.0,
+     0.024
+    ],
+    "tasks_top": 41,
+    "top_wrong_share": [
+     0.481,
+     0.409,
+     0.56
+    ]
+   }
+  }
+ },
+ "arc2_25": {
+  "agents": 25,
+  "pools_with_correct": 93,
+  "tasks": 37,
+  "voting_trapped": [
+   0.387,
+   0.253,
+   0.533
+  ],
+  "top_wrong_share": [
+   0.212,
+   0.164,
+   0.27
+  ],
+  "by_band": {
+   "0.00-0.10": {
+    "tasks_trapped": 17,
+    "pools_trapped": 36,
+    "voting_trapped": [
+     0.75,
+     0.571,
+     0.9
+    ],
+    "tasks_top": 39,
+    "top_wrong_share": [
+     0.181,
+     0.131,
+     0.238
+    ]
+   },
+   "0.10-0.30": {
+    "tasks_trapped": 6,
+    "pools_trapped": 15,
+    "voting_trapped": [
+     0.333,
+     0.062,
+     0.643
+    ],
+    "tasks_top": 6,
+    "top_wrong_share": [
+     0.167,
+     0.115,
+     0.216
+    ]
+   },
+   "0.30-0.50": {
+    "tasks_trapped": 7,
+    "pools_trapped": 21,
+    "voting_trapped": [
+     0.19,
+     0.0,
+     0.381
+    ],
+    "tasks_top": 7,
+    "top_wrong_share": [
+     0.34,
+     0.111,
+     0.599
+    ]
+   },
+   "0.50-1.00": {
+    "tasks_trapped": 7,
+    "pools_trapped": 21,
+    "voting_trapped": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tasks_top": 6,
+    "top_wrong_share": [
+     0.311,
+     0.25,
+     0.369
+    ]
+   }
+  }
+ },
+ "arc1_10": {
+  "agents": 10,
+  "pools_with_correct": 225,
+  "tasks": 83,
+  "voting_trapped": [
+   0.271,
+   0.195,
+   0.353
+  ],
+  "top_wrong_share": [
+   0.418,
+   0.365,
+   0.47
+  ],
+  "by_band": {
+   "0.00-0.10": {
+    "tasks_trapped": 11,
+    "pools_trapped": 15,
+    "voting_trapped": [
+     0.867,
+     0.688,
+     1.0
+    ],
+    "tasks_top": 27,
+    "top_wrong_share": [
+     0.186,
+     0.155,
+     0.22
+    ]
+   },
+   "0.10-0.30": {
+    "tasks_trapped": 19,
+    "pools_trapped": 52,
+    "voting_trapped": [
+     0.635,
+     0.471,
+     0.786
+    ],
+    "tasks_top": 19,
+    "top_wrong_share": [
+     0.341,
+     0.261,
+     0.436
+    ]
+   },
+   "0.30-0.50": {
+    "tasks_trapped": 11,
+    "pools_trapped": 32,
+    "voting_trapped": [
+     0.406,
+     0.273,
+     0.567
+    ],
+    "tasks_top": 11,
+    "top_wrong_share": [
+     0.484,
+     0.355,
+     0.612
+    ]
+   },
+   "0.50-1.00": {
+    "tasks_trapped": 42,
+    "pools_trapped": 126,
+    "voting_trapped": [
+     0.016,
+     0.0,
+     0.04
+    ],
+    "tasks_top": 38,
+    "top_wrong_share": [
+     0.631,
+     0.561,
+     0.708
+    ]
+   }
+  }
+ },
+ "arc2_10": {
+  "agents": 10,
+  "pools_with_correct": 85,
+  "tasks": 34,
+  "voting_trapped": [
+   0.529,
+   0.379,
+   0.683
+  ],
+  "top_wrong_share": [
+   0.277,
+   0.229,
+   0.332
+  ],
+  "by_band": {
+   "0.00-0.10": {
+    "tasks_trapped": 14,
+    "pools_trapped": 27,
+    "voting_trapped": [
+     0.889,
+     0.786,
+     1.0
+    ],
+    "tasks_top": 39,
+    "top_wrong_share": [
+     0.231,
+     0.181,
+     0.287
+    ]
+   },
+   "0.10-0.30": {
+    "tasks_trapped": 6,
+    "pools_trapped": 17,
+    "voting_trapped": [
+     0.765,
+     0.556,
+     0.944
+    ],
+    "tasks_top": 6,
+    "top_wrong_share": [
+     0.265,
+     0.21,
+     0.32
+    ]
+   },
+   "0.30-0.50": {
+    "tasks_trapped": 7,
+    "pools_trapped": 20,
+    "voting_trapped": [
+     0.4,
+     0.143,
+     0.722
+    ],
+    "tasks_top": 7,
+    "top_wrong_share": [
+     0.421,
+     0.225,
+     0.653
+    ]
+   },
+   "0.50-1.00": {
+    "tasks_trapped": 7,
+    "pools_trapped": 21,
+    "voting_trapped": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tasks_top": 6,
+    "top_wrong_share": [
+     0.424,
+     0.304,
+     0.582
+    ]
+   }
+  }
+ }
+}

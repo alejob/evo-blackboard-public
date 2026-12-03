@@ -1,0 +1,142 @@
+{
+ "gemma": {
+  "natural": {
+   "boards": 592,
+   "tasks": 37,
+   "accuracy": {
+    "board": 0.6334,
+    "chain_last": 0.5203,
+    "chain_vote": 0.6301,
+    "judge1_alone": 0.4797,
+    "vote_of_5_posted": 0.4122
+   },
+   "primary_board_minus_chain": {
+    "mean": 0.1132,
+    "ci95": [
+     0.0625,
+     0.1655
+    ],
+    "tasks_positive": 23,
+    "tasks_negative": 6
+   },
+   "chain_minus_judge1": {
+    "mean": 0.0405,
+    "ci95": [
+     -0.0101,
+     0.0912
+    ],
+    "tasks_positive": 19,
+    "tasks_negative": 14
+   },
+   "board_minus_chain_vote": {
+    "mean": 0.0034,
+    "ci95": [
+     -0.0253,
+     0.0355
+    ],
+    "tasks_positive": 11,
+    "tasks_negative": 13
+   },
+   "when_reviewer1_wrong": {
+    "boards": 308,
+    "board": 0.3312,
+    "chain_last": 0.3636,
+    "board_minus_chain": {
+     "mean": -0.0325,
+     "ci95": [
+      -0.1036,
+      0.0337
+     ],
+     "tasks_positive": 11,
+     "tasks_negative": 16
+    }
+   },
+   "when_reviewer1_right": {
+    "boards": 284,
+    "board": 0.9613,
+    "chain_last": 0.6901,
+    "board_minus_chain": {
+     "mean": 0.2711,
+     "ci95": [
+      0.1959,
+      0.3603
+     ],
+     "tasks_positive": 29,
+     "tasks_negative": 0
+    }
+   },
+   "reviewer2_keeps_verdict_when_reviewer1_wrong": 0.2014,
+   "reviewer2_corrects_when_reviewer1_wrong": 0.2917,
+   "keeps_verdict_by_position": {
+    "2": 0.4433,
+    "3": 0.4667,
+    "4": 0.4844,
+    "5": 0.5087
+   },
+   "by_correct_posted": {
+    "0": {
+     "boards": 165,
+     "board": 0.303,
+     "chain_last": 0.2364,
+     "judge1": 0.1939,
+     "vote5": 0.0
+    },
+    "1": {
+     "boards": 188,
+     "board": 0.6596,
+     "chain_last": 0.4947,
+     "judge1": 0.4787,
+     "vote5": 0.133
+    },
+    "2": {
+     "boards": 147,
+     "board": 0.7823,
+     "chain_last": 0.7347,
+     "judge1": 0.5918,
+     "vote5": 0.8639
+    },
+    "3": {
+     "boards": 59,
+     "board": 0.9153,
+     "chain_last": 0.7119,
+     "judge1": 0.7797,
+     "vote5": 1.0
+    },
+    "4": {
+     "boards": 29,
+     "board": 0.9655,
+     "chain_last": 0.7586,
+     "judge1": 0.8621,
+     "vote5": 1.0
+    },
+    "5": {
+     "boards": 4,
+     "board": 1.0,
+     "chain_last": 1.0,
+     "judge1": 1.0,
+     "vote5": 1.0
+    }
+   },
+   "by_benchmark": {
+    "arc1": {
+     "boards": 400,
+     "board": 0.5525,
+     "chain_last": 0.49
+    },
+    "arc2": {
+     "boards": 192,
+     "board": 0.8021,
+     "chain_last": 0.5833
+    }
+   },
+   "tokens_per_board": {
+    "board": 78944.1824,
+    "chain": 80405.3801
+   },
+   "failed_calls": {
+    "judges": 0,
+    "reviewers": 0
+   }
+  }
+ }
+}

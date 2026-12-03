@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-6-luna",
+ "provider": null,
+ "pools": 96,
+ "calls": 1920,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "parse_errors": 58,
+ "accuracy": {
+  "pure_sampling_10": 0.031,
+  "5+5_all": 0.062,
+  "5+5_all|everyone": 0.052,
+  "5+5_all_prc": 0.073,
+  "5+5_all_prc|everyone": 0.062,
+  "solo_rate_proposer_format": 0.011
+ },
+ "median_call_seconds": 51.38,
+ "p90_call_seconds": 76.39,
+ "cost_usd": 7.97,
+ "length_outs": 0,
+ "other_failures": [],
+ "transport_retries": 0,
+ "transport_retry_sample": [],
+ "cost_usd_incl_length_outs": 7.97
+}

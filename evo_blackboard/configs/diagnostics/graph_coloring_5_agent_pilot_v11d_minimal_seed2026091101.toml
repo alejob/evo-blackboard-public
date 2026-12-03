@@ -1,0 +1,63 @@
+# V11D pilot: minimal generic scaffold; workers also own repeat avoidance and move count.
+# Declarative only: this file never auto-runs.
+experiment_type = "graph_coloring_two_agent_audit"
+seed = 2026091101
+output_dir = "runs/v11_agent_organized_pilot_v1/v11d_seed2026091101"
+input_prompt_file = "../prompts/v11_agent_organized_input_v1.txt"
+worker_count = 5
+connectivity = { topology = "fully_connected", initiator_node_id = "worker_001" }
+continue_after_verified = false
+context_policy = "causal_frontier_agent_organized_v11d_minimal_v1"
+no_change_retry_limit = 0
+same_parent_stall_exhaustion_limit = 0
+terminate_on_stalled_parents = false
+restart_equal_conflict_min_hamming_distance = 0
+temporary_regression_conflict_limit = 2
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 2026091101
+problem_count = 2
+partition = "held_out"
+
+[benchmark.graph_generator]
+version = "v11_agent_organized_pilot_v1"
+min_nodes = 20
+max_nodes = 20
+color_count = 3
+cross_color_edge_probability = 0.28
+ensure_chromatic_clique = true
+problem_token_budget = 50000000
+problem_max_steps = 100
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 5
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 600
+num_predict = 2048
+num_ctx = 131072
+max_call_attempts = 3
+retry_backoff_seconds = 2.0
+structured_output_policy = "graph_coloring_v11d_minimal_action_v1"
+seed = 2026091101
+
+[execution]
+protocol = "causal_frontier_rounds"
+max_rounds = 100
+max_tokens = 50000000
+transitive_visibility = true
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 5
+worker_concurrency_limit = 5
+seed = 2026091101
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 50000000
+comparable = true
+matching_strategy = "concrete_consumed_target"
+seed = 2026091101

@@ -1,0 +1,8 @@
+{
+  "artifact_root": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1",
+  "returncode": 0,
+  "source_host": "cerberos",
+  "stderr": "",
+  "stdout": "2845",
+  "unix_seconds": 1792446885.3128505
+}

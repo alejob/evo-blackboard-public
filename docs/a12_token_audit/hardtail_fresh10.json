@@ -1,0 +1,737 @@
+{
+ "note": "Hard tail with fresh 10-agent pools: registered follow-up to the A12 selection check (2026-09-27; written and\nfake-tested before the live runs; reads run outputs only, no model calls). Registration and results:\ndocs/a12_token_audit_2026-09-27.md, section 6.",
+ "design": {
+  "fresh runs": {
+   "arc1": "runs/a12/fresh10_hardtail_arc1",
+   "arc2": "runs/a12/fresh10_hardtail_arc2"
+  },
+  "split files": {
+   "arc1": "scripts/a12/fresh10_hardtail_arc1.json",
+   "arc2": "scripts/a12/fresh10_hardtail_arc2.json"
+  },
+  "selecting pools": {
+   "arc1": [
+    "runs/probes/a10_curve_arc1_luna6",
+    "runs/probes/a10_curve_arc1_mid_luna6"
+   ],
+   "arc2": [
+    "runs/probes/a10_curve_arc2_luna6"
+   ]
+  },
+  "25-agent pools": {
+   "arc1": [
+    "runs/a12/curve25_arc1",
+    "runs/a12/curve25_arc1_mid",
+    "runs/a12/rest25_arc1",
+    "runs/a12/rest25_arc1_mid"
+   ],
+   "arc2": [
+    "runs/a12/curve25_arc2",
+    "runs/a12/rest25_arc2"
+   ]
+  },
+  "accuracy": "mean over pools within a task, then over tasks",
+  "bootstrap": "token_by_arm.boot: tasks resampled, B = 10000, seeds 20260927 (ci95), 1 and 2 (ci95_other_seeds)",
+  "token attribution": "voting = the 10 proposal calls; best board = proposal slots 0 to 4 + the 5 deliberators of 5+5_all_prc"
+ },
+ "arc1": {
+  "benchmark": "ARC-AGI-1",
+  "tasks": 24,
+  "fresh run summary (as logged)": {
+   "model": "openai/gpt-6-luna",
+   "pools": 72,
+   "calls": 1440,
+   "failed_after_retry": 0,
+   "retried": 0,
+   "parse_errors": 18,
+   "length_outs": 0,
+   "other_failures": [],
+   "transport_retries": 0,
+   "cost_usd": 6.24,
+   "cost_usd_incl_length_outs": 6.24
+  },
+  "accuracy (task means)": {
+   "fresh 10-agent pools": {
+    "voting": 0.028,
+    "grid_board": 0.028,
+    "best_board": 0.069,
+    "grid_board|everyone": 0.028,
+    "best_board|everyone": 0.069,
+    "solo": 0.017
+   },
+   "selecting 10-agent pools (biased)": {
+    "voting": 0.042,
+    "grid_board": 0.069,
+    "best_board": 0.042,
+    "grid_board|everyone": 0.042,
+    "best_board|everyone": 0.042,
+    "solo": 0.015
+   },
+   "A12 25-agent pools": {
+    "voting": 0.069,
+    "grid_board": 0.111,
+    "best_board": 0.167,
+    "solo": 0.025
+   },
+   "atlas solo rate (the classifying rate)": 0.0117
+  },
+  "counts": {
+   "fresh 10-agent pools": {
+    "pools": 72,
+    "correct pools": {
+     "voting": 2,
+     "grid_board": 2,
+     "best_board": 5,
+     "grid_board|everyone": 2,
+     "best_board|everyone": 5
+    },
+    "correct proposals": 12
+   },
+   "selecting 10-agent pools": {
+    "pools": 72,
+    "correct pools": {
+     "voting": 3,
+     "grid_board": 5,
+     "best_board": 3,
+     "grid_board|everyone": 3,
+     "best_board|everyone": 3
+    },
+    "correct proposals": 11
+   },
+   "A12 25-agent pools": {
+    "pools": 72,
+    "correct pools": {
+     "voting": 5,
+     "grid_board": 8,
+     "best_board": 12
+    },
+    "correct proposals": 45
+   }
+  },
+  "contrasts, fresh 10-agent pools against A12 25-agent pools": {
+   "best board 25 minus best board 10": {
+    "est": 0.097,
+    "ci95": [
+     0.0,
+     0.208
+    ],
+    "ci95_other_seeds": [
+     [
+      0.0,
+      0.208
+     ],
+     [
+      0.0,
+      0.208
+     ]
+    ],
+    "tasks": 24
+   },
+   "voting 25 minus voting 10": {
+    "est": 0.042,
+    "ci95": [
+     -0.028,
+     0.111
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.028,
+      0.111
+     ],
+     [
+      -0.028,
+      0.111
+     ]
+    ],
+    "tasks": 24
+   },
+   "premium growth (b25 - v25) - (b10 - v10)": {
+    "est": 0.056,
+    "ci95": [
+     -0.056,
+     0.181
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.056,
+      0.181
+     ],
+     [
+      -0.056,
+      0.181
+     ]
+    ],
+    "tasks": 24
+   },
+   "best board 10 minus voting 10": {
+    "est": 0.042,
+    "ci95": [
+     -0.014,
+     0.111
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.028,
+      0.111
+     ],
+     [
+      -0.014,
+      0.125
+     ]
+    ],
+    "tasks": 24
+   },
+   "best board 10 minus voting 25": {
+    "est": 0.0,
+    "ci95": [
+     -0.083,
+     0.083
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.083,
+      0.097
+     ],
+     [
+      -0.083,
+      0.097
+     ]
+    ],
+    "tasks": 24
+   },
+   "best board 25 minus voting 25": {
+    "est": 0.097,
+    "ci95": [
+     0.0,
+     0.208
+    ],
+    "ci95_other_seeds": [
+     [
+      0.0,
+      0.208
+     ],
+     [
+      0.0,
+      0.208
+     ]
+    ],
+    "tasks": 24
+   }
+  },
+  "fresh minus selecting 10-agent pools (regression to the mean)": {
+   "voting": {
+    "est": -0.014,
+    "ci95": [
+     -0.069,
+     0.028
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.056,
+      0.028
+     ],
+     [
+      -0.056,
+      0.028
+     ]
+    ],
+    "tasks": 24
+   },
+   "grid_board": {
+    "est": -0.042,
+    "ci95": [
+     -0.083,
+     0.0
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.083,
+      0.0
+     ],
+     [
+      -0.097,
+      0.0
+     ]
+    ],
+    "tasks": 24
+   },
+   "best_board": {
+    "est": 0.028,
+    "ci95": [
+     -0.056,
+     0.125
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.056,
+      0.125
+     ],
+     [
+      -0.056,
+      0.125
+     ]
+    ],
+    "tasks": 24
+   },
+   "grid_board|everyone": {
+    "est": -0.014,
+    "ci95": [
+     -0.069,
+     0.042
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.069,
+      0.042
+     ],
+     [
+      -0.069,
+      0.042
+     ]
+    ],
+    "tasks": 24
+   },
+   "best_board|everyone": {
+    "est": 0.028,
+    "ci95": [
+     -0.056,
+     0.125
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.056,
+      0.125
+     ],
+     [
+      -0.056,
+      0.125
+     ]
+    ],
+    "tasks": 24
+   },
+   "solo": {
+    "est": 0.001,
+    "ci95": [
+     -0.01,
+     0.014
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.01,
+      0.014
+     ],
+     [
+      -0.01,
+      0.014
+     ]
+    ],
+    "tasks": 24
+   },
+   "premium (best board minus voting)": {
+    "est": 0.042,
+    "ci95": [
+     -0.028,
+     0.125
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.028,
+      0.125
+     ],
+     [
+      -0.028,
+      0.125
+     ]
+    ],
+    "tasks": 24
+   }
+  },
+  "tokens per group (thousands)": {
+   "fresh 10-agent pools": {
+    "pools": 72,
+    "voting_in_out_k": [
+     54.2,
+     75.0
+    ],
+    "board_in_out_k": [
+     78.7,
+     70.3
+    ],
+    "voting_total_k": 129.1,
+    "board_total_k": 149.0,
+    "ratio_total": 1.154,
+    "ratio_input": 1.453,
+    "ratio_output": 0.938,
+    "ratio_list_price": 1.003
+   },
+   "A12 25-agent pools (reference)": {
+    "pools": 72,
+    "voting_in_out_k": [
+     135.4,
+     186.1
+    ],
+    "board_in_out_k": [
+     287.6,
+     175.7
+    ],
+    "voting_total_k": 321.5,
+    "board_total_k": 463.3,
+    "ratio_total": 1.441,
+    "ratio_input": 2.124,
+    "ratio_output": 0.944,
+    "ratio_list_price": 1.094
+   }
+  },
+  "cross-check": "ok: selecting-pool and 25-agent accuracy, 25-agent tokens and the within-25 contrast match token_by_arm.json"
+ },
+ "arc2": {
+  "benchmark": "ARC-AGI-2",
+  "tasks": 32,
+  "fresh run summary (as logged)": {
+   "model": "openai/gpt-6-luna",
+   "pools": 96,
+   "calls": 1920,
+   "failed_after_retry": 0,
+   "retried": 0,
+   "parse_errors": 58,
+   "length_outs": 0,
+   "other_failures": [],
+   "transport_retries": 0,
+   "cost_usd": 7.97,
+   "cost_usd_incl_length_outs": 7.97
+  },
+  "accuracy (task means)": {
+   "fresh 10-agent pools": {
+    "voting": 0.031,
+    "grid_board": 0.062,
+    "best_board": 0.073,
+    "grid_board|everyone": 0.052,
+    "best_board|everyone": 0.062,
+    "solo": 0.011
+   },
+   "selecting 10-agent pools (biased)": {
+    "voting": 0.01,
+    "grid_board": 0.052,
+    "best_board": 0.031,
+    "grid_board|everyone": 0.042,
+    "best_board|everyone": 0.031,
+    "solo": 0.014
+   },
+   "A12 25-agent pools": {
+    "voting": 0.031,
+    "grid_board": 0.083,
+    "best_board": 0.083,
+    "solo": 0.013
+   },
+   "atlas solo rate (the classifying rate)": 0.0081
+  },
+  "counts": {
+   "fresh 10-agent pools": {
+    "pools": 96,
+    "correct pools": {
+     "voting": 3,
+     "grid_board": 6,
+     "best_board": 7,
+     "grid_board|everyone": 5,
+     "best_board|everyone": 6
+    },
+    "correct proposals": 11
+   },
+   "selecting 10-agent pools": {
+    "pools": 96,
+    "correct pools": {
+     "voting": 1,
+     "grid_board": 5,
+     "best_board": 3,
+     "grid_board|everyone": 4,
+     "best_board|everyone": 3
+    },
+    "correct proposals": 13
+   },
+   "A12 25-agent pools": {
+    "pools": 96,
+    "correct pools": {
+     "voting": 3,
+     "grid_board": 8,
+     "best_board": 8
+    },
+    "correct proposals": 32
+   }
+  },
+  "contrasts, fresh 10-agent pools against A12 25-agent pools": {
+   "best board 25 minus best board 10": {
+    "est": 0.01,
+    "ci95": [
+     -0.021,
+     0.042
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.021,
+      0.042
+     ],
+     [
+      -0.021,
+      0.042
+     ]
+    ],
+    "tasks": 32
+   },
+   "voting 25 minus voting 10": {
+    "est": 0.0,
+    "ci95": [
+     -0.042,
+     0.042
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.042,
+      0.042
+     ],
+     [
+      -0.042,
+      0.042
+     ]
+    ],
+    "tasks": 32
+   },
+   "premium growth (b25 - v25) - (b10 - v10)": {
+    "est": 0.01,
+    "ci95": [
+     0.0,
+     0.031
+    ],
+    "ci95_other_seeds": [
+     [
+      0.0,
+      0.031
+     ],
+     [
+      0.0,
+      0.031
+     ]
+    ],
+    "tasks": 32
+   },
+   "best board 10 minus voting 10": {
+    "est": 0.042,
+    "ci95": [
+     0.0,
+     0.094
+    ],
+    "ci95_other_seeds": [
+     [
+      0.0,
+      0.094
+     ],
+     [
+      0.0,
+      0.094
+     ]
+    ],
+    "tasks": 32
+   },
+   "best board 10 minus voting 25": {
+    "est": 0.042,
+    "ci95": [
+     -0.01,
+     0.104
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.01,
+      0.104
+     ],
+     [
+      -0.01,
+      0.104
+     ]
+    ],
+    "tasks": 32
+   },
+   "best board 25 minus voting 25": {
+    "est": 0.052,
+    "ci95": [
+     0.01,
+     0.104
+    ],
+    "ci95_other_seeds": [
+     [
+      0.01,
+      0.104
+     ],
+     [
+      0.01,
+      0.104
+     ]
+    ],
+    "tasks": 32
+   }
+  },
+  "fresh minus selecting 10-agent pools (regression to the mean)": {
+   "voting": {
+    "est": 0.021,
+    "ci95": [
+     -0.021,
+     0.062
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.021,
+      0.062
+     ],
+     [
+      -0.021,
+      0.062
+     ]
+    ],
+    "tasks": 32
+   },
+   "grid_board": {
+    "est": 0.01,
+    "ci95": [
+     -0.042,
+     0.073
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.042,
+      0.073
+     ],
+     [
+      -0.042,
+      0.073
+     ]
+    ],
+    "tasks": 32
+   },
+   "best_board": {
+    "est": 0.042,
+    "ci95": [
+     -0.01,
+     0.104
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.01,
+      0.104
+     ],
+     [
+      -0.01,
+      0.104
+     ]
+    ],
+    "tasks": 32
+   },
+   "grid_board|everyone": {
+    "est": 0.01,
+    "ci95": [
+     -0.062,
+     0.083
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.062,
+      0.083
+     ],
+     [
+      -0.062,
+      0.083
+     ]
+    ],
+    "tasks": 32
+   },
+   "best_board|everyone": {
+    "est": 0.031,
+    "ci95": [
+     -0.01,
+     0.073
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.01,
+      0.083
+     ],
+     [
+      -0.01,
+      0.073
+     ]
+    ],
+    "tasks": 32
+   },
+   "solo": {
+    "est": -0.002,
+    "ci95": [
+     -0.015,
+     0.009
+    ],
+    "ci95_other_seeds": [
+     [
+      -0.015,
+      0.009
+     ],
+     [
+      -0.015,
+      0.009
+     ]
+    ],
+    "tasks": 32
+   },
+   "premium (best board minus voting)": {
+    "est": 0.021,
+    "ci95": [
+     0.0,
+     0.052
+    ],
+    "ci95_other_seeds": [
+     [
+      0.0,
+      0.052
+     ],
+     [
+      0.0,
+      0.052
+     ]
+    ],
+    "tasks": 32
+   }
+  },
+  "tokens per group (thousands)": {
+   "fresh 10-agent pools": {
+    "pools": 96,
+    "voting_in_out_k": [
+     49.0,
+     71.9
+    ],
+    "board_in_out_k": [
+     71.9,
+     67.4
+    ],
+    "voting_total_k": 120.8,
+    "board_total_k": 139.3,
+    "ratio_total": 1.153,
+    "ratio_input": 1.468,
+    "ratio_output": 0.938,
+    "ratio_list_price": 1.001
+   },
+   "A12 25-agent pools (reference)": {
+    "pools": 96,
+    "voting_in_out_k": [
+     122.4,
+     178.5
+    ],
+    "board_in_out_k": [
+     260.3,
+     168.8
+    ],
+    "voting_total_k": 300.9,
+    "board_total_k": 429.1,
+    "ratio_total": 1.426,
+    "ratio_input": 2.126,
+    "ratio_output": 0.946,
+    "ratio_list_price": 1.088
+   }
+  },
+  "cross-check": "ok: selecting-pool and 25-agent accuracy, 25-agent tokens and the within-25 contrast match token_by_arm.json"
+ }
+}

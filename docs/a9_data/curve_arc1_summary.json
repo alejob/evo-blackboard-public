@@ -1,0 +1,51 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash",
+ "provider": {
+  "order": [
+   "coreweave/fp8"
+  ],
+  "allow_fallbacks": false
+ },
+ "pools": 102,
+ "calls": 2754,
+ "failed_after_retry": 798,
+ "retried": 1172,
+ "parse_errors": 18,
+ "accuracy": {
+  "pure_sampling_10": 0.716,
+  "5+5_all": 0.618,
+  "5+5_all|everyone": 0.676,
+  "8+2_all": 0.578,
+  "8+2_all|everyone": 0.725,
+  "no_peer_5": 0.608,
+  "blind_grid_5": 0.716,
+  "solo_rate_proposer_format": 0.485,
+  "solo_rate_grid_format": 0.551
+ },
+ "median_call_seconds": 158.82,
+ "p90_call_seconds": 460.95,
+ "cost_usd": 42.55,
+ "length_outs": 1760,
+ "other_failures": [
+  "APIClientError: API completion endpoint timed out at https://openrouter.ai/api/v1/chat/completions",
+  "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: Not Found",
+  "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi",
+  "APIClientError: API completion returned empty message content (finish_reason='stop', native_finish_reason='stop'); refus"
+ ],
+ "transport_retries": 2,
+ "transport_retry_sample": [
+  {
+   "problem_id": "477d2879_00",
+   "try": 0,
+   "seconds": 120.5,
+   "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+  },
+  {
+   "problem_id": "477d2879_00",
+   "try": 0,
+   "seconds": 120.5,
+   "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+  }
+ ],
+ "cost_usd_incl_length_outs": 117.52
+}

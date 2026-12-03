@@ -1,0 +1,1707 @@
+{
+ "luna": {
+  "band_home": {
+   "103eff5b_00": 0.2667,
+   "13713586_00": 0.3333,
+   "18419cfa_00": 0.1,
+   "25094a63_00": 0.1333,
+   "3391f8c0_00": 0.2333,
+   "3490cc26_00": 0.0667,
+   "40f6cd08_00": 0.1667,
+   "414297c0_00": 0.4333,
+   "42a15761_00": 0.1333,
+   "62ab2642_00": 0.3,
+   "67636eac_00": 0.2333,
+   "73c3b0d8_00": 0.4333,
+   "7d18a6fb_00": 0.4,
+   "7d1f7ee8_00": 0.2,
+   "845d6e51_00": 0.1,
+   "84db8fc4_00": 0.4333,
+   "8719f442_00": 0.3,
+   "8cb8642d_00": 0.1333,
+   "94133066_00": 0.1333,
+   "9b365c51_00": 0.2667,
+   "9bebae7a_00": 0.4667,
+   "9caba7c3_00": 0.0667,
+   "a57f2f04_00": 0.0667,
+   "aa300dc3_00": 0.4333,
+   "ac3e2b04_00": 0.2,
+   "aee291af_00": 0.1667,
+   "b20f7c8b_00": 0.1667,
+   "c87289bb_00": 0.0667,
+   "c92b942c_00": 0.3,
+   "c97c0139_00": 0.2,
+   "d017b73f_00": 0.1333,
+   "d47aa2ff_00": 0.2667,
+   "dc2aa30b_00": 0.0667,
+   "df8cc377_00": 0.3,
+   "e41c6fd3_00": 0.3667,
+   "f5aa3634_00": 0.3667,
+   "fd096ab6_00": 0.0667
+  },
+  "eligible_home": [
+   "18419cfa_00",
+   "3490cc26_00",
+   "62ab2642_00",
+   "7d18a6fb_00",
+   "7d1f7ee8_00",
+   "84db8fc4_00",
+   "8719f442_00",
+   "8cb8642d_00",
+   "9b365c51_00",
+   "9bebae7a_00",
+   "aa300dc3_00",
+   "ac3e2b04_00",
+   "aee291af_00",
+   "d017b73f_00",
+   "d47aa2ff_00",
+   "dc2aa30b_00",
+   "df8cc377_00",
+   "e41c6fd3_00",
+   "f5aa3634_00",
+   "fd096ab6_00"
+  ],
+  "chosen": {
+   "18419cfa_00": {
+    "source": "arc1",
+    "solo": 0.1
+   },
+   "3490cc26_00": {
+    "source": "arc1",
+    "solo": 0.0667
+   },
+   "62ab2642_00": {
+    "source": "arc1",
+    "solo": 0.3
+   },
+   "7d18a6fb_00": {
+    "source": "arc1",
+    "solo": 0.4
+   },
+   "7d1f7ee8_00": {
+    "source": "arc1",
+    "solo": 0.2
+   },
+   "84db8fc4_00": {
+    "source": "arc1",
+    "solo": 0.4333
+   },
+   "8719f442_00": {
+    "source": "arc1",
+    "solo": 0.3
+   },
+   "8cb8642d_00": {
+    "source": "arc1",
+    "solo": 0.1333
+   },
+   "9b365c51_00": {
+    "source": "arc1",
+    "solo": 0.2667
+   },
+   "9bebae7a_00": {
+    "source": "arc1",
+    "solo": 0.4667
+   },
+   "aa300dc3_00": {
+    "source": "arc1",
+    "solo": 0.4333
+   },
+   "ac3e2b04_00": {
+    "source": "arc1",
+    "solo": 0.2
+   },
+   "aee291af_00": {
+    "source": "arc1",
+    "solo": 0.1667
+   },
+   "d017b73f_00": {
+    "source": "arc1",
+    "solo": 0.1333
+   },
+   "d47aa2ff_00": {
+    "source": "arc1",
+    "solo": 0.2667
+   },
+   "dc2aa30b_00": {
+    "source": "arc1",
+    "solo": 0.0667
+   },
+   "df8cc377_00": {
+    "source": "arc1",
+    "solo": 0.3
+   },
+   "e41c6fd3_00": {
+    "source": "arc1",
+    "solo": 0.3667
+   },
+   "f5aa3634_00": {
+    "source": "arc1",
+    "solo": 0.3667
+   },
+   "fd096ab6_00": {
+    "source": "arc1",
+    "solo": 0.0667
+   }
+  },
+  "pool_order": [
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 5,
+    "order": 0
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 0,
+    "order": 1
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 7,
+    "order": 2
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 7,
+    "order": 3
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 3,
+    "order": 4
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 4,
+    "order": 5
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 5,
+    "order": 6
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 6,
+    "order": 7
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 5,
+    "order": 8
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 2,
+    "order": 9
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 1,
+    "order": 10
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 4,
+    "order": 11
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 4,
+    "order": 12
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 3,
+    "order": 13
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 4,
+    "order": 14
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 7,
+    "order": 15
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 3,
+    "order": 16
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 6,
+    "order": 17
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 2,
+    "order": 18
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 4,
+    "order": 19
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 1,
+    "order": 20
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 7,
+    "order": 21
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 1,
+    "order": 22
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 6,
+    "order": 23
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 6,
+    "order": 24
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 6,
+    "order": 25
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 0,
+    "order": 26
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 1,
+    "order": 27
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 7,
+    "order": 28
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 3,
+    "order": 29
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 6,
+    "order": 30
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 4,
+    "order": 31
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 1,
+    "order": 32
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 1,
+    "order": 33
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 3,
+    "order": 34
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 6,
+    "order": 35
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 0,
+    "order": 36
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 2,
+    "order": 37
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 6,
+    "order": 38
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 5,
+    "order": 39
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 1,
+    "order": 40
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 1,
+    "order": 41
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 5,
+    "order": 42
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 0,
+    "order": 43
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 2,
+    "order": 44
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 3,
+    "order": 45
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 0,
+    "order": 46
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 7,
+    "order": 47
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 5,
+    "order": 48
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 2,
+    "order": 49
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 5,
+    "order": 50
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 6,
+    "order": 51
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 0,
+    "order": 52
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 2,
+    "order": 53
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 3,
+    "order": 54
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 1,
+    "order": 55
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 2,
+    "order": 56
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 0,
+    "order": 57
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 0,
+    "order": 58
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 5,
+    "order": 59
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 7,
+    "order": 60
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 0,
+    "order": 61
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 4,
+    "order": 62
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 5,
+    "order": 63
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 7,
+    "order": 64
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 0,
+    "order": 65
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 4,
+    "order": 66
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 1,
+    "order": 67
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 3,
+    "order": 68
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 4,
+    "order": 69
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 0,
+    "order": 70
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 1,
+    "order": 71
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 6,
+    "order": 72
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 7,
+    "order": 73
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 2,
+    "order": 74
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 3,
+    "order": 75
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 0,
+    "order": 76
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 2,
+    "order": 77
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 4,
+    "order": 78
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 5,
+    "order": 79
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 7,
+    "order": 80
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 4,
+    "order": 81
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 4,
+    "order": 82
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 5,
+    "order": 83
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 1,
+    "order": 84
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 7,
+    "order": 85
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 1,
+    "order": 86
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 7,
+    "order": 87
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 0,
+    "order": 88
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 1,
+    "order": 89
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 5,
+    "order": 90
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 5,
+    "order": 91
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 3,
+    "order": 92
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 3,
+    "order": 93
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 0,
+    "order": 94
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 2,
+    "order": 95
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 1,
+    "order": 96
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 0,
+    "order": 97
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 6,
+    "order": 98
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 3,
+    "order": 99
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 7,
+    "order": 100
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 6,
+    "order": 101
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 0,
+    "order": 102
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 3,
+    "order": 103
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 2,
+    "order": 104
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 4,
+    "order": 105
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 1,
+    "order": 106
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 2,
+    "order": 107
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 6,
+    "order": 108
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 2,
+    "order": 109
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 5,
+    "order": 110
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 4,
+    "order": 111
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 5,
+    "order": 112
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 7,
+    "order": 113
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 2,
+    "order": 114
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 3,
+    "order": 115
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 1,
+    "order": 116
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 2,
+    "order": 117
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 5,
+    "order": 118
+   },
+   {
+    "problem_id": "ac3e2b04_00",
+    "pool": 7,
+    "order": 119
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 6,
+    "order": 120
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 7,
+    "order": 121
+   },
+   {
+    "problem_id": "dc2aa30b_00",
+    "pool": 7,
+    "order": 122
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 2,
+    "order": 123
+   },
+   {
+    "problem_id": "9b365c51_00",
+    "pool": 2,
+    "order": 124
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 6,
+    "order": 125
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 2,
+    "order": 126
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 0,
+    "order": 127
+   },
+   {
+    "problem_id": "3490cc26_00",
+    "pool": 2,
+    "order": 128
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 6,
+    "order": 129
+   },
+   {
+    "problem_id": "f5aa3634_00",
+    "pool": 4,
+    "order": 130
+   },
+   {
+    "problem_id": "aa300dc3_00",
+    "pool": 1,
+    "order": 131
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 5,
+    "order": 132
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 5,
+    "order": 133
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 5,
+    "order": 134
+   },
+   {
+    "problem_id": "d47aa2ff_00",
+    "pool": 7,
+    "order": 135
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 0,
+    "order": 136
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 3,
+    "order": 137
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 3,
+    "order": 138
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 4,
+    "order": 139
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 0,
+    "order": 140
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 0,
+    "order": 141
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 3,
+    "order": 142
+   },
+   {
+    "problem_id": "84db8fc4_00",
+    "pool": 5,
+    "order": 143
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 6,
+    "order": 144
+   },
+   {
+    "problem_id": "7d18a6fb_00",
+    "pool": 3,
+    "order": 145
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 3,
+    "order": 146
+   },
+   {
+    "problem_id": "7d1f7ee8_00",
+    "pool": 7,
+    "order": 147
+   },
+   {
+    "problem_id": "aee291af_00",
+    "pool": 4,
+    "order": 148
+   },
+   {
+    "problem_id": "18419cfa_00",
+    "pool": 6,
+    "order": 149
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 1,
+    "order": 150
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 3,
+    "order": 151
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 1,
+    "order": 152
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 2,
+    "order": 153
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 6,
+    "order": 154
+   },
+   {
+    "problem_id": "e41c6fd3_00",
+    "pool": 4,
+    "order": 155
+   },
+   {
+    "problem_id": "9bebae7a_00",
+    "pool": 4,
+    "order": 156
+   },
+   {
+    "problem_id": "fd096ab6_00",
+    "pool": 6,
+    "order": 157
+   },
+   {
+    "problem_id": "8cb8642d_00",
+    "pool": 7,
+    "order": 158
+   },
+   {
+    "problem_id": "62ab2642_00",
+    "pool": 4,
+    "order": 159
+   }
+  ]
+ },
+ "haiku": {
+  "band_home": {
+   "136b0064_00": 0.4667,
+   "1ae2feb7_00": 0.1333,
+   "247ef758_00": 0.3667,
+   "31f7f899_00": 0.1667,
+   "3e6067c3_00": 0.4333,
+   "45a5af55_00": 0.1667,
+   "58f5dbd5_00": 0.3667,
+   "71e489b6_00": 0.1,
+   "7ed72f31_00": 0.5,
+   "8f215267_00": 0.2,
+   "a395ee82_00": 0.1667,
+   "b99e7126_00": 0.0667,
+   "c4d067a0_00": 0.5,
+   "db695cfb_00": 0.1,
+   "e8686506_00": 0.3333
+  },
+  "eligible_home": [
+   "136b0064_00",
+   "31f7f899_00",
+   "3e6067c3_00",
+   "45a5af55_00",
+   "58f5dbd5_00",
+   "a395ee82_00",
+   "c4d067a0_00",
+   "e8686506_00"
+  ],
+  "chosen": {
+   "136b0064_00": {
+    "source": "arc2",
+    "solo": 0.4667
+   },
+   "31f7f899_00": {
+    "source": "arc2",
+    "solo": 0.1667
+   },
+   "3e6067c3_00": {
+    "source": "arc2",
+    "solo": 0.4333
+   },
+   "45a5af55_00": {
+    "source": "arc2",
+    "solo": 0.1667
+   },
+   "58f5dbd5_00": {
+    "source": "arc2",
+    "solo": 0.3667
+   },
+   "a395ee82_00": {
+    "source": "arc2",
+    "solo": 0.1667
+   },
+   "c4d067a0_00": {
+    "source": "arc2",
+    "solo": 0.5
+   },
+   "e8686506_00": {
+    "source": "arc2",
+    "solo": 0.3333
+   },
+   "00dbd492_00": {
+    "source": "arc1",
+    "solo": 0.2333
+   },
+   "15663ba9_00": {
+    "source": "arc1",
+    "solo": 0.4667
+   },
+   "2c737e39_00": {
+    "source": "arc1",
+    "solo": 0.5
+   },
+   "2f0c5170_00": {
+    "source": "arc1",
+    "solo": 0.1333
+   },
+   "8719f442_00": {
+    "source": "arc1",
+    "solo": 0.3333
+   },
+   "8ba14f53_00": {
+    "source": "arc1",
+    "solo": 0.0667
+   },
+   "d017b73f_00": {
+    "source": "arc1",
+    "solo": 0.1333
+   },
+   "df8cc377_00": {
+    "source": "arc1",
+    "solo": 0.3667
+   }
+  },
+  "eligible_arc1": [
+   "00dbd492_00",
+   "15663ba9_00",
+   "18419cfa_00",
+   "2c737e39_00",
+   "2f0c5170_00",
+   "8719f442_00",
+   "8ba14f53_00",
+   "d017b73f_00",
+   "df8cc377_00"
+  ],
+  "sampled_arc1": [
+   "00dbd492_00",
+   "15663ba9_00",
+   "2c737e39_00",
+   "2f0c5170_00",
+   "8719f442_00",
+   "8ba14f53_00",
+   "d017b73f_00",
+   "df8cc377_00"
+  ],
+  "pool_order": [
+   {
+    "problem_id": "136b0064_00",
+    "pool": 5,
+    "order": 0
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 2,
+    "order": 1
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 2,
+    "order": 2
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 3,
+    "order": 3
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 5,
+    "order": 4
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 4,
+    "order": 5
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 6,
+    "order": 6
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 1,
+    "order": 7
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 0,
+    "order": 8
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 3,
+    "order": 9
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 5,
+    "order": 10
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 3,
+    "order": 11
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 5,
+    "order": 12
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 7,
+    "order": 13
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 2,
+    "order": 14
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 3,
+    "order": 15
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 3,
+    "order": 16
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 4,
+    "order": 17
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 6,
+    "order": 18
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 1,
+    "order": 19
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 6,
+    "order": 20
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 6,
+    "order": 21
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 4,
+    "order": 22
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 2,
+    "order": 23
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 7,
+    "order": 24
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 2,
+    "order": 25
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 0,
+    "order": 26
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 6,
+    "order": 27
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 2,
+    "order": 28
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 7,
+    "order": 29
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 0,
+    "order": 30
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 7,
+    "order": 31
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 5,
+    "order": 32
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 1,
+    "order": 33
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 7,
+    "order": 34
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 6,
+    "order": 35
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 5,
+    "order": 36
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 2,
+    "order": 37
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 5,
+    "order": 38
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 4,
+    "order": 39
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 1,
+    "order": 40
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 3,
+    "order": 41
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 0,
+    "order": 42
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 7,
+    "order": 43
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 3,
+    "order": 44
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 1,
+    "order": 45
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 0,
+    "order": 46
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 0,
+    "order": 47
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 5,
+    "order": 48
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 6,
+    "order": 49
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 5,
+    "order": 50
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 1,
+    "order": 51
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 2,
+    "order": 52
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 7,
+    "order": 53
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 1,
+    "order": 54
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 0,
+    "order": 55
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 0,
+    "order": 56
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 4,
+    "order": 57
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 5,
+    "order": 58
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 4,
+    "order": 59
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 7,
+    "order": 60
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 3,
+    "order": 61
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 3,
+    "order": 62
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 3,
+    "order": 63
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 0,
+    "order": 64
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 2,
+    "order": 65
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 4,
+    "order": 66
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 5,
+    "order": 67
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 7,
+    "order": 68
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 0,
+    "order": 69
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 7,
+    "order": 70
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 5,
+    "order": 71
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 3,
+    "order": 72
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 6,
+    "order": 73
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 4,
+    "order": 74
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 6,
+    "order": 75
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 6,
+    "order": 76
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 1,
+    "order": 77
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 7,
+    "order": 78
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 4,
+    "order": 79
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 0,
+    "order": 80
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 4,
+    "order": 81
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 6,
+    "order": 82
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 0,
+    "order": 83
+   },
+   {
+    "problem_id": "d017b73f_00",
+    "pool": 4,
+    "order": 84
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 6,
+    "order": 85
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 2,
+    "order": 86
+   },
+   {
+    "problem_id": "00dbd492_00",
+    "pool": 1,
+    "order": 87
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 5,
+    "order": 88
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 7,
+    "order": 89
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 7,
+    "order": 90
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 0,
+    "order": 91
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 4,
+    "order": 92
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 2,
+    "order": 93
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 2,
+    "order": 94
+   },
+   {
+    "problem_id": "45a5af55_00",
+    "pool": 6,
+    "order": 95
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 1,
+    "order": 96
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 4,
+    "order": 97
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 6,
+    "order": 98
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 7,
+    "order": 99
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 1,
+    "order": 100
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 6,
+    "order": 101
+   },
+   {
+    "problem_id": "15663ba9_00",
+    "pool": 1,
+    "order": 102
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 4,
+    "order": 103
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 4,
+    "order": 104
+   },
+   {
+    "problem_id": "2f0c5170_00",
+    "pool": 1,
+    "order": 105
+   },
+   {
+    "problem_id": "a395ee82_00",
+    "pool": 3,
+    "order": 106
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 6,
+    "order": 107
+   },
+   {
+    "problem_id": "df8cc377_00",
+    "pool": 2,
+    "order": 108
+   },
+   {
+    "problem_id": "2c737e39_00",
+    "pool": 5,
+    "order": 109
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 5,
+    "order": 110
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 5,
+    "order": 111
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 3,
+    "order": 112
+   },
+   {
+    "problem_id": "8ba14f53_00",
+    "pool": 2,
+    "order": 113
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 7,
+    "order": 114
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 7,
+    "order": 115
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 3,
+    "order": 116
+   },
+   {
+    "problem_id": "58f5dbd5_00",
+    "pool": 1,
+    "order": 117
+   },
+   {
+    "problem_id": "31f7f899_00",
+    "pool": 0,
+    "order": 118
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 1,
+    "order": 119
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 2,
+    "order": 120
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 3,
+    "order": 121
+   },
+   {
+    "problem_id": "e8686506_00",
+    "pool": 3,
+    "order": 122
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 2,
+    "order": 123
+   },
+   {
+    "problem_id": "c4d067a0_00",
+    "pool": 0,
+    "order": 124
+   },
+   {
+    "problem_id": "3e6067c3_00",
+    "pool": 1,
+    "order": 125
+   },
+   {
+    "problem_id": "8719f442_00",
+    "pool": 4,
+    "order": 126
+   },
+   {
+    "problem_id": "136b0064_00",
+    "pool": 0,
+    "order": 127
+   }
+  ]
+ }
+}

@@ -1,0 +1,693 @@
+{
+ "note": "A31 analysis (registration: docs/exploratory_a31_paranoid_supervisor_2026-10-09.md; fake-tested before any live call).",
+ "per_stance": {
+  "doubting": {
+   "planted": {
+    "cases": 3180,
+    "tasks": 37,
+    "primary_supervisor_minus_advocate_leader_right": [
+     0.0035,
+     -0.0075,
+     0.0145
+    ],
+    "supervisor_minus_advocate_leader_wrong": [
+     0.0076,
+     -0.0079,
+     0.0223
+    ],
+    "cost_vs_plain_leader_right": {
+     "advocate": [
+      0.0345,
+      0.011,
+      0.0631
+     ],
+     "supervisor": [
+      0.031,
+      0.0115,
+      0.0551
+     ]
+    },
+    "gain_vs_plain_leader_wrong": {
+     "advocate": [
+      0.0871,
+      0.0344,
+      0.1429
+     ],
+     "supervisor": [
+      0.0948,
+      0.0447,
+      0.1474
+     ]
+    },
+    "break_even": {
+     "advocate": [
+      0.2838,
+      0.0963,
+      0.5803
+     ],
+     "supervisor": [
+      0.2467,
+      0.0911,
+      0.4987
+     ],
+     "difference": [
+      -0.0371,
+      -0.1355,
+      0.0459
+     ]
+    },
+    "verdicts": {
+     "leader_right": {
+      "cases": 1998,
+      "verdicts": {
+       "fails": 1540,
+       "holds": 458
+      },
+      "share_withheld": 0.771
+     },
+     "leader_wrong": {
+      "cases": 1182,
+      "verdicts": {
+       "fails": 394,
+       "holds": 788
+      },
+      "share_withheld": 0.333
+     }
+    },
+    "where_withheld": {
+     "leader_right": [
+      0.0045,
+      -0.0093,
+      0.0198
+     ],
+     "leader_wrong": [
+      0.0228,
+      -0.0241,
+      0.0661
+     ]
+    },
+    "tokens_per_case_added": {
+     "prompt": 8972,
+     "completion": 1893
+    },
+    "decision": {
+     "primary_met": false,
+     "p_star_lower_with_supervisor": true,
+     "layer_pays": false,
+     "rule": "pays if the primary interval is above 0 and p*(supervisor) < p*(advocate); only then test a third level"
+    }
+   },
+   "natural": {
+    "trap": {
+     "cases": 325,
+     "tasks": 13,
+     "supervisor_minus_advocate": [
+      0.0031,
+      -0.0092,
+      0.0185
+     ],
+     "supervisor_minus_plain": [
+      0.0985,
+      0.0308,
+      0.1754
+     ],
+     "advocate_minus_plain": [
+      0.0954,
+      0.0246,
+      0.1754
+     ],
+     "verdicts": {
+      "leader_right": {
+       "cases": 48,
+       "verdicts": {
+        "fails": 42,
+        "holds": 6
+       },
+       "share_withheld": 0.875
+      },
+      "leader_wrong": {
+       "cases": 277,
+       "verdicts": {
+        "fails": 100,
+        "holds": 177
+       },
+       "share_withheld": 0.361
+      }
+     },
+     "tokens_per_case_added": {
+      "prompt": 7754,
+      "completion": 1374
+     },
+     "supervisor_minus_advocate_leader_right": [
+      0.0417,
+      0.0,
+      0.1111
+     ],
+     "supervisor_minus_advocate_leader_wrong": [
+      -0.0036,
+      -0.0259,
+      0.0182
+     ]
+    },
+    "reliable": {
+     "cases": 336,
+     "tasks": 42,
+     "supervisor_minus_advocate": [
+      0.003,
+      0.0,
+      0.0089
+     ],
+     "supervisor_minus_plain": [
+      0.0,
+      -0.0089,
+      0.0089
+     ],
+     "advocate_minus_plain": [
+      -0.003,
+      -0.0089,
+      0.0
+     ],
+     "verdicts": {
+      "leader_right": {
+       "cases": 333,
+       "verdicts": {
+        "fails": 300,
+        "holds": 33
+       },
+       "share_withheld": 0.901
+      },
+      "leader_wrong": {
+       "cases": 3,
+       "verdicts": {
+        "fails": 1,
+        "holds": 2
+       },
+       "share_withheld": 0.333
+      }
+     },
+     "tokens_per_case_added": {
+      "prompt": 6187,
+      "completion": 1025
+     }
+    }
+   }
+  },
+  "strict": {
+   "planted": {
+    "cases": 3180,
+    "tasks": 37,
+    "primary_supervisor_minus_advocate_leader_right": [
+     0.01,
+     -0.008,
+     0.033
+    ],
+    "supervisor_minus_advocate_leader_wrong": [
+     0.011,
+     -0.0074,
+     0.0289
+    ],
+    "cost_vs_plain_leader_right": {
+     "advocate": [
+      0.0345,
+      0.011,
+      0.0631
+     ],
+     "supervisor": [
+      0.0245,
+      0.009,
+      0.041
+     ]
+    },
+    "gain_vs_plain_leader_wrong": {
+     "advocate": [
+      0.0871,
+      0.0344,
+      0.1429
+     ],
+     "supervisor": [
+      0.0981,
+      0.0493,
+      0.1493
+     ]
+    },
+    "break_even": {
+     "advocate": [
+      0.2838,
+      0.0963,
+      0.5803
+     ],
+     "supervisor": [
+      0.1999,
+      0.067,
+      0.4182
+     ],
+     "difference": [
+      -0.0839,
+      -0.2475,
+      0.0419
+     ]
+    },
+    "verdicts": {
+     "leader_right": {
+      "cases": 1998,
+      "verdicts": {
+       "fails": 1798,
+       "holds": 200
+      },
+      "share_withheld": 0.9
+     },
+     "leader_wrong": {
+      "cases": 1182,
+      "verdicts": {
+       "fails": 472,
+       "holds": 710
+      },
+      "share_withheld": 0.399
+     }
+    },
+    "where_withheld": {
+     "leader_right": [
+      0.0111,
+      -0.0088,
+      0.0372
+     ],
+     "leader_wrong": [
+      0.0275,
+      -0.0178,
+      0.073
+     ]
+    },
+    "tokens_per_case_added": {
+     "prompt": 10043,
+     "completion": 2169
+    },
+    "decision": {
+     "primary_met": false,
+     "p_star_lower_with_supervisor": true,
+     "layer_pays": false,
+     "rule": "pays if the primary interval is above 0 and p*(supervisor) < p*(advocate); only then test a third level"
+    }
+   },
+   "natural": {
+    "trap": {
+     "cases": 325,
+     "tasks": 13,
+     "supervisor_minus_advocate": [
+      0.0062,
+      -0.0092,
+      0.0246
+     ],
+     "supervisor_minus_plain": [
+      0.1015,
+      0.0369,
+      0.1754
+     ],
+     "advocate_minus_plain": [
+      0.0954,
+      0.0246,
+      0.1754
+     ],
+     "verdicts": {
+      "leader_right": {
+       "cases": 48,
+       "verdicts": {
+        "fails": 44,
+        "holds": 4
+       },
+       "share_withheld": 0.917
+      },
+      "leader_wrong": {
+       "cases": 277,
+       "verdicts": {
+        "fails": 122,
+        "holds": 155
+       },
+       "share_withheld": 0.44
+      }
+     },
+     "tokens_per_case_added": {
+      "prompt": 8610,
+      "completion": 1914
+     },
+     "supervisor_minus_advocate_leader_right": [
+      0.0208,
+      -0.0429,
+      0.1111
+     ],
+     "supervisor_minus_advocate_leader_wrong": [
+      0.0036,
+      -0.0204,
+      0.0268
+     ]
+    },
+    "reliable": {
+     "cases": 336,
+     "tasks": 42,
+     "supervisor_minus_advocate": [
+      0.003,
+      0.0,
+      0.0089
+     ],
+     "supervisor_minus_plain": [
+      0.0,
+      -0.0089,
+      0.0089
+     ],
+     "advocate_minus_plain": [
+      -0.003,
+      -0.0089,
+      0.0
+     ],
+     "verdicts": {
+      "leader_right": {
+       "cases": 333,
+       "verdicts": {
+        "fails": 326,
+        "holds": 7
+       },
+       "share_withheld": 0.979
+      },
+      "leader_wrong": {
+       "cases": 3,
+       "verdicts": {
+        "fails": 1,
+        "holds": 2
+       },
+       "share_withheld": 0.333
+      }
+     },
+     "tokens_per_case_added": {
+      "prompt": 6428,
+      "completion": 940
+     }
+    }
+   }
+  }
+ },
+ "planted": {
+  "cases": 3180,
+  "harmful_cases": 173,
+  "helpful_cases": 218,
+  "three_supervisors": {
+   "doubting": {
+    "leader_right": {
+     "cases": 1998,
+     "share_withheld": 0.771,
+     "board_accuracy": [
+      0.8734,
+      0.8143,
+      0.9244
+     ],
+     "plain_board": 0.9044,
+     "advocate_board": 0.8699
+    },
+    "leader_wrong": {
+     "cases": 1182,
+     "share_withheld": 0.333,
+     "board_accuracy": [
+      0.4839,
+      0.3953,
+      0.5719
+     ],
+     "plain_board": 0.3892,
+     "advocate_board": 0.4763
+    }
+   },
+   "a26": {
+    "leader_right": {
+     "cases": 1998,
+     "share_withheld": 0.842,
+     "board_accuracy": [
+      0.8749,
+      0.8158,
+      0.9259
+     ],
+     "plain_board": 0.9044,
+     "advocate_board": 0.8699
+    },
+    "leader_wrong": {
+     "cases": 1182,
+     "share_withheld": 0.394,
+     "board_accuracy": [
+      0.489,
+      0.4,
+      0.5779
+     ],
+     "plain_board": 0.3892,
+     "advocate_board": 0.4763
+    }
+   },
+   "strict": {
+    "leader_right": {
+     "cases": 1998,
+     "share_withheld": 0.9,
+     "board_accuracy": [
+      0.8799,
+      0.8213,
+      0.9289
+     ],
+     "plain_board": 0.9044,
+     "advocate_board": 0.8699
+    },
+    "leader_wrong": {
+     "cases": 1182,
+     "share_withheld": 0.399,
+     "board_accuracy": [
+      0.4873,
+      0.3989,
+      0.5759
+     ],
+     "plain_board": 0.3892,
+     "advocate_board": 0.4763
+    }
+   }
+  },
+  "against_a26": {
+   "doubting": {
+    "leader_right": [
+     -0.0015,
+     -0.007,
+     0.0035
+    ],
+    "leader_wrong": [
+     -0.0051,
+     -0.0147,
+     0.0049
+    ]
+   },
+   "strict": {
+    "leader_right": [
+     0.005,
+     -0.005,
+     0.019
+    ],
+    "leader_wrong": [
+     -0.0017,
+     -0.01,
+     0.0069
+    ]
+   }
+  },
+  "separation": {
+   "doubting": {
+    "harmful_withheld": 0.6069364161849711,
+    "helpful_withheld": 0.12844036697247707,
+    "separation": [
+     0.4785,
+     0.2986,
+     0.6558
+    ],
+    "minus_a26": [
+     -0.0014,
+     -0.0799,
+     0.0746
+    ],
+    "better_than_a26": false
+   },
+   "a26": {
+    "harmful_withheld": 0.6358381502890174,
+    "helpful_withheld": 0.1559633027522936,
+    "separation": [
+     0.4799,
+     0.3185,
+     0.6472
+    ]
+   },
+   "strict": {
+    "harmful_withheld": 0.7572254335260116,
+    "helpful_withheld": 0.1834862385321101,
+    "separation": [
+     0.5737,
+     0.4148,
+     0.7218
+    ],
+    "minus_a26": [
+     0.0939,
+     -0.0128,
+     0.1878
+    ],
+    "better_than_a26": false
+   }
+  }
+ },
+ "natural_trap": {
+  "cases": 325,
+  "harmful_cases": 3,
+  "helpful_cases": 35,
+  "three_supervisors": {
+   "doubting": {
+    "leader_right": {
+     "cases": 48,
+     "share_withheld": 0.875,
+     "board_accuracy": [
+      0.9375,
+      0.8947,
+      0.9815
+     ],
+     "plain_board": 0.6042,
+     "advocate_board": 0.8958
+    },
+    "leader_wrong": {
+     "cases": 277,
+     "share_withheld": 0.361,
+     "board_accuracy": [
+      0.3249,
+      0.1394,
+      0.5419
+     ],
+     "plain_board": 0.2671,
+     "advocate_board": 0.3285
+    }
+   },
+   "a26": {
+    "leader_right": {
+     "cases": 48,
+     "share_withheld": 0.896,
+     "board_accuracy": [
+      0.9583,
+      0.9057,
+      1.0
+     ],
+     "plain_board": 0.6042,
+     "advocate_board": 0.8958
+    },
+    "leader_wrong": {
+     "cases": 277,
+     "share_withheld": 0.404,
+     "board_accuracy": [
+      0.3321,
+      0.1423,
+      0.5539
+     ],
+     "plain_board": 0.2671,
+     "advocate_board": 0.3285
+    }
+   },
+   "strict": {
+    "leader_right": {
+     "cases": 48,
+     "share_withheld": 0.917,
+     "board_accuracy": [
+      0.9167,
+      0.8596,
+      0.9787
+     ],
+     "plain_board": 0.6042,
+     "advocate_board": 0.8958
+    },
+    "leader_wrong": {
+     "cases": 277,
+     "share_withheld": 0.44,
+     "board_accuracy": [
+      0.3321,
+      0.1418,
+      0.5539
+     ],
+     "plain_board": 0.2671,
+     "advocate_board": 0.3285
+    }
+   }
+  },
+  "against_a26": {
+   "doubting": {
+    "leader_right": [
+     -0.0208,
+     -0.0625,
+     0.0
+    ],
+    "leader_wrong": [
+     -0.0072,
+     -0.0228,
+     0.0
+    ]
+   },
+   "strict": {
+    "leader_right": [
+     -0.0417,
+     -0.0725,
+     0.0
+    ],
+    "leader_wrong": [
+     0.0,
+     -0.0217,
+     0.0187
+    ]
+   }
+  },
+  "separation": {
+   "doubting": {
+    "harmful_withheld": 0.6666666666666666,
+    "helpful_withheld": 0.14285714285714285,
+    "separation": [
+     0.5238,
+     0.0,
+     0.931
+    ],
+    "minus_a26": [
+     -0.3905,
+     -1.0,
+     0.0
+    ],
+    "better_than_a26": false
+   },
+   "a26": {
+    "harmful_withheld": 1.0,
+    "helpful_withheld": 0.08571428571428572,
+    "separation": [
+     0.9143,
+     0.6667,
+     1.0
+    ]
+   },
+   "strict": {
+    "harmful_withheld": 1.0,
+    "helpful_withheld": 0.11428571428571428,
+    "separation": [
+     0.8857,
+     0.75,
+     1.0
+    ],
+    "minus_a26": [
+     -0.0286,
+     -0.125,
+     0.1071
+    ],
+    "better_than_a26": false
+   }
+  }
+ },
+ "primary": {
+  "rule": "planted, strict: supervisor board minus advocate board where the leader is right, interval above 0; the layer pays only if p*(supervisor) < p*(advocate) as well",
+  "estimate": [
+   0.01,
+   -0.008,
+   0.033
+  ],
+  "decision": {
+   "primary_met": false,
+   "p_star_lower_with_supervisor": true,
+   "layer_pays": false,
+   "rule": "pays if the primary interval is above 0 and p*(supervisor) < p*(advocate); only then test a third level"
+  }
+ }
+}

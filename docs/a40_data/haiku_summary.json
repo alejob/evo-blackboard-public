@@ -1,0 +1,33 @@
+{
+ "model_set": "haiku",
+ "model": "anthropic/claude-haiku-5.5",
+ "mode": "live",
+ "seed": 140001,
+ "parts": [
+  "natural"
+ ],
+ "boards": 468,
+ "tasks": 39,
+ "calls": 4212,
+ "calls_by_role": {
+  "judge": 2340,
+  "reviewer": 1872
+ },
+ "failed_after_retry": 1,
+ "retried": 6,
+ "length_outs": 7,
+ "mean": {
+  "board_correct": 0.5043,
+  "chain_last_correct": 0.5299,
+  "chain_vote_correct": 0.5321,
+  "vote5_correct": 0.3504
+ },
+ "cost_usd_incl_length_outs": 10.0789,
+ "price_per_million": [
+  0.05,
+  0.25
+ ],
+ "temperature": 1.0,
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a40/haiku/batch_ledger.jsonl\", \"cache\": \"runs/a40/haiku/cache\", \"sync_below\": 200}",
+ "elapsed_minutes": 0.1
+}

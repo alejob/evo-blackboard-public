@@ -1,0 +1,17 @@
+# Final one-off quality-only test: one replicate, 10 genomes, 10 generations,
+# and 10 complete synchronous rounds per graph.
+study_id = "gc_topology_well_colored_nodes_only_ollama_zopi_8gpu_15parallel_ctx16k_single_replica_60perreplica_retry3_budget5m_prompt_v3_n10_g10_p10_r10_test"
+provider_condition_id = "ollama.gemma3-4b.zopi-8xrtxpro6000-blackwell.15parallel-per-gpu.120pool-cap.single-replica.60per-replica.ctx16384.retry3-backoff1s.budget5000000.graph-prompt-v3.fixed-n10.population10.g10.rounds10.well-colored-nodes-only-v1"
+design_tier = "pilot"
+experiment_config = "../graph_coloring_topology_experiment_ollama_zopi_8gpu_15parallel_ctx16k_60perreplica_retry3_budget5m_g10_p10_r10_well_colored_nodes_only_v1.toml"
+output_dir = "runs/gc_topology_well_colored_nodes_only_ollama_zopi_8gpu_15parallel_ctx16k_single_replica_60perreplica_retry3_budget5m_prompt_v3_n10_g10_p10_r10_test"
+replicate_seeds = [710101]
+replicate_concurrency_limit = 1
+
+[analysis]
+primary_endpoint = "paired_exact_verified_accuracy_difference"
+confidence_level = 0.95
+bootstrap_samples = 10000
+bootstrap_seed = 990711
+minimum_meaningful_accuracy_difference = 0.05
+decision_rule = "ci_lower_above_zero_and_point_estimate_meets_minimum_effect"

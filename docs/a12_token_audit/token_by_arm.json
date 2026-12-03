@@ -1,0 +1,938 @@
+{
+ "note": "Post hoc token audit, 10 vs 25 agents (2026-09-27; written after the results were known; no model calls).",
+ "attribution": "voting = all N proposals; board = first N/2 (rounded up) proposals + deliberators",
+ "arc1": {
+  "tokens_per_group": {
+   "all tasks, 10 agents": {
+    "pools": 297,
+    "voting_in_out_k": [
+     37.0,
+     42.4
+    ],
+    "board_in_out_k": [
+     52.5,
+     38.3
+    ],
+    "voting_total_k": 79.4,
+    "board_total_k": 90.8,
+    "ratio_total": 1.144,
+    "ratio_input": 1.419,
+    "ratio_output": 0.904,
+    "ratio_list_price": 0.98
+   },
+   "all tasks, 25 agents": {
+    "pools": 297,
+    "voting_in_out_k": [
+     92.6,
+     107.5
+    ],
+    "board_in_out_k": [
+     188.0,
+     96.5
+    ],
+    "voting_total_k": 200.1,
+    "board_total_k": 284.5,
+    "ratio_total": 1.422,
+    "ratio_input": 2.031,
+    "ratio_output": 0.898,
+    "ratio_list_price": 1.064
+   },
+   "middle group, 10 agents (confirmation pools)": {
+    "pools": 370,
+    "voting_in_out_k": [
+     40.4,
+     48.5
+    ],
+    "board_in_out_k": [
+     57.0,
+     43.5
+    ],
+    "voting_total_k": 88.9,
+    "board_total_k": 100.5,
+    "ratio_total": 1.131,
+    "ratio_input": 1.413,
+    "ratio_output": 0.897,
+    "ratio_list_price": 0.97
+   },
+   "middle group, 25 agents": {
+    "pools": 111,
+    "voting_in_out_k": [
+     100.9,
+     121.7
+    ],
+    "board_in_out_k": [
+     201.4,
+     108.9
+    ],
+    "voting_total_k": 222.5,
+    "board_total_k": 310.3,
+    "ratio_total": 1.395,
+    "ratio_input": 1.997,
+    "ratio_output": 0.895,
+    "ratio_list_price": 1.052
+   },
+   "hard tail, 25 agents": {
+    "pools": 72,
+    "voting_in_out_k": [
+     135.4,
+     186.1
+    ],
+    "board_in_out_k": [
+     287.6,
+     175.7
+    ],
+    "voting_total_k": 321.5,
+    "board_total_k": 463.3,
+    "ratio_total": 1.441,
+    "ratio_input": 2.124,
+    "ratio_output": 0.944,
+    "ratio_list_price": 1.094
+   },
+   "HILL-12, 25 agents": {
+    "pools": 36,
+    "voting_in_out_k": [
+     125.5,
+     131.8
+    ],
+    "board_in_out_k": [
+     248.6,
+     118.2
+    ],
+    "voting_total_k": 257.4,
+    "board_total_k": 366.8,
+    "ratio_total": 1.425,
+    "ratio_input": 1.981,
+    "ratio_output": 0.896,
+    "ratio_list_price": 1.07
+   },
+   "NO-REWARD-12, 25 agents": {
+    "pools": 36,
+    "voting_in_out_k": [
+     103.7,
+     117.3
+    ],
+    "board_in_out_k": [
+     228.8,
+     106.9
+    ],
+    "voting_total_k": 221.0,
+    "board_total_k": 335.7,
+    "ratio_total": 1.519,
+    "ratio_input": 2.207,
+    "ratio_output": 0.911,
+    "ratio_list_price": 1.106
+   }
+  },
+  "accuracy": {
+   "all tasks": {
+    "tasks": 99,
+    "10": {
+     "voting": 0.589,
+     "board": 0.65,
+     "solo": 0.411
+    },
+    "25": {
+     "voting": 0.593,
+     "board": 0.7,
+     "solo": 0.41
+    },
+    "board25_minus_voting25": {
+     "est": 0.108,
+     "ci95": [
+      0.047,
+      0.168
+     ],
+     "ci95_other_seeds": [
+      [
+       0.051,
+       0.168
+      ],
+      [
+       0.047,
+       0.172
+      ]
+     ],
+     "tasks": 99
+    },
+    "board10_minus_voting10": {
+     "est": 0.061,
+     "ci95": [
+      0.02,
+      0.108
+     ],
+     "ci95_other_seeds": [
+      [
+       0.02,
+       0.104
+      ],
+      [
+       0.02,
+       0.104
+      ]
+     ],
+     "tasks": 99
+    },
+    "voting25_minus_voting10": {
+     "est": 0.003,
+     "ci95": [
+      -0.04,
+      0.047
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.04,
+       0.047
+      ],
+      [
+       -0.04,
+       0.047
+      ]
+     ],
+     "tasks": 99
+    },
+    "board10_minus_voting25": {
+     "est": 0.057,
+     "ci95": [
+      0.003,
+      0.114
+     ],
+     "ci95_other_seeds": [
+      [
+       0.003,
+       0.111
+      ],
+      [
+       0.003,
+       0.114
+      ]
+     ],
+     "tasks": 99
+    },
+    "premium_growth_25_minus_10": {
+     "est": 0.047,
+     "ci95": [
+      -0.01,
+      0.104
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.01,
+       0.104
+      ],
+      [
+       -0.01,
+       0.104
+      ]
+     ],
+     "tasks": 99
+    }
+   },
+   "middle group, fresh 10-agent pools": {
+    "tasks": 37,
+    "10": {
+     "voting": 0.435,
+     "board": 0.568,
+     "solo": 0.234
+    },
+    "25": {
+     "voting": 0.45,
+     "board": 0.667,
+     "solo": 0.224
+    },
+    "board25_minus_voting25": {
+     "est": 0.216,
+     "ci95": [
+      0.081,
+      0.351
+     ],
+     "ci95_other_seeds": [
+      [
+       0.072,
+       0.351
+      ],
+      [
+       0.081,
+       0.351
+      ]
+     ],
+     "tasks": 37
+    },
+    "board10_minus_voting10": {
+     "est": 0.132,
+     "ci95": [
+      0.057,
+      0.208
+     ],
+     "ci95_other_seeds": [
+      [
+       0.059,
+       0.208
+      ],
+      [
+       0.059,
+       0.208
+      ]
+     ],
+     "tasks": 37
+    },
+    "voting25_minus_voting10": {
+     "est": 0.015,
+     "ci95": [
+      -0.076,
+      0.104
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.076,
+       0.106
+      ],
+      [
+       -0.074,
+       0.107
+      ]
+     ],
+     "tasks": 37
+    },
+    "board10_minus_voting25": {
+     "est": 0.117,
+     "ci95": [
+      0.009,
+      0.227
+     ],
+     "ci95_other_seeds": [
+      [
+       0.009,
+       0.227
+      ],
+      [
+       0.009,
+       0.225
+      ]
+     ],
+     "tasks": 37
+    },
+    "premium_growth_25_minus_10": {
+     "est": 0.084,
+     "ci95": [
+      -0.032,
+      0.201
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.034,
+       0.2
+      ],
+      [
+       -0.036,
+       0.199
+      ]
+     ],
+     "tasks": 37
+    }
+   },
+   "middle group, 10-agent selecting pools (biased; as in the A12 write-up)": {
+    "tasks": 37,
+    "10": {
+     "voting": 0.468,
+     "board": 0.622,
+     "solo": 0.23
+    },
+    "board25_minus_voting25": {
+     "est": 0.216,
+     "ci95": [
+      0.081,
+      0.351
+     ],
+     "ci95_other_seeds": [
+      [
+       0.072,
+       0.351
+      ],
+      [
+       0.081,
+       0.351
+      ]
+     ],
+     "tasks": 37
+    },
+    "board10_minus_voting10": {
+     "est": 0.153,
+     "ci95": [
+      0.054,
+      0.261
+     ],
+     "ci95_other_seeds": [
+      [
+       0.045,
+       0.261
+      ],
+      [
+       0.054,
+       0.261
+      ]
+     ],
+     "tasks": 37
+    },
+    "voting25_minus_voting10": {
+     "est": -0.018,
+     "ci95": [
+      -0.126,
+      0.09
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.126,
+       0.09
+      ],
+      [
+       -0.126,
+       0.09
+      ]
+     ],
+     "tasks": 37
+    },
+    "board10_minus_voting25": {
+     "est": 0.171,
+     "ci95": [
+      0.036,
+      0.306
+     ],
+     "ci95_other_seeds": [
+      [
+       0.045,
+       0.306
+      ],
+      [
+       0.036,
+       0.297
+      ]
+     ],
+     "tasks": 37
+    },
+    "premium_growth_25_minus_10": {
+     "est": 0.063,
+     "ci95": [
+      -0.081,
+      0.198
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.072,
+       0.198
+      ],
+      [
+       -0.081,
+       0.198
+      ]
+     ],
+     "tasks": 37
+    }
+   },
+   "hard tail, 25-agent pools": {
+    "25": {
+     "voting": 0.069,
+     "board": 0.167,
+     "solo": 0.025
+    },
+    "board25_minus_voting25": {
+     "est": 0.097,
+     "ci95": [
+      0.0,
+      0.208
+     ],
+     "ci95_other_seeds": [
+      [
+       0.0,
+       0.208
+      ],
+      [
+       0.0,
+       0.208
+      ]
+     ],
+     "tasks": 24
+    },
+    "10 from selecting pools (biased; no independent estimate)": {
+     "voting": 0.042,
+     "board": 0.042,
+     "solo": 0.015
+    }
+   },
+   "HILL-12, 25-agent pools": {
+    "25": {
+     "voting": 0.306,
+     "board": 0.833,
+     "solo": 0.188
+    },
+    "board25_minus_voting25": {
+     "est": 0.528,
+     "ci95": [
+      0.306,
+      0.75
+     ],
+     "ci95_other_seeds": [
+      [
+       0.306,
+       0.75
+      ],
+      [
+       0.306,
+       0.75
+      ]
+     ],
+     "tasks": 12
+    }
+   },
+   "NO-REWARD-12, 25-agent pools": {
+    "25": {
+     "voting": 0.528,
+     "board": 0.5,
+     "solo": 0.212
+    },
+    "board25_minus_voting25": {
+     "est": -0.028,
+     "ci95": [
+      -0.278,
+      0.194
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.278,
+       0.194
+      ],
+      [
+       -0.278,
+       0.194
+      ]
+     ],
+     "tasks": 12
+    }
+   }
+  }
+ },
+ "arc2": {
+  "tokens_per_group": {
+   "all tasks, 10 agents": {
+    "pools": 177,
+    "voting_in_out_k": [
+     47.8,
+     63.6
+    ],
+    "board_in_out_k": [
+     68.4,
+     59.7
+    ],
+    "voting_total_k": 111.4,
+    "board_total_k": 128.1,
+    "ratio_total": 1.15,
+    "ratio_input": 1.432,
+    "ratio_output": 0.938,
+    "ratio_list_price": 1.003
+   },
+   "all tasks, 25 agents": {
+    "pools": 177,
+    "voting_in_out_k": [
+     119.4,
+     161.6
+    ],
+    "board_in_out_k": [
+     244.5,
+     149.6
+    ],
+    "voting_total_k": 281.1,
+    "board_total_k": 394.2,
+    "ratio_total": 1.403,
+    "ratio_input": 2.047,
+    "ratio_output": 0.926,
+    "ratio_list_price": 1.07
+   },
+   "middle group, 10 agents (confirmation pools)": {
+    "pools": 270,
+    "voting_in_out_k": [
+     50.4,
+     61.2
+    ],
+    "board_in_out_k": [
+     71.3,
+     56.0
+    ],
+    "voting_total_k": 111.6,
+    "board_total_k": 127.2,
+    "ratio_total": 1.14,
+    "ratio_input": 1.415,
+    "ratio_output": 0.914,
+    "ratio_list_price": 0.985
+   },
+   "middle group, 25 agents": {
+    "pools": 81,
+    "voting_in_out_k": [
+     125.9,
+     154.4
+    ],
+    "board_in_out_k": [
+     252.9,
+     141.4
+    ],
+    "voting_total_k": 280.4,
+    "board_total_k": 394.3,
+    "ratio_total": 1.406,
+    "ratio_input": 2.008,
+    "ratio_output": 0.915,
+    "ratio_list_price": 1.069
+   },
+   "hard tail, 25 agents": {
+    "pools": 96,
+    "voting_in_out_k": [
+     122.4,
+     178.5
+    ],
+    "board_in_out_k": [
+     260.3,
+     168.8
+    ],
+    "voting_total_k": 300.9,
+    "board_total_k": 429.1,
+    "ratio_total": 1.426,
+    "ratio_input": 2.126,
+    "ratio_output": 0.946,
+    "ratio_list_price": 1.088
+   }
+  },
+  "accuracy": {
+   "all tasks": {
+    "tasks": 59,
+    "10": {
+     "voting": 0.249,
+     "board": 0.333,
+     "solo": 0.151
+    },
+    "25": {
+     "voting": 0.333,
+     "board": 0.395,
+     "solo": 0.149
+    },
+    "board25_minus_voting25": {
+     "est": 0.062,
+     "ci95": [
+      -0.006,
+      0.136
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.011,
+       0.13
+      ],
+      [
+       -0.011,
+       0.13
+      ]
+     ],
+     "tasks": 59
+    },
+    "board10_minus_voting10": {
+     "est": 0.085,
+     "ci95": [
+      0.011,
+      0.158
+     ],
+     "ci95_other_seeds": [
+      [
+       0.017,
+       0.158
+      ],
+      [
+       0.017,
+       0.158
+      ]
+     ],
+     "tasks": 59
+    },
+    "voting25_minus_voting10": {
+     "est": 0.085,
+     "ci95": [
+      0.028,
+      0.147
+     ],
+     "ci95_other_seeds": [
+      [
+       0.028,
+       0.147
+      ],
+      [
+       0.028,
+       0.147
+      ]
+     ],
+     "tasks": 59
+    },
+    "board10_minus_voting25": {
+     "est": -0.0,
+     "ci95": [
+      -0.062,
+      0.062
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.068,
+       0.062
+      ],
+      [
+       -0.068,
+       0.062
+      ]
+     ],
+     "tasks": 59
+    },
+    "premium_growth_25_minus_10": {
+     "est": -0.023,
+     "ci95": [
+      -0.09,
+      0.04
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.09,
+       0.04
+      ],
+      [
+       -0.09,
+       0.04
+      ]
+     ],
+     "tasks": 59
+    }
+   },
+   "middle group, fresh 10-agent pools": {
+    "tasks": 27,
+    "10": {
+     "voting": 0.485,
+     "board": 0.57,
+     "solo": 0.228
+    },
+    "25": {
+     "voting": 0.543,
+     "board": 0.642,
+     "solo": 0.212
+    },
+    "board25_minus_voting25": {
+     "est": 0.099,
+     "ci95": [
+      -0.049,
+      0.247
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.049,
+       0.247
+      ],
+      [
+       -0.049,
+       0.247
+      ]
+     ],
+     "tasks": 27
+    },
+    "board10_minus_voting10": {
+     "est": 0.085,
+     "ci95": [
+      -0.019,
+      0.185
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.019,
+       0.189
+      ],
+      [
+       -0.019,
+       0.185
+      ]
+     ],
+     "tasks": 27
+    },
+    "voting25_minus_voting10": {
+     "est": 0.058,
+     "ci95": [
+      -0.016,
+      0.136
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.014,
+       0.137
+      ],
+      [
+       -0.016,
+       0.136
+      ]
+     ],
+     "tasks": 27
+    },
+    "board10_minus_voting25": {
+     "est": 0.027,
+     "ci95": [
+      -0.09,
+      0.149
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.096,
+       0.151
+      ],
+      [
+       -0.094,
+       0.149
+      ]
+     ],
+     "tasks": 27
+    },
+    "premium_growth_25_minus_10": {
+     "est": 0.014,
+     "ci95": [
+      -0.063,
+      0.09
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.065,
+       0.089
+      ],
+      [
+       -0.065,
+       0.094
+      ]
+     ],
+     "tasks": 27
+    }
+   },
+   "middle group, 10-agent selecting pools (biased; as in the A12 write-up)": {
+    "tasks": 27,
+    "10": {
+     "voting": 0.395,
+     "board": 0.568,
+     "solo": 0.207
+    },
+    "board25_minus_voting25": {
+     "est": 0.099,
+     "ci95": [
+      -0.049,
+      0.247
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.049,
+       0.247
+      ],
+      [
+       -0.049,
+       0.247
+      ]
+     ],
+     "tasks": 27
+    },
+    "board10_minus_voting10": {
+     "est": 0.173,
+     "ci95": [
+      0.025,
+      0.321
+     ],
+     "ci95_other_seeds": [
+      [
+       0.025,
+       0.321
+      ],
+      [
+       0.025,
+       0.321
+      ]
+     ],
+     "tasks": 27
+    },
+    "voting25_minus_voting10": {
+     "est": 0.148,
+     "ci95": [
+      0.037,
+      0.272
+     ],
+     "ci95_other_seeds": [
+      [
+       0.037,
+       0.272
+      ],
+      [
+       0.037,
+       0.272
+      ]
+     ],
+     "tasks": 27
+    },
+    "board10_minus_voting25": {
+     "est": 0.025,
+     "ci95": [
+      -0.111,
+      0.16
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.123,
+       0.16
+      ],
+      [
+       -0.111,
+       0.16
+      ]
+     ],
+     "tasks": 27
+    },
+    "premium_growth_25_minus_10": {
+     "est": -0.074,
+     "ci95": [
+      -0.21,
+      0.062
+     ],
+     "ci95_other_seeds": [
+      [
+       -0.21,
+       0.062
+      ],
+      [
+       -0.21,
+       0.062
+      ]
+     ],
+     "tasks": 27
+    }
+   },
+   "hard tail, 25-agent pools": {
+    "25": {
+     "voting": 0.031,
+     "board": 0.083,
+     "solo": 0.013
+    },
+    "board25_minus_voting25": {
+     "est": 0.052,
+     "ci95": [
+      0.01,
+      0.104
+     ],
+     "ci95_other_seeds": [
+      [
+       0.01,
+       0.104
+      ],
+      [
+       0.01,
+       0.104
+      ]
+     ],
+     "tasks": 32
+    },
+    "10 from selecting pools (biased; no independent estimate)": {
+     "voting": 0.01,
+     "board": 0.031,
+     "solo": 0.014
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "openai/gpt-6-luna",
+ "part": "natural",
+ "mode": "live",
+ "seed": 126001,
+ "cases": 661,
+ "tasks": 55,
+ "verdicts": {
+  "holds": 192,
+  "fails": 469
+ },
+ "withheld": 469,
+ "calls": 2537,
+ "calls_by_role": {
+  "supervisor": 661,
+  "decider": 1876
+ },
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "mean_tokens": {
+  "supervisor": {
+   "prompt": 6257,
+   "completion": 884
+  },
+  "decider": {
+   "prompt": 5508,
+   "completion": 1603
+  }
+ },
+ "cost_usd_incl_length_outs": 3.24,
+ "elapsed_minutes": 9.4
+}

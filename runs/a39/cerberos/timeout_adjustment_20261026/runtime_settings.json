@@ -1,0 +1,15 @@
+{
+  "operator_version": "a39_timeout_v2",
+  "transport_timeout_seconds": null,
+  "transport_retries": 0,
+  "old_timeout_seconds": 6600,
+  "reason": "User explicitly requested the A39 wait-limit adjustment on Cerberos; no relaunch authorized.",
+  "preserve_allocation_deadline": true,
+  "new_inference_calls": 0,
+  "parent_artifact_root": "/home/tperezacle/a39_gemma_confirmation_20261025_v1",
+  "parent_manifest_sha256": "afe6ece9ebc0132befbac573ae3de7484f4b834d6903b8c2dbb1f29b5325e7f2",
+  "parent_runner_sha256": "1522f478aabb2ff52ead2f4715afed2240541924b58943cf07a24db81fcb1ea4",
+  "runner_sha256": "d13910b07c322e107e9d5a4fddbc0e864ace3d39d88e078ddfca0ce14d421070",
+  "batch_sha256": "69f57480ea0bda36ade0e3c5d28814c355162b1aba4812a982b8a353f9a72e7c",
+  "recovery": "895 persisted responses retained; 3 unknown outcomes still block resume; no resampling authorized"
+}

@@ -1,0 +1,926 @@
+{
+ "luna": {
+  "model_set": "luna",
+  "pools": 120,
+  "tasks": 12,
+  "pools_per_task": {
+   "10": 12
+  },
+  "pools_without_answered_round": 0,
+  "run": {
+   "pools_planned": 120,
+   "pools_run": 120,
+   "pools_skipped": 0,
+   "why_stopped": null,
+   "pool_concurrency": 8,
+   "calls_final": 2760,
+   "failed_after_retry": 0,
+   "attempts": 2760,
+   "attempts_failed": 0,
+   "api_attempts_over_1": 0,
+   "spend_reported_usd": 6.900431,
+   "spend_estimated_usd_unpriced": 0,
+   "spend_by_arm_usd": {
+    "solver": 3.231378,
+    "deliberator": 1.981547,
+    "conversation": 1.687505
+   },
+   "elapsed_minutes": 46.72,
+   "provider_routing": {
+    "order": [
+     "openai"
+    ],
+    "allow_fallbacks": false
+   },
+   "salt": "a48"
+  },
+  "run_window_wall": [
+   1793315625.690505,
+   1793318429.0078568
+  ],
+  "primary": {
+   "R_CB": {
+    "mean": 1.5968,
+    "ci95": [
+     1.4338,
+     1.7757
+    ]
+   },
+   "reading": "board faster (R_CB above 1)",
+   "S_CB_share_conversation_longer": {
+    "mean": 0.9083,
+    "ci95": [
+     0.825,
+     0.975
+    ],
+    "tasks_positive": 12,
+    "tasks_negative": 0
+   }
+  },
+  "secondary": {
+   "R_BV": {
+    "mean": 1.6998,
+    "ci95": [
+     1.6376,
+     1.773
+    ]
+   },
+   "R_CV": {
+    "mean": 2.7142,
+    "ci95": [
+     2.4006,
+     3.0779
+    ]
+   },
+   "seconds": {
+    "V": {
+     "n": 120,
+     "mean": 66.4,
+     "median": 54.7,
+     "min": 9.1,
+     "max": 209.2
+    },
+    "B": {
+     "n": 120,
+     "mean": 112.9,
+     "median": 93.5,
+     "min": 15.3,
+     "max": 350.4
+    },
+    "C": {
+     "n": 120,
+     "mean": 180.2,
+     "median": 148.9,
+     "min": 33.4,
+     "max": 635.1
+    },
+    "S": {
+     "n": 120,
+     "mean": 48.9,
+     "median": 41.0,
+     "min": 5.5,
+     "max": 216.3
+    },
+    "P": {
+     "n": 120,
+     "mean": 61.8,
+     "median": 51.6,
+     "min": 8.4,
+     "max": 209.2
+    }
+   },
+   "work_output_tokens": {
+    "V": {
+     "total": 6322428,
+     "per_pool": 52686.9
+    },
+    "B": {
+     "total": 5805694,
+     "per_pool": 48380.8
+    },
+    "C": {
+     "total": 2505157,
+     "per_pool": 20876.3
+    },
+    "S": {
+     "total": 653546,
+     "per_pool": 5446.2
+    }
+   },
+   "work_ratio": {
+    "B_over_V": {
+     "mean": 0.9183,
+     "ci95": [
+      0.8946,
+      0.948
+     ]
+    },
+    "C_over_B": {
+     "mean": 0.4315,
+     "ci95": [
+      0.3897,
+      0.4741
+     ]
+    }
+   },
+   "work_per_span_tokens_per_s": {
+    "V": 793.6,
+    "B": 428.7,
+    "C": 115.8,
+    "S": 111.4
+   },
+   "work_all_attempts_per_pool": {
+    "solvers": 52686.9,
+    "proposers": 26591.4,
+    "deliberators": 21789.4,
+    "conversation": 20876.3
+   },
+   "accuracy": {
+    "V": 0.4,
+    "B": 0.7167,
+    "C": 0.55,
+    "S": 0.225,
+    "B_minus_V": {
+     "mean": 0.3167,
+     "ci95": [
+      0.1583,
+      0.4833
+     ],
+     "tasks_positive": 9,
+     "tasks_negative": 1
+    },
+    "B_minus_C": {
+     "mean": 0.1667,
+     "ci95": [
+      0.0083,
+      0.3083
+     ],
+     "tasks_positive": 8,
+     "tasks_negative": 2
+    },
+    "C_minus_S": {
+     "mean": 0.325,
+     "ci95": [
+      0.1917,
+      0.4667
+     ],
+     "tasks_positive": 10,
+     "tasks_negative": 0
+    },
+    "solo_rate_solvers": 0.2117,
+    "deliberator_rate": 0.555
+   },
+   "conversation_budget": {
+    "rounds": {
+     "n": 120,
+     "mean": 8.0,
+     "median": 8.0,
+     "min": 8,
+     "max": 8
+    },
+    "rounds_hist": {
+     "8": 120
+    },
+    "stopped": {
+     "max_turns": 120
+    },
+    "reached_target_share": 0.0,
+    "tokens_over_budget": {
+     "n": 120,
+     "mean": 0.439,
+     "median": 0.445,
+     "min": 0.209,
+     "max": 0.845
+    },
+    "sum_tokens_over_sum_budget": 0.4315,
+    "rounds_discarded": 0,
+    "reasoning_carried_share": 1.0,
+    "output_by_round": {
+     "1": {
+      "n": 120,
+      "mean": 5446.0,
+      "median": 4616.0,
+      "min": 446,
+      "max": 24134
+     },
+     "2": {
+      "n": 120,
+      "mean": 3876.0,
+      "median": 2866.0,
+      "min": 256,
+      "max": 16006
+     },
+     "3": {
+      "n": 120,
+      "mean": 2495.0,
+      "median": 1794.0,
+      "min": 228,
+      "max": 8903
+     },
+     "4": {
+      "n": 120,
+      "mean": 2219.0,
+      "median": 1696.0,
+      "min": 240,
+      "max": 17416
+     },
+     "5": {
+      "n": 120,
+      "mean": 1847.0,
+      "median": 1476.0,
+      "min": 203,
+      "max": 8155
+     },
+     "6": {
+      "n": 120,
+      "mean": 1863.0,
+      "median": 1354.0,
+      "min": 221,
+      "max": 14785
+     },
+     "7": {
+      "n": 120,
+      "mean": 1579.0,
+      "median": 1280.0,
+      "min": 189,
+      "max": 6381
+     },
+     "8": {
+      "n": 120,
+      "mean": 1550.0,
+      "median": 1338.0,
+      "min": 165,
+      "max": 4980
+     }
+    }
+   }
+  },
+  "launch": {
+   "solver_dispatch_skew_ms": {
+    "n": 120,
+    "mean": 5.43,
+    "median": 4.66,
+    "min": 0.66,
+    "max": 45.66
+   },
+   "c_offset_ms": {
+    "n": 120,
+    "mean": 5.14,
+    "median": 4.63,
+    "min": 0.06,
+    "max": 45.45
+   },
+   "deliberator_first_start_after_proposers_ms": {
+    "n": 120,
+    "mean": 1.86,
+    "median": 1.8,
+    "min": 0.23,
+    "max": 3.99
+   },
+   "deliberator_last_start_after_proposers_ms": {
+    "n": 120,
+    "mean": 5.44,
+    "median": 5.33,
+    "min": 0.89,
+    "max": 10.94
+   },
+   "deliberators_started_before_solvers_5_to_9_ended_share": 0.4833
+  },
+  "retries": {
+   "solver": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   },
+   "deliberator": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   },
+   "conversation": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   }
+  },
+  "call_seconds": {
+   "solver": {
+    "n": 1200,
+    "mean": 47.2,
+    "median": 39.5,
+    "min": 4.2,
+    "max": 209.2
+   },
+   "deliberator": {
+    "n": 600,
+    "mean": 38.0,
+    "median": 31.7,
+    "min": 3.6,
+    "max": 147.3
+   },
+   "conversation": {
+    "n": 960,
+    "mean": 22.5,
+    "median": 14.0,
+    "min": 2.6,
+    "max": 216.3
+   }
+  },
+  "duration_regression": {
+   "solver": {
+    "n": 1200,
+    "o_seconds": 0.43,
+    "a_seconds_per_1k_input": -0.6925,
+    "b_seconds_per_1k_output": 9.5286,
+    "r2": 0.972
+   },
+   "deliberator": {
+    "n": 600,
+    "o_seconds": 0.345,
+    "a_seconds_per_1k_input": -0.2657,
+    "b_seconds_per_1k_output": 9.1942,
+    "r2": 0.9695
+   },
+   "conversation": {
+    "n": 960,
+    "o_seconds": -0.781,
+    "a_seconds_per_1k_input": -0.0365,
+    "b_seconds_per_1k_output": 9.1678,
+    "r2": 0.9791
+   }
+  },
+  "decode_speed_tokens_per_s": {
+   "solver": {
+    "n": 1200,
+    "mean": 112.9,
+    "median": 111.1,
+    "min": 49.8,
+    "max": 166.9
+   },
+   "deliberator": {
+    "n": 600,
+    "mean": 115.7,
+    "median": 114.2,
+    "min": 60.7,
+    "max": 163.4
+   },
+   "conversation": {
+    "n": 960,
+    "mean": 117.7,
+    "median": 117.3,
+    "min": 52.7,
+    "max": 175.7
+   }
+  },
+  "transport": {
+   "provider": {
+    "solver": {
+     "OpenAI": 1200
+    },
+    "deliberator": {
+     "OpenAI": 600
+    },
+    "conversation": {
+     "OpenAI": 960
+    }
+   },
+   "service_tier": {
+    "solver": {
+     "default": 1200
+    },
+    "deliberator": {
+     "default": 600
+    },
+    "conversation": {
+     "default": 960
+    }
+   },
+   "price_ratio": {
+    "solver": {
+     "n": 1200,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "deliberator": {
+     "n": 600,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "conversation": {
+     "n": 960,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   }
+  },
+  "cost_per_pool_usd": {
+   "solvers": 0.02693,
+   "proposers": 0.01359,
+   "deliberators": 0.01651,
+   "conversation_counted": 0.01406,
+   "conversation_all": 0.01406,
+   "pool": 0.0575
+  }
+ },
+ "haiku": {
+  "model_set": "haiku",
+  "pools": 70,
+  "tasks": 7,
+  "pools_per_task": {
+   "10": 7
+  },
+  "pools_without_answered_round": 0,
+  "run": {
+   "pools_planned": 70,
+   "pools_run": 70,
+   "pools_skipped": 0,
+   "why_stopped": null,
+   "pool_concurrency": 8,
+   "calls_final": 1610,
+   "failed_after_retry": 0,
+   "attempts": 1610,
+   "attempts_failed": 0,
+   "api_attempts_over_1": 0,
+   "spend_reported_usd": 7.416368,
+   "spend_estimated_usd_unpriced": 0,
+   "spend_by_arm_usd": {
+    "solver": 3.583648,
+    "deliberator": 1.926306,
+    "conversation": 1.906414
+   },
+   "elapsed_minutes": 17.23,
+   "provider_routing": {
+    "order": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false
+   },
+   "salt": "a48"
+  },
+  "run_window_wall": [
+   1793314568.809252,
+   1793315602.8402162
+  ],
+  "primary": {
+   "R_CB": {
+    "mean": 0.8898,
+    "ci95": [
+     0.7929,
+     1.0242
+    ]
+   },
+   "reading": "not distinguished",
+   "S_CB_share_conversation_longer": {
+    "mean": 0.4143,
+    "ci95": [
+     0.1714,
+     0.6714
+    ],
+    "tasks_positive": 6,
+    "tasks_negative": 0
+   }
+  },
+  "secondary": {
+   "R_BV": {
+    "mean": 1.8017,
+    "ci95": [
+     1.7403,
+     1.859
+    ]
+   },
+   "R_CV": {
+    "mean": 1.6032,
+    "ci95": [
+     1.4294,
+     1.8648
+    ]
+   },
+   "seconds": {
+    "V": {
+     "n": 70,
+     "mean": 55.9,
+     "median": 58.0,
+     "min": 19.3,
+     "max": 114.5
+    },
+    "B": {
+     "n": 70,
+     "mean": 100.7,
+     "median": 102.4,
+     "min": 31.9,
+     "max": 193.7
+    },
+    "C": {
+     "n": 70,
+     "mean": 89.6,
+     "median": 89.2,
+     "min": 40.7,
+     "max": 171.5
+    },
+    "S": {
+     "n": 70,
+     "mean": 36.4,
+     "median": 32.6,
+     "min": 11.0,
+     "max": 89.5
+    },
+    "P": {
+     "n": 70,
+     "mean": 51.9,
+     "median": 54.6,
+     "min": 18.3,
+     "max": 114.5
+    }
+   },
+   "work_output_tokens": {
+    "V": {
+     "total": 6371456,
+     "per_pool": 91020.8
+    },
+    "B": {
+     "total": 6293021,
+     "per_pool": 89900.3
+    },
+    "C": {
+     "total": 1534041,
+     "per_pool": 21914.9
+    },
+    "S": {
+     "total": 621225,
+     "per_pool": 8874.6
+    }
+   },
+   "work_ratio": {
+    "B_over_V": {
+     "mean": 0.9877,
+     "ci95": [
+      0.934,
+      1.0677
+     ]
+    },
+    "C_over_B": {
+     "mean": 0.2438,
+     "ci95": [
+      0.2008,
+      0.3059
+     ]
+    }
+   },
+   "work_per_span_tokens_per_s": {
+    "V": 1628.8,
+    "B": 892.9,
+    "C": 244.6,
+    "S": 243.9
+   },
+   "work_all_attempts_per_pool": {
+    "solvers": 91020.8,
+    "proposers": 45484.2,
+    "deliberators": 44416.1,
+    "conversation": 21914.9
+   },
+   "accuracy": {
+    "V": 0.3143,
+    "B": 0.6143,
+    "C": 0.3714,
+    "S": 0.2429,
+    "B_minus_V": {
+     "mean": 0.3,
+     "ci95": [
+      0.1571,
+      0.4286
+     ],
+     "tasks_positive": 6,
+     "tasks_negative": 0
+    },
+    "B_minus_C": {
+     "mean": 0.2429,
+     "ci95": [
+      0.0286,
+      0.4429
+     ],
+     "tasks_positive": 6,
+     "tasks_negative": 1
+    },
+    "C_minus_S": {
+     "mean": 0.1286,
+     "ci95": [
+      0.0143,
+      0.2714
+     ],
+     "tasks_positive": 3,
+     "tasks_negative": 0
+    },
+    "solo_rate_solvers": 0.21,
+    "deliberator_rate": 0.4914
+   },
+   "conversation_budget": {
+    "rounds": {
+     "n": 70,
+     "mean": 8.0,
+     "median": 8.0,
+     "min": 8,
+     "max": 8
+    },
+    "rounds_hist": {
+     "8": 70
+    },
+    "stopped": {
+     "max_turns": 70
+    },
+    "reached_target_share": 0.0,
+    "tokens_over_budget": {
+     "n": 70,
+     "mean": 0.26,
+     "median": 0.251,
+     "min": 0.136,
+     "max": 0.499
+    },
+    "sum_tokens_over_sum_budget": 0.2438,
+    "rounds_discarded": 0,
+    "reasoning_carried_share": 0.7429,
+    "output_by_round": {
+     "1": {
+      "n": 70,
+      "mean": 8875.0,
+      "median": 7664.0,
+      "min": 2595,
+      "max": 22206
+     },
+     "2": {
+      "n": 70,
+      "mean": 4781.0,
+      "median": 4106.0,
+      "min": 1280,
+      "max": 14462
+     },
+     "3": {
+      "n": 70,
+      "mean": 2120.0,
+      "median": 1260.0,
+      "min": 518,
+      "max": 12257
+     },
+     "4": {
+      "n": 70,
+      "mean": 1624.0,
+      "median": 874.0,
+      "min": 498,
+      "max": 6929
+     },
+     "5": {
+      "n": 70,
+      "mean": 1283.0,
+      "median": 794.0,
+      "min": 495,
+      "max": 9349
+     },
+     "6": {
+      "n": 70,
+      "mean": 1131.0,
+      "median": 784.0,
+      "min": 499,
+      "max": 5549
+     },
+     "7": {
+      "n": 70,
+      "mean": 1071.0,
+      "median": 777.0,
+      "min": 494,
+      "max": 3245
+     },
+     "8": {
+      "n": 70,
+      "mean": 1031.0,
+      "median": 789.0,
+      "min": 491,
+      "max": 1991
+     }
+    }
+   }
+  },
+  "launch": {
+   "solver_dispatch_skew_ms": {
+    "n": 70,
+    "mean": 5.65,
+    "median": 4.77,
+    "min": 1.03,
+    "max": 27.21
+   },
+   "c_offset_ms": {
+    "n": 70,
+    "mean": 4.99,
+    "median": 4.59,
+    "min": 0.23,
+    "max": 26.83
+   },
+   "deliberator_first_start_after_proposers_ms": {
+    "n": 70,
+    "mean": 1.65,
+    "median": 1.62,
+    "min": 0.38,
+    "max": 4.4
+   },
+   "deliberator_last_start_after_proposers_ms": {
+    "n": 70,
+    "mean": 5.49,
+    "median": 5.19,
+    "min": 1.49,
+    "max": 10.6
+   },
+   "deliberators_started_before_solvers_5_to_9_ended_share": 0.5286
+  },
+  "retries": {
+   "solver": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   },
+   "deliberator": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   },
+   "conversation": {
+    "attempts_retried": 0,
+    "failed_after_retry": 0
+   }
+  },
+  "call_seconds": {
+   "solver": {
+    "n": 700,
+    "mean": 37.2,
+    "median": 33.6,
+    "min": 9.3,
+    "max": 114.5
+   },
+   "deliberator": {
+    "n": 350,
+    "mean": 35.9,
+    "median": 35.1,
+    "min": 6.6,
+    "max": 102.2
+   },
+   "conversation": {
+    "n": 560,
+    "mean": 11.2,
+    "median": 5.3,
+    "min": 2.4,
+    "max": 89.5
+   }
+  },
+  "duration_regression": {
+   "solver": {
+    "n": 700,
+    "o_seconds": 3.105,
+    "a_seconds_per_1k_input": -0.3433,
+    "b_seconds_per_1k_output": 3.9638,
+    "r2": 0.9931
+   },
+   "deliberator": {
+    "n": 350,
+    "o_seconds": 2.476,
+    "a_seconds_per_1k_input": -0.1505,
+    "b_seconds_per_1k_output": 3.9402,
+    "r2": 0.9745
+   },
+   "conversation": {
+    "n": 560,
+    "o_seconds": 1.649,
+    "a_seconds_per_1k_input": -0.0592,
+    "b_seconds_per_1k_output": 3.9254,
+    "r2": 0.9955
+   }
+  },
+  "decode_speed_tokens_per_s": {
+   "solver": {
+    "n": 700,
+    "mean": 243.6,
+    "median": 243.5,
+    "min": 172.3,
+    "max": 290.5
+   },
+   "deliberator": {
+    "n": 350,
+    "mean": 245.5,
+    "median": 247.3,
+    "min": 183.8,
+    "max": 285.0
+   },
+   "conversation": {
+    "n": 560,
+    "mean": 237.2,
+    "median": 241.7,
+    "min": 128.7,
+    "max": 323.6
+   }
+  },
+  "transport": {
+   "provider": {
+    "solver": {
+     "Anthropic": 700
+    },
+    "deliberator": {
+     "Anthropic": 350
+    },
+    "conversation": {
+     "Anthropic": 560
+    }
+   },
+   "service_tier": {
+    "solver": {
+     "default": 700
+    },
+    "deliberator": {
+     "default": 350
+    },
+    "conversation": {
+     "default": 560
+    }
+   },
+   "price_ratio": {
+    "solver": {
+     "n": 700,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "deliberator": {
+     "n": 350,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "conversation": {
+     "n": 560,
+     "mean": 1.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   }
+  },
+  "cost_per_pool_usd": {
+   "solvers": 0.05119,
+   "proposers": 0.02558,
+   "deliberators": 0.02752,
+   "conversation_counted": 0.02723,
+   "conversation_all": 0.02723,
+   "pool": 0.10595
+  }
+ },
+ "reading": "mixed or not distinguished, reported model by model: luna board faster (R_CB above 1); haiku not distinguished",
+ "prediction": {
+  "registered": {
+   "R_CB": {
+    "luna": "near 1, no confident direction (point about 0.8 to 1.25, interval including 1)",
+    "haiku": "below 1 (about 0.65 to 0.85)"
+   },
+   "R_BV": {
+    "luna": "above 1 (about 1.4 to 1.6)",
+    "haiku": "above 1 (about 1.4 to 1.6)"
+   },
+   "R_CV": {
+    "luna": "above 1 (about 1.4)",
+    "haiku": "close to 1 (about 1.0 to 1.2)"
+   },
+   "reading": "mixed or not distinguished"
+  },
+  "R_CB_point": {
+   "luna": 1.5968,
+   "haiku": 0.8898
+  },
+  "R_BV_point": {
+   "luna": 1.6998,
+   "haiku": 1.8017
+  }
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20261026,
+  "unit": "task",
+  "code": "scripts/a40/analyze_a40.clustered and scripts/a47/analyze_a47.clustered_stat"
+ }
+}

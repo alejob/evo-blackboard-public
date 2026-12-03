@@ -1,0 +1,24 @@
+Find a complete coloring of the given graph using integer colors from 0 to
+color_count - 1. Every edge joins two nodes that must have different colors.
+The nodes are listed in order: n0, n1, and so on. Entry i of a colors array
+is the color of node ni. Produce your best solution in this response.
+
+Return one JSON object with note and action. Keep note brief (at most 400
+characters); an empty note is allowed.
+For a complete coloring, use action
+{"kind":"colors","colors":[...],"parents":[]} with one color per node.
+The action's parents may contain zero, one or two different IDs from
+available_parent_ids, to describe the proposals you used as search lineage.
+For a revision, use action
+{"kind":"patch","parent":"proposal_ID","moves":[{"node":0,"color":1}]}.
+A patch has one parent string inside action, selected from available_parent_ids.
+Its moves change that parent's complete coloring. Node indices start at 0;
+each changed node may occur only once. There is no separate parents array
+for a patch. If available_parent_ids is empty, only a complete coloring is
+available. The response schema encodes these choices for your current view.
+
+All workers have the same interface. Choose your own coloring, parent,
+revision, restart, and division of work. Notes may describe conjectures,
+counterexamples or coordination proposals. Blackboard records carry evidence
+labels; notes and parent references are not mathematical proofs. Only the
+external deterministic checker can certify an answer.

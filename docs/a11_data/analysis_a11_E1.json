@@ -1,0 +1,81 @@
+{
+ "D": {
+  "105005": -0.2024,
+  "105006": 0.5833,
+  "105007": 0.1071,
+  "105008": 0.2262
+ },
+ "C": {
+  "105005": -0.0039,
+  "105006": 0.1369,
+  "105007": -0.0347,
+  "105008": 0.0476
+ },
+ "final_share_selection": {
+  "hill": {
+   "105005": 0.417,
+   "105006": 1.0,
+   "105007": 1.0,
+   "105008": 1.0
+  },
+  "noreward": {
+   "105005": 1.0,
+   "105006": 0.417,
+   "105007": 1.0,
+   "105008": 1.0
+  }
+ },
+ "same_gen_board_minus_vote": {
+  "hill": {
+   "105005": 0.0618,
+   "105006": 0.1643,
+   "105007": 0.2224,
+   "105008": 0.1669
+  },
+  "noreward": {
+   "105005": 0.0208,
+   "105006": 0.0575,
+   "105007": -0.003,
+   "105008": 0.0517
+  }
+ },
+ "withholding": {
+  "105005": {
+   "hill_late": 0.208,
+   "noreward_late": 0.646,
+   "withholds": false
+  },
+  "105006": {
+   "hill_late": 1.0,
+   "noreward_late": 0.125,
+   "withholds": true
+  },
+  "105007": {
+   "hill_late": 0.708,
+   "noreward_late": 0.458,
+   "withholds": false
+  },
+  "105008": {
+   "hill_late": 0.979,
+   "noreward_late": 0.729,
+   "withholds": false
+  }
+ },
+ "D_summary": {
+  "mean": 0.1786,
+  "positive": 3,
+  "seeds": 4,
+  "threshold": 0.21,
+  "min_positive": 3,
+  "MET": false
+ },
+ "C_summary": {
+  "mean": 0.0365,
+  "positive": 2,
+  "seeds": 4,
+  "threshold": 0.035,
+  "min_positive": 3,
+  "MET": false
+ },
+ "withholding_count": 1
+}

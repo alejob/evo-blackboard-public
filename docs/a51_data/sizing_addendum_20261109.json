@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-11-09T19:12:21.394922+00:00",
+  "budget_record": "/home/tperezacle/gemma31b_a51_20261105_v1/operator_budget_20261109.json",
+  "prediction_file": "/home/tperezacle/gemma31b_a51_20261105_v1/analysis/prediction.json",
+  "prediction_sha256": "6755abec970be6453e6edf13c1a6b9c6723a9bfda69d8769c498c30a76957ec1",
+  "sizing": {
+    "budget_gpu_hours": 1000.0,
+    "problems": 105,
+    "predicted_gpu_hours": 142.37501817576364,
+    "tried": {
+      "105": 142.37501817576364
+    }
+  },
+  "note": "Prospective local addendum before any A51 step-2 calls; publication not implied."
+}

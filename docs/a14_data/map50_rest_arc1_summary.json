@@ -1,0 +1,84 @@
+{
+ "model": "openai/gpt-6-luna",
+ "agents": 50,
+ "extra_voters": 50,
+ "arms": {
+  "half_all": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   25,
+   25,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   25,
+   25,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   40,
+   10,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   25,
+   25,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 69,
+ "calls": 17940,
+ "failed_after_retry": 0,
+ "retried": 3,
+ "length_outs": 0,
+ "other_failures": [
+  "APIClientError: API completion endpoint returned malformed JSON: https://openrouter.ai/api/v1/chat/completions",
+  "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi"
+ ],
+ "accuracy": {
+  "voting": 0.159,
+  "half_all": 0.203,
+  "half_all|everyone": 0.174,
+  "half_two": 0.145,
+  "half_all_verify": 0.174,
+  "half_all_prc": 0.232,
+  "half_all_prc|everyone": 0.203,
+  "eighty_all": 0.145,
+  "eighty_all|everyone": 0.116,
+  "no_peer": 0.203,
+  "blind_grid": 0.159,
+  "solo_rate": 0.091,
+  "voting@50": 0.159,
+  "voting@55": 0.145,
+  "voting@60": 0.13,
+  "voting@65": 0.13,
+  "voting@70": 0.145,
+  "voting@75": 0.159,
+  "voting@80": 0.145,
+  "voting@85": 0.174,
+  "voting@90": 0.145,
+  "voting@95": 0.145,
+  "voting@100": 0.13
+ },
+ "cost_usd_incl_length_outs": 87.43
+}

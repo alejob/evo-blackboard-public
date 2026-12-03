@@ -1,0 +1,75 @@
+{
+ "NOT_REGISTERED": "post hoc, computed after the registered analysis",
+ "luna": {
+  "failed_attempts": {
+   "C_provider_error": {
+    "n": 4,
+    "seconds_total": 306.9,
+    "seconds_max": 301.2
+   },
+   "G_length_out": {
+    "n": 4,
+    "seconds_total": 2866.6,
+    "seconds_max": 785.6
+   },
+   "G_provider_error": {
+    "n": 9,
+    "seconds_total": 329.1,
+    "seconds_max": 118.5
+   }
+  },
+  "boards_with_a_failed_attempt": 15,
+  "clean_boards": 113,
+  "clean": {
+   "R_seconds": {
+    "mean": 1.8985,
+    "ci95": [
+     1.6727,
+     2.131
+    ]
+   },
+   "R_tok": {
+    "mean": 1.9153,
+    "ci95": [
+     1.6826,
+     2.1556
+    ]
+   },
+   "R_over_R_tok": {
+    "mean": 0.9912,
+    "ci95": [
+     0.9722,
+     1.0101
+    ]
+   }
+  }
+ },
+ "haiku": {
+  "failed_attempts": {},
+  "boards_with_a_failed_attempt": 0,
+  "clean_boards": 78,
+  "clean": {
+   "R_seconds": {
+    "mean": 1.3313,
+    "ci95": [
+     1.2153,
+     1.4586
+    ]
+   },
+   "R_tok": {
+    "mean": 1.2858,
+    "ci95": [
+     1.1678,
+     1.4116
+    ]
+   },
+   "R_over_R_tok": {
+    "mean": 1.0354,
+    "ci95": [
+     1.0153,
+     1.0616
+    ]
+   }
+  }
+ }
+}

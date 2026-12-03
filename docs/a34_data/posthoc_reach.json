@@ -1,0 +1,185 @@
+{
+ "note": "A34 post hoc (computed after the registered results): the within-task slope on whether the right answer is among the five posted, and two descriptive cuts of the Trap boards",
+ "models": {
+  "luna": {
+   "all": {
+    "board_minus_voting_on_reach": {
+     "slope": 0.0437,
+     "lo": -0.132,
+     "hi": 0.2346,
+     "supported": false,
+     "boards": 17621,
+     "tasks": 62,
+     "tasks_with_variation": 28
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": 0.0013,
+     "lo": -0.0449,
+     "hi": 0.0519,
+     "supported": false,
+     "boards": 8943,
+     "tasks": 62,
+     "tasks_with_variation": 15
+    }
+   },
+   "Trap": {
+    "board_minus_voting_on_reach": {
+     "slope": 0.0584,
+     "lo": -0.115,
+     "hi": 0.2619,
+     "supported": false,
+     "boards": 9007,
+     "tasks": 13,
+     "tasks_with_variation": 9
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": -0.0002,
+     "lo": -0.0467,
+     "hi": 0.0493,
+     "supported": false,
+     "boards": 5000,
+     "tasks": 13,
+     "tasks_with_variation": 9
+    }
+   },
+   "Easy": {
+    "board_minus_voting_on_reach": {
+     "slope": -0.25,
+     "lo": -0.4222,
+     "hi": -0.0554,
+     "supported": false,
+     "boards": 8614,
+     "tasks": 49,
+     "tasks_with_variation": 19
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": 0.1135,
+     "lo": -0.0615,
+     "hi": 0.4885,
+     "supported": false,
+     "boards": 3943,
+     "tasks": 49,
+     "tasks_with_variation": 6
+    }
+   },
+   "trap_voting_wrong": {
+    "boards": 7591,
+    "right_posted_share": 0.3657,
+    "board_right_when_posted": [
+     0.5447,
+     0.3805,
+     0.6971
+    ],
+    "board_right_when_not_posted": [
+     0.0727,
+     0.0063,
+     0.2218
+    ]
+   },
+   "trap_unanimous_wrong": {
+    "boards": 545,
+    "tasks": 13,
+    "board_right": [
+     0.1046,
+     0.0098,
+     0.2903
+    ],
+    "voting_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "haiku": {
+   "all": {
+    "board_minus_voting_on_reach": {
+     "slope": 0.2237,
+     "lo": 0.0574,
+     "hi": 0.371,
+     "supported": true,
+     "boards": 17298,
+     "tasks": 96,
+     "tasks_with_variation": 24
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": 0.0074,
+     "lo": -0.0565,
+     "hi": 0.0729,
+     "supported": false,
+     "boards": 8813,
+     "tasks": 96,
+     "tasks_with_variation": 17
+    }
+   },
+   "Trap": {
+    "board_minus_voting_on_reach": {
+     "slope": 0.2383,
+     "lo": 0.0734,
+     "hi": 0.3946,
+     "supported": true,
+     "boards": 9119,
+     "tasks": 35,
+     "tasks_with_variation": 14
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": 0.0074,
+     "lo": -0.0556,
+     "hi": 0.0708,
+     "supported": false,
+     "boards": 4388,
+     "tasks": 35,
+     "tasks_with_variation": 14
+    }
+   },
+   "Easy": {
+    "board_minus_voting_on_reach": {
+     "slope": -0.1859,
+     "lo": -0.4122,
+     "hi": -0.0103,
+     "supported": false,
+     "boards": 8179,
+     "tasks": 61,
+     "tasks_with_variation": 10
+    },
+    "advocate_minus_board_on_reach": {
+     "slope": 0.007,
+     "lo": -1.0,
+     "hi": 1.0,
+     "supported": false,
+     "boards": 4425,
+     "tasks": 61,
+     "tasks_with_variation": 3
+    }
+   },
+   "trap_voting_wrong": {
+    "boards": 8528,
+    "right_posted_share": 0.1277,
+    "board_right_when_posted": [
+     0.5271,
+     0.3333,
+     0.7155
+    ],
+    "board_right_when_not_posted": [
+     0.0147,
+     0.0058,
+     0.0274
+    ]
+   },
+   "trap_unanimous_wrong": {
+    "boards": 927,
+    "tasks": 35,
+    "board_right": [
+     0.0108,
+     0.0,
+     0.0291
+    ],
+    "voting_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+# Quality-only counterpart of the latest Zopi 120-slot condition. All worker,
+# graph, budget, concurrency, retry, topology, and seed settings are frozen;
+# only the evolutionary ordering changes.
+experiment_type = "graph_coloring_evolution"
+seed = 610001
+output_dir = "runs/graph_coloring_topology_well_colored_nodes_only_ollama_zopi_8gpu_15parallel_ctx16k_2replicas_parallel_g50/template"
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 610001
+evolution_count = 16
+held_out_count = 30
+
+[benchmark.graph_generator]
+version = "planted_k_color_v2"
+min_nodes = 18
+max_nodes = 28
+color_count = 3
+cross_color_edge_probability = 0.42
+ensure_chromatic_clique = true
+problem_token_budget = 100000
+problem_max_steps = 3
+
+[worker]
+backend = "ollama"
+model_tag = "gemma3:4b"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 60
+endpoint = "http://127.0.0.1:11500/api/generate"
+timeout = 180
+num_predict = 512
+num_ctx = 16384
+max_call_attempts = 3
+retry_backoff_seconds = 1.0
+seed = 610001
+
+[ga]
+population_size = 6
+generations = 50
+max_generations = 50
+early_stopping_enabled = false
+convergence_patience_generations = 3
+min_relative_fitness_improvement = 0.0
+min_genomic_diversity = 0.0
+selection_mode = "rank_survivor"
+min_nodes = 10
+max_nodes = 10
+fixed_node_count = true
+edge_probability = 0.35
+seed = 610001
+
+[ga.quality_only_objective]
+version = "well_colored_nodes_only_v1"
+metric = "global_conflict_free_node_fraction_best_attempt_v1"
+
+[execution]
+protocol = "synchronous_rounds"
+max_rounds = 3
+max_tokens = 100000
+transitive_visibility = true
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 6
+worker_concurrency_limit = 10
+seed = 610001
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 100000
+comparable = true
+matching_strategy = "equal_predeclared_ceiling"
+seed = 610001

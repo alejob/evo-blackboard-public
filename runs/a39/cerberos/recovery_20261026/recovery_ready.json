@@ -1,0 +1,12 @@
+{
+  "artifact_root": "/home/tperezacle/a39_gemma_confirmation_recovery_20261026_v1",
+  "deadline": "2026-10-28T10:04:02.890927-03:00",
+  "inference_calls": 0,
+  "inherited_responses": 895,
+  "manifest_sha256": "fd85073f5cc247f42e33c8e32b8707c4730b51e13e2717e9ca18a96cc8b9c3e6",
+  "original_unknown_attempts": 3,
+  "parent_unchanged": true,
+  "remaining_calls": 955,
+  "source_host": "cerberos",
+  "transport_timeout_seconds": null
+}

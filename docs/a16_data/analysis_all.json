@@ -1,0 +1,280 @@
+{
+ "gemma": {
+  "model": "google/gemma-4-31b-it",
+  "provider": {
+   "order": [
+    "crusoe"
+   ],
+   "allow_fallbacks": false
+  },
+  "temperature": 1.0,
+  "calls": 160,
+  "failed_after_retry": 0,
+  "length_outs": 0,
+  "rate_limit_events": 179,
+  "other_failures": [
+   "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: Too Many Requests"
+  ],
+  "cost_usd_incl_length_outs": 0.68,
+  "cost_per_call_usd": 0.00425,
+  "mean_prompt_tokens": 3962,
+  "mean_completion_tokens": 9173,
+  "median_seconds": 238.0,
+  "failed_plus_length_out_share": 0.0,
+  "cells": {
+   "hill12": {
+    "tasks": 12,
+    "mean_solo": 0.25,
+    "luna6_mean_solo": 0.167,
+    "never": 7,
+    "always": 0,
+    "in_between": 5
+   },
+   "noreward12": {
+    "tasks": 12,
+    "mean_solo": 0.312,
+    "luna6_mean_solo": 0.236,
+    "never": 6,
+    "always": 1,
+    "in_between": 5
+   },
+   "spread16": {
+    "tasks": 16,
+    "mean_solo": 0.5,
+    "luna6_mean_solo": 0.49,
+    "never": 7,
+    "always": 7,
+    "in_between": 2
+   },
+   "all": {
+    "tasks": 40,
+    "mean_solo": 0.369,
+    "luna6_mean_solo": 0.317,
+    "never": 20,
+    "always": 8,
+    "in_between": 12
+   }
+  },
+  "spearman_with_luna6_solo": 0.682,
+  "answer_diversity": {
+   "mean_distinct_answers_of_4": 2.42,
+   "tasks_all_answers_identical": 8
+  },
+  "usable": true,
+  "projected_cost_10_25_usd": {
+   "at_luna_token_use": 948.0,
+   "completion_ratio_to_luna": 1.39,
+   "rough_projection": 1161,
+   "note": "output share of cost scaled by this model's completion tokens per call over Luna 6's; input unchanged"
+  }
+ },
+ "qwen": {
+  "model": "qwen/qwen3.8-flash",
+  "provider": {
+   "order": [
+    "alibaba"
+   ],
+   "allow_fallbacks": false
+  },
+  "temperature": 1.0,
+  "calls": 160,
+  "failed_after_retry": 76,
+  "length_outs": 167,
+  "rate_limit_events": 0,
+  "other_failures": [],
+  "cost_usd_incl_length_outs": 3.37,
+  "cost_per_call_usd": 0.02106,
+  "mean_prompt_tokens": 2394,
+  "mean_completion_tokens": 19430,
+  "median_seconds": 873.4,
+  "failed_plus_length_out_share": 1.519,
+  "cells": {
+   "hill12": {
+    "tasks": 12,
+    "mean_solo": 0.354,
+    "luna6_mean_solo": 0.167,
+    "never": 4,
+    "always": 1,
+    "in_between": 7
+   },
+   "noreward12": {
+    "tasks": 12,
+    "mean_solo": 0.292,
+    "luna6_mean_solo": 0.236,
+    "never": 7,
+    "always": 1,
+    "in_between": 4
+   },
+   "spread16": {
+    "tasks": 16,
+    "mean_solo": 0.328,
+    "luna6_mean_solo": 0.49,
+    "never": 7,
+    "always": 2,
+    "in_between": 7
+   },
+   "all": {
+    "tasks": 40,
+    "mean_solo": 0.325,
+    "luna6_mean_solo": 0.317,
+    "never": 18,
+    "always": 4,
+    "in_between": 18
+   }
+  },
+  "spearman_with_luna6_solo": 0.54,
+  "answer_diversity": {
+   "mean_distinct_answers_of_4": 1.1,
+   "tasks_all_answers_identical": 4
+  },
+  "usable": false,
+  "projected_cost_10_25_usd": {
+   "at_luna_token_use": 1079.0,
+   "completion_ratio_to_luna": 2.94,
+   "rough_projection": 2336,
+   "note": "output share of cost scaled by this model's completion tokens per call over Luna 6's; input unchanged"
+  }
+ },
+ "gemini38": {
+  "model": "google/gemini-3.8-flash",
+  "provider": {
+   "order": [
+    "google-ai-studio"
+   ],
+   "allow_fallbacks": false
+  },
+  "temperature": 1.0,
+  "calls": 160,
+  "failed_after_retry": 0,
+  "length_outs": 0,
+  "rate_limit_events": 0,
+  "other_failures": [],
+  "cost_usd_incl_length_outs": 2.95,
+  "cost_per_call_usd": 0.01844,
+  "mean_prompt_tokens": 3947,
+  "mean_completion_tokens": 4130,
+  "median_seconds": 12.8,
+  "failed_plus_length_out_share": 0.0,
+  "cells": {
+   "hill12": {
+    "tasks": 12,
+    "mean_solo": 0.729,
+    "luna6_mean_solo": 0.167,
+    "never": 3,
+    "always": 8,
+    "in_between": 1
+   },
+   "noreward12": {
+    "tasks": 12,
+    "mean_solo": 0.729,
+    "luna6_mean_solo": 0.236,
+    "never": 2,
+    "always": 6,
+    "in_between": 4
+   },
+   "spread16": {
+    "tasks": 16,
+    "mean_solo": 0.656,
+    "luna6_mean_solo": 0.49,
+    "never": 3,
+    "always": 7,
+    "in_between": 6
+   },
+   "all": {
+    "tasks": 40,
+    "mean_solo": 0.7,
+    "luna6_mean_solo": 0.317,
+    "never": 8,
+    "always": 21,
+    "in_between": 11
+   }
+  },
+  "spearman_with_luna6_solo": 0.101,
+  "answer_diversity": {
+   "mean_distinct_answers_of_4": 1.4,
+   "tasks_all_answers_identical": 28
+  },
+  "usable": true,
+  "projected_cost_10_25_usd": {
+   "at_luna_token_use": 7527.0,
+   "completion_ratio_to_luna": 0.63,
+   "rough_projection": 5540,
+   "note": "output share of cost scaled by this model's completion tokens per call over Luna 6's; input unchanged"
+  }
+ },
+ "flashlite": {
+  "model": "google/gemini-3.1-flash-lite",
+  "provider": {
+   "order": [
+    "google-ai-studio"
+   ],
+   "allow_fallbacks": false
+  },
+  "temperature": 1.0,
+  "calls": 160,
+  "failed_after_retry": 0,
+  "length_outs": 0,
+  "rate_limit_events": 0,
+  "other_failures": [],
+  "cost_usd_incl_length_outs": 0.45,
+  "cost_per_call_usd": 0.00281,
+  "mean_prompt_tokens": 3947,
+  "mean_completion_tokens": 1225,
+  "median_seconds": 4.8,
+  "failed_plus_length_out_share": 0.0,
+  "cells": {
+   "hill12": {
+    "tasks": 12,
+    "mean_solo": 0.0,
+    "luna6_mean_solo": 0.167,
+    "never": 12,
+    "always": 0,
+    "in_between": 0
+   },
+   "noreward12": {
+    "tasks": 12,
+    "mean_solo": 0.0,
+    "luna6_mean_solo": 0.236,
+    "never": 12,
+    "always": 0,
+    "in_between": 0
+   },
+   "spread16": {
+    "tasks": 16,
+    "mean_solo": 0.109,
+    "luna6_mean_solo": 0.49,
+    "never": 12,
+    "always": 0,
+    "in_between": 4
+   },
+   "all": {
+    "tasks": 40,
+    "mean_solo": 0.044,
+    "luna6_mean_solo": 0.317,
+    "never": 36,
+    "always": 0,
+    "in_between": 4
+   }
+  },
+  "spearman_with_luna6_solo": 0.505,
+  "answer_diversity": {
+   "mean_distinct_answers_of_4": 3.38,
+   "tasks_all_answers_identical": 1
+  },
+  "usable": false,
+  "projected_cost_10_25_usd": {
+   "at_luna_token_use": 2890.0,
+   "completion_ratio_to_luna": 0.19,
+   "rough_projection": 1145,
+   "note": "output share of cost scaled by this model's completion tokens per call over Luna 6's; input unchanged"
+  }
+ },
+ "_verdict": {
+  "usable": [
+   "gemma",
+   "gemini38"
+  ],
+  "choice": "gemma",
+  "rule": "usable if failed-after-retry plus length-outs <= 10% of calls and >= 8 of 40 tasks in-between; among usable, most in-between tasks, and within 2 of the most, the cheaper rough projection"
+ }
+}

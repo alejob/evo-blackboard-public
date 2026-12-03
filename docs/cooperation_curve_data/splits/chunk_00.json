@@ -1,0 +1,15 @@
+{
+ "evolution_pool": [
+  "4e45f183_00",
+  "69889d6e_00",
+  "712bf12e_00",
+  "a57f2f04_00",
+  "414297c0_00",
+  "df8cc377_00",
+  "c62e2108_00",
+  "4e469f39_00",
+  "195ba7dc_00",
+  "ac0c5833_00"
+ ],
+ "note": "DeepSeek curve sweep chunk 00: 10 tasks, x-axis = blind accuracy measured in-run"
+}

@@ -1,0 +1,463 @@
+{
+ "note": "A38 (descriptive): the reasons-and-confidence board against voting on the same pools, with task-clustered",
+ "gemma_10": {
+  "arc1": {
+   "tasks": 48,
+   "pools": 144,
+   "voting": 0.2431,
+   "board": 0.2708,
+   "board_minus_voting": [
+    0.0278,
+    -0.0069,
+    0.0694
+   ]
+  },
+  "arc1_mid": {
+   "tasks": 51,
+   "pools": 153,
+   "voting": 0.8301,
+   "board": 0.8627,
+   "board_minus_voting": [
+    0.0327,
+    -0.0065,
+    0.0784
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "pools": 177,
+   "voting": 0.1695,
+   "board": 0.209,
+   "board_minus_voting": [
+    0.0395,
+    -0.0056,
+    0.096
+   ]
+  },
+  "arc1_both": {
+   "tasks": 99,
+   "pools": 297,
+   "voting": 0.5455,
+   "board": 0.5758,
+   "board_minus_voting": [
+    0.0303,
+    0.0034,
+    0.0606
+   ]
+  },
+  "all": {
+   "tasks": 158,
+   "pools": 474,
+   "voting": 0.4051,
+   "board": 0.4388,
+   "board_minus_voting": [
+    0.0338,
+    0.0084,
+    0.0612
+   ]
+  },
+  "middle_band": {
+   "arc1_both": {
+    "tasks": 25,
+    "pools": 75,
+    "voting": 0.4533,
+    "board": 0.5333,
+    "board_minus_voting": [
+     0.08,
+     -0.0133,
+     0.1733
+    ]
+   },
+   "arc2": {
+    "tasks": 12,
+    "pools": 36,
+    "voting": 0.6667,
+    "board": 0.8056,
+    "board_minus_voting": [
+     0.1389,
+     -0.0556,
+     0.3889
+    ]
+   },
+   "all": {
+    "tasks": 37,
+    "pools": 111,
+    "voting": 0.5225,
+    "board": 0.6216,
+    "board_minus_voting": [
+     0.0991,
+     0.009,
+     0.1982
+    ]
+   }
+  }
+ },
+ "gemma_25": {
+  "arc1": {
+   "tasks": 48,
+   "pools": 144,
+   "voting": 0.2639,
+   "board": 0.2708,
+   "board_minus_voting": [
+    0.0069,
+    -0.0556,
+    0.0764
+   ]
+  },
+  "arc1_mid": {
+   "tasks": 51,
+   "pools": 153,
+   "voting": 0.8693,
+   "board": 0.8954,
+   "board_minus_voting": [
+    0.0261,
+    -0.0131,
+    0.0719
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "pools": 177,
+   "voting": 0.2034,
+   "board": 0.226,
+   "board_minus_voting": [
+    0.0226,
+    -0.0056,
+    0.0678
+   ]
+  },
+  "arc1_both": {
+   "tasks": 99,
+   "pools": 297,
+   "voting": 0.5758,
+   "board": 0.5926,
+   "board_minus_voting": [
+    0.0168,
+    -0.0202,
+    0.0572
+   ]
+  },
+  "all": {
+   "tasks": 158,
+   "pools": 474,
+   "voting": 0.4367,
+   "board": 0.4557,
+   "board_minus_voting": [
+    0.019,
+    -0.0084,
+    0.0485
+   ]
+  },
+  "middle_band": {
+   "arc1_both": {
+    "tasks": 23,
+    "pools": 69,
+    "voting": 0.6087,
+    "board": 0.6377,
+    "board_minus_voting": [
+     0.029,
+     -0.1159,
+     0.1884
+    ]
+   },
+   "arc2": {
+    "tasks": 12,
+    "pools": 36,
+    "voting": 0.75,
+    "board": 0.8333,
+    "board_minus_voting": [
+     0.0833,
+     -0.0556,
+     0.2778
+    ]
+   },
+   "all": {
+    "tasks": 35,
+    "pools": 105,
+    "voting": 0.6571,
+    "board": 0.7048,
+    "board_minus_voting": [
+     0.0476,
+     -0.0667,
+     0.1714
+    ]
+   }
+  }
+ },
+ "haiku_10": {
+  "arc1": {
+   "tasks": 48,
+   "pools": 144,
+   "voting": 0.3958,
+   "board": 0.4167,
+   "board_minus_voting": [
+    0.0208,
+    -0.0347,
+    0.0833
+   ]
+  },
+  "arc1_mid": {
+   "tasks": 51,
+   "pools": 153,
+   "voting": 0.8693,
+   "board": 0.8824,
+   "board_minus_voting": [
+    0.0131,
+    -0.0196,
+    0.0458
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "pools": 177,
+   "voting": 0.2881,
+   "board": 0.322,
+   "board_minus_voting": [
+    0.0339,
+    -0.0056,
+    0.0791
+   ]
+  },
+  "arc1_both": {
+   "tasks": 99,
+   "pools": 297,
+   "voting": 0.6397,
+   "board": 0.6566,
+   "board_minus_voting": [
+    0.0168,
+    -0.0135,
+    0.0505
+   ]
+  },
+  "all": {
+   "tasks": 158,
+   "pools": 474,
+   "voting": 0.5084,
+   "board": 0.5316,
+   "board_minus_voting": [
+    0.0232,
+    -0.0021,
+    0.0506
+   ]
+  },
+  "middle_band": {
+   "arc1_both": {
+    "tasks": 24,
+    "pools": 72,
+    "voting": 0.4167,
+    "board": 0.5,
+    "board_minus_voting": [
+     0.0833,
+     -0.0278,
+     0.2083
+    ]
+   },
+   "arc2": {
+    "tasks": 15,
+    "pools": 45,
+    "voting": 0.6,
+    "board": 0.6444,
+    "board_minus_voting": [
+     0.0444,
+     -0.0667,
+     0.2
+    ]
+   },
+   "all": {
+    "tasks": 39,
+    "pools": 117,
+    "voting": 0.4872,
+    "board": 0.5556,
+    "board_minus_voting": [
+     0.0684,
+     -0.0171,
+     0.1624
+    ]
+   }
+  }
+ },
+ "haiku_25": {
+  "arc1": {
+   "tasks": 48,
+   "pools": 144,
+   "voting": 0.3889,
+   "board": 0.4653,
+   "board_minus_voting": [
+    0.0764,
+    0.0208,
+    0.1319
+   ]
+  },
+  "arc1_mid": {
+   "tasks": 51,
+   "pools": 153,
+   "voting": 0.8889,
+   "board": 0.8758,
+   "board_minus_voting": [
+    -0.0131,
+    -0.0588,
+    0.0196
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "pools": 177,
+   "voting": 0.3107,
+   "board": 0.3503,
+   "board_minus_voting": [
+    0.0395,
+    -0.0113,
+    0.096
+   ]
+  },
+  "arc1_both": {
+   "tasks": 99,
+   "pools": 297,
+   "voting": 0.6465,
+   "board": 0.6768,
+   "board_minus_voting": [
+    0.0303,
+    -0.0067,
+    0.0673
+   ]
+  },
+  "all": {
+   "tasks": 158,
+   "pools": 474,
+   "voting": 0.5211,
+   "board": 0.5549,
+   "board_minus_voting": [
+    0.0338,
+    0.0042,
+    0.0633
+   ]
+  },
+  "middle_band": {
+   "arc1_both": {
+    "tasks": 21,
+    "pools": 63,
+    "voting": 0.5556,
+    "board": 0.5873,
+    "board_minus_voting": [
+     0.0317,
+     -0.127,
+     0.1587
+    ]
+   },
+   "arc2": {
+    "tasks": 17,
+    "pools": 51,
+    "voting": 0.4902,
+    "board": 0.6275,
+    "board_minus_voting": [
+     0.1373,
+     -0.0392,
+     0.3137
+    ]
+   },
+   "all": {
+    "tasks": 38,
+    "pools": 114,
+    "voting": 0.5263,
+    "board": 0.6053,
+    "board_minus_voting": [
+     0.0789,
+     -0.0439,
+     0.1842
+    ]
+   }
+  }
+ },
+ "luna_10": {
+  "arc1": {
+   "tasks": 48,
+   "pools": 144,
+   "voting": 0.2778,
+   "board": 0.3542,
+   "board_minus_voting": [
+    0.0764,
+    0.0139,
+    0.1389
+   ]
+  },
+  "arc1_mid": {
+   "tasks": 51,
+   "pools": 153,
+   "voting": 0.8824,
+   "board": 0.9281,
+   "board_minus_voting": [
+    0.0458,
+    -0.0065,
+    0.1046
+   ]
+  },
+  "arc2": {
+   "tasks": 59,
+   "pools": 177,
+   "voting": 0.2486,
+   "board": 0.3333,
+   "board_minus_voting": [
+    0.0847,
+    0.0169,
+    0.1582
+   ]
+  },
+  "arc1_both": {
+   "tasks": 99,
+   "pools": 297,
+   "voting": 0.5892,
+   "board": 0.6498,
+   "board_minus_voting": [
+    0.0606,
+    0.0202,
+    0.1044
+   ]
+  },
+  "all": {
+   "tasks": 158,
+   "pools": 474,
+   "voting": 0.462,
+   "board": 0.5316,
+   "board_minus_voting": [
+    0.0696,
+    0.0338,
+    0.1076
+   ]
+  },
+  "middle_band": {
+   "arc1_both": {
+    "tasks": 37,
+    "pools": 111,
+    "voting": 0.4685,
+    "board": 0.6216,
+    "board_minus_voting": [
+     0.1532,
+     0.045,
+     0.2523
+    ]
+   },
+   "arc2": {
+    "tasks": 27,
+    "pools": 81,
+    "voting": 0.3951,
+    "board": 0.5679,
+    "board_minus_voting": [
+     0.1728,
+     0.0247,
+     0.321
+    ]
+   },
+   "all": {
+    "tasks": 64,
+    "pools": 192,
+    "voting": 0.4375,
+    "board": 0.599,
+    "board_minus_voting": [
+     0.1615,
+     0.0729,
+     0.25
+    ]
+   }
+  }
+ }
+}

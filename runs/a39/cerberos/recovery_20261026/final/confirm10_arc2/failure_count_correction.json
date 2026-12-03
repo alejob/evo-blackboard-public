@@ -1,0 +1,10 @@
+{
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/a39_gemma_confirmation_recovery_20261026_v1",
+  "original_summary_sha256": "ebeb12f40053e1d03a934a64c9c9640f4d075a7cb07fe5e437c91bc0fd120ebc",
+  "original_reported_failed_after_retry": 0,
+  "audited_failed_after_retry": 1,
+  "audited_calls": 600,
+  "reason": "The historical runner hardcoded zero failures in its summary. The durable ARC2 call records contain one failed completion. Pool accuracy already included the failed call; accuracy, CIs, cells and saved responses are unchanged. Original source-host files and the original local summary are retained unchanged.",
+  "audit_date": "2026-10-27"
+}

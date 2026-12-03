@@ -1,0 +1,9 @@
+{
+  "artifact_root": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1",
+  "frozen_tasks": 40,
+  "inference_calls": 0,
+  "manifest_sha256": "069ee1d7e1092e11dd26137045bf9715cc7f1092a9e72fc55222c9bfad196b3b",
+  "measurement_seconds": 2400,
+  "resume_command": "/home/tperezacle/gemma31b_single_gpu_bench_20261019_v1/.venv/bin/python /home/tperezacle/gemma31b_single_gpu_bench_20261019_v1/source/scripts/cerberos/run_durable_bench.py --root /home/tperezacle/gemma31b_single_gpu_bench_20261019_v1 --execute --resume",
+  "source_host": "cerberos"
+}

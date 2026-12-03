@@ -1,0 +1,29 @@
+{
+ "deepinfra/fp8": {
+  "wall_s": 169.6,
+  "failed": 0,
+  "errors": [],
+  "median_s": 57.9,
+  "max_s": 169.6,
+  "exact": 12,
+  "mean_completion": 5248
+ },
+ "coreweave/fp8": {
+  "wall_s": 40.7,
+  "failed": 0,
+  "errors": [],
+  "median_s": 15.3,
+  "max_s": 40.7,
+  "exact": 12,
+  "mean_completion": 6926
+ },
+ "parasail/fp8": {
+  "wall_s": 66.9,
+  "failed": 0,
+  "errors": [],
+  "median_s": 43.0,
+  "max_s": 66.9,
+  "exact": 12,
+  "mean_completion": 5985
+ }
+}

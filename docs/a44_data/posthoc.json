@@ -1,0 +1,41 @@
+{
+ "luna": {
+  "natural": {
+   "chair_minus_second": {
+    "mean": -0.0637,
+    "ci95": [
+     -0.0922,
+     -0.036
+    ],
+    "tasks_positive": 4,
+    "tasks_negative": 23
+   },
+   "resend_change_points": 0.18
+  },
+  "planted": {
+   "chair_minus_second": {
+    "mean": -0.0892,
+    "ci95": [
+     -0.1447,
+     -0.0375
+    ],
+    "tasks_positive": 2,
+    "tasks_negative": 14
+   },
+   "resend_change_points": 0.0
+  }
+ },
+ "haiku": {
+  "natural": {
+   "chair_minus_second": {
+    "mean": -0.0268,
+    "ci95": [
+     -0.0587,
+     0.0043
+    ],
+    "tasks_positive": 5,
+    "tasks_negative": 14
+   }
+  }
+ }
+}

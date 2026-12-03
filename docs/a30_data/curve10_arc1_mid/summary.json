@@ -1,0 +1,73 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "agents": 10,
+ "extra_body_json": "{\"top_p\":null,\"seed\":null}",
+ "batch_json": "{\"provider\": \"anthropic\", \"max_requests\": 1000, \"ledger\": \"runs/a30/curve10_arc1_mid/batch_ledger.jsonl\", \"cache\": \"runs/a30/curve10_arc1_mid/cache\", \"sync_below\": 200}",
+ "defer_waves": true,
+ "temperature": 1.0,
+ "arms": {
+  "half_all": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   5,
+   5,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   5,
+   5,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   8,
+   2,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   5,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 153,
+ "calls": 6426,
+ "failed_after_retry": 0,
+ "retried": 0,
+ "length_outs": 0,
+ "other_failures": [],
+ "accuracy": {
+  "voting": 0.869,
+  "half_all": 0.856,
+  "half_all|everyone": 0.863,
+  "half_two": 0.863,
+  "half_all_verify": 0.863,
+  "half_all_prc": 0.882,
+  "half_all_prc|everyone": 0.863,
+  "eighty_all": 0.837,
+  "eighty_all|everyone": 0.876,
+  "no_peer": 0.824,
+  "blind_grid": 0.83,
+  "solo_rate": 0.735
+ },
+ "cost_usd_incl_length_outs": 7.18
+}

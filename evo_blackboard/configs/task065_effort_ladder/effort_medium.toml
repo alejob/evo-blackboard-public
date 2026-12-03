@@ -1,0 +1,72 @@
+# TASK-065 effort ladder: identical in every respect except the worker's
+# reasoning_effort ("medium" here). Provider, model, prompt, parser, verifier,
+# protocol, generator, and all seeds are fixed, so effort is the only moving
+# variable. It is a condition parameter, not a tuning knob: it changes billed
+# reasoning tokens and measured accuracy, and PARITY_FIELDS enforces that the
+# collective and solo arms share it.
+#
+# Purpose: place the SOLO success rate inside the measurable window. A
+# protocol can only be credited with a difference where solo accuracy lies
+# strictly between 0 and 1. See
+# the August 24 OpenRouter pilot report (not included in the public release).
+experiment_type = "graph_coloring_two_agent_audit"
+seed = 20260726
+output_dir = "runs/task065_effort/medium"
+input_prompt_file = "../prompts/v10g_minimal_causal_frontier_input_v1.txt"
+worker_count = 5
+connectivity = { topology = "fully_connected", initiator_node_id = "worker_001" }
+continue_after_verified = false
+context_policy = "causal_frontier_minimal_hybrid_v10g_v1"
+no_change_retry_limit = 2
+same_parent_stall_exhaustion_limit = 4
+terminate_on_stalled_parents = false
+restart_equal_conflict_min_hamming_distance = 5
+
+[benchmark]
+family = "graph_coloring"
+split_seed = 20260726
+problem_count = 1
+partition = "held_out"
+
+[benchmark.graph_generator]
+version = "two_agent_audit_v1"
+min_nodes = 20
+max_nodes = 20
+color_count = 3
+cross_color_edge_probability = 0.28
+ensure_chromatic_clique = true
+problem_token_budget = 150000000
+problem_max_steps = 300
+
+[worker]
+backend = "api"
+model_tag = "openai/gpt-5.6-luna"
+temperature = 0.0
+top_p = 1.0
+concurrency_limit = 5
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+api_key_env = "OPENROUTER_API_KEY"
+timeout = 600
+num_predict = 8192
+reasoning_effort = "medium"
+max_call_attempts = 3
+retry_backoff_seconds = 2.0
+structured_output_policy = "graph_coloring_v10g_minimal_hybrid_v1"
+seed = 20260726
+
+[execution]
+protocol = "causal_frontier_rounds"
+max_rounds = 300
+max_tokens = 150000000
+transitive_visibility = true
+budget_prompt_estimator = "conservative_bytes_v1"
+genome_concurrency_limit = 5
+worker_concurrency_limit = 5
+seed = 20260726
+
+[baseline]
+baseline_type = "solo_token_matched"
+token_budget = 150000000
+comparable = true
+matching_strategy = "equal_predeclared_ceiling"
+seed = 20260726

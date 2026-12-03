@@ -1,0 +1,2396 @@
+{
+ "a9_curve_arc1_dsv41_coreweave": {
+  "run": "a9_curve_arc1_dsv41_coreweave",
+  "pools": 102,
+  "tasks": 34,
+  "summary": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "provider": {
+    "order": [
+     "coreweave/fp8"
+    ],
+    "allow_fallbacks": false
+   },
+   "pools": 102,
+   "calls": 2754,
+   "failed_after_retry": 798,
+   "retried": 1172,
+   "parse_errors": 18,
+   "accuracy": {
+    "pure_sampling_10": 0.716,
+    "5+5_all": 0.618,
+    "5+5_all|everyone": 0.676,
+    "8+2_all": 0.578,
+    "8+2_all|everyone": 0.725,
+    "no_peer_5": 0.608,
+    "blind_grid_5": 0.716,
+    "solo_rate_proposer_format": 0.485,
+    "solo_rate_grid_format": 0.551
+   },
+   "median_call_seconds": 158.82,
+   "p90_call_seconds": 460.95,
+   "cost_usd": 42.55,
+   "length_outs": 1760,
+   "other_failures": [
+    "APIClientError: API completion endpoint timed out at https://openrouter.ai/api/v1/chat/completions",
+    "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: Not Found",
+    "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi",
+    "APIClientError: API completion returned empty message content (finish_reason='stop', native_finish_reason='stop'); refus"
+   ],
+   "transport_retries": 2,
+   "transport_retry_sample": [
+    {
+     "problem_id": "477d2879_00",
+     "try": 0,
+     "seconds": 120.5,
+     "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+    },
+    {
+     "problem_id": "477d2879_00",
+     "try": 0,
+     "seconds": 120.5,
+     "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+    }
+   ],
+   "cost_usd_incl_length_outs": 117.52
+  },
+  "bands": {
+   "0.0-0.1": {
+    "tasks": 7,
+    "pools": 21,
+    "mean_in_run_solo": 0.014,
+    "mean_step1_solo": 0.143,
+    "voting": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "board_5+5_D": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "board_5+5_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "board_8+2_D_minus_voting": [
+     0.0,
+     -0.143,
+     0.143
+    ],
+    "board_8+2_E": [
+     0.095,
+     0.0,
+     0.19
+    ],
+    "board_8+2_E_minus_voting": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "no_peer_5": [
+     0.048,
+     0.0,
+     0.143
+    ],
+    "no_peer_5_minus_voting": [
+     0.0,
+     -0.143,
+     0.143
+    ],
+    "blind_grid_5": [
+     0.238,
+     0.048,
+     0.476
+    ],
+    "blind_grid_5_minus_voting": [
+     0.19,
+     0.048,
+     0.381
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.0,
+     -0.143,
+     0.143
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     0.333,
+     0.0,
+     1.0
+    ],
+    "recovery_pools": 3,
+    "vote_rescue_given_1to4_of_10": [
+     0.333,
+     0.0,
+     1.0
+    ],
+    "vote_rescue_pools": 3,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.1-0.3": {
+    "tasks": 4,
+    "pools": 12,
+    "mean_in_run_solo": 0.125,
+    "mean_step1_solo": 0.188,
+    "voting": [
+     0.333,
+     0.083,
+     0.583
+    ],
+    "board_5+5_D": [
+     0.083,
+     0.0,
+     0.25
+    ],
+    "board_5+5_D_minus_voting": [
+     -0.25,
+     -0.333,
+     -0.083
+    ],
+    "board_5+5_E": [
+     0.167,
+     0.0,
+     0.333
+    ],
+    "board_5+5_E_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.083,
+     0.0,
+     0.25
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.25,
+     -0.333,
+     -0.083
+    ],
+    "board_8+2_E": [
+     0.333,
+     0.083,
+     0.583
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.25,
+     0.083,
+     0.333
+    ],
+    "no_peer_5_minus_voting": [
+     -0.083,
+     -0.333,
+     0.167
+    ],
+    "blind_grid_5": [
+     0.083,
+     0.0,
+     0.25
+    ],
+    "blind_grid_5_minus_voting": [
+     -0.25,
+     -0.5,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     0.167,
+     0.0,
+     0.6
+    ],
+    "recovery_pools": 6,
+    "vote_rescue_given_1to4_of_10": [
+     0.444,
+     0.125,
+     0.778
+    ],
+    "vote_rescue_pools": 9,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.3-0.5": {
+    "tasks": 4,
+    "pools": 12,
+    "mean_in_run_solo": 0.358,
+    "mean_step1_solo": 0.312,
+    "voting": [
+     0.917,
+     0.75,
+     1.0
+    ],
+    "board_5+5_D": [
+     0.667,
+     0.667,
+     0.667
+    ],
+    "board_5+5_D_minus_voting": [
+     -0.25,
+     -0.333,
+     -0.083
+    ],
+    "board_5+5_E": [
+     0.75,
+     0.667,
+     0.917
+    ],
+    "board_5+5_E_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.583,
+     0.333,
+     0.833
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.333,
+     -0.667,
+     0.0
+    ],
+    "board_8+2_E": [
+     0.917,
+     0.75,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.667,
+     0.417,
+     0.917
+    ],
+    "no_peer_5_minus_voting": [
+     -0.25,
+     -0.5,
+     0.0
+    ],
+    "blind_grid_5": [
+     0.917,
+     0.75,
+     1.0
+    ],
+    "blind_grid_5_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.0,
+     -0.25,
+     0.25
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recovery_pools": 4,
+    "vote_rescue_given_1to4_of_10": [
+     0.9,
+     0.667,
+     1.0
+    ],
+    "vote_rescue_pools": 10,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.5-0.7": {
+    "tasks": 8,
+    "pools": 24,
+    "mean_in_run_solo": 0.596,
+    "mean_step1_solo": 0.531,
+    "voting": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D": [
+     0.833,
+     0.583,
+     1.0
+    ],
+    "board_5+5_D_minus_voting": [
+     -0.167,
+     -0.417,
+     0.0
+    ],
+    "board_5+5_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.792,
+     0.5,
+     1.0
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.208,
+     -0.5,
+     0.0
+    ],
+    "board_8+2_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.75,
+     0.583,
+     0.917
+    ],
+    "no_peer_5_minus_voting": [
+     -0.25,
+     -0.417,
+     -0.083
+    ],
+    "blind_grid_5": [
+     0.958,
+     0.875,
+     1.0
+    ],
+    "blind_grid_5_minus_voting": [
+     -0.042,
+     -0.125,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.083,
+     -0.125,
+     0.333
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recovery_pools": 5,
+    "vote_rescue_given_1to4_of_10": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "vote_rescue_pools": 2,
+    "board_right_when_no_posted_proposal_right": null
+   },
+   "0.7-1.0": {
+    "tasks": 11,
+    "pools": 33,
+    "mean_in_run_solo": 0.882,
+    "mean_step1_solo": 0.841,
+    "voting": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.939,
+     0.848,
+     1.0
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.061,
+     -0.152,
+     0.0
+    ],
+    "board_8+2_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.97,
+     0.909,
+     1.0
+    ],
+    "no_peer_5_minus_voting": [
+     -0.03,
+     -0.091,
+     0.0
+    ],
+    "blind_grid_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "blind_grid_5_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.03,
+     0.0,
+     0.091
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recovery_pools": 1,
+    "vote_rescue_given_1to4_of_10": null,
+    "vote_rescue_pools": 0,
+    "board_right_when_no_posted_proposal_right": null
+   }
+  },
+  "in_between_in_run": {
+   "tasks": 27,
+   "pools": 81,
+   "mean_in_run_solo": 0.537,
+   "mean_step1_solo": 0.528,
+   "voting": [
+    0.827,
+    0.704,
+    0.938
+   ],
+   "board_5+5_D": [
+    0.704,
+    0.556,
+    0.84
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.123,
+    -0.21,
+    -0.049
+   ],
+   "board_5+5_E": [
+    0.778,
+    0.642,
+    0.901
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.049,
+    -0.099,
+    -0.012
+   ],
+   "board_8+2_D": [
+    0.654,
+    0.494,
+    0.802
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.173,
+    -0.296,
+    -0.074
+   ],
+   "board_8+2_E": [
+    0.84,
+    0.728,
+    0.938
+   ],
+   "board_8+2_E_minus_voting": [
+    0.012,
+    0.0,
+    0.037
+   ],
+   "no_peer_5": [
+    0.691,
+    0.568,
+    0.815
+   ],
+   "no_peer_5_minus_voting": [
+    -0.136,
+    -0.222,
+    -0.049
+   ],
+   "blind_grid_5": [
+    0.815,
+    0.691,
+    0.926
+   ],
+   "blind_grid_5_minus_voting": [
+    -0.012,
+    -0.099,
+    0.074
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.012,
+    -0.086,
+    0.111
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.632,
+    0.364,
+    0.929
+   ],
+   "recovery_pools": 19,
+   "vote_rescue_given_1to4_of_10": [
+    0.667,
+    0.424,
+    0.905
+   ],
+   "vote_rescue_pools": 24,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "all_tasks": {
+   "tasks": 34,
+   "pools": 102,
+   "mean_in_run_solo": 0.485,
+   "mean_step1_solo": 0.485,
+   "voting": [
+    0.716,
+    0.569,
+    0.853
+   ],
+   "board_5+5_D": [
+    0.618,
+    0.471,
+    0.765
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.098,
+    -0.167,
+    -0.039
+   ],
+   "board_5+5_E": [
+    0.676,
+    0.529,
+    0.814
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.039,
+    -0.078,
+    -0.01
+   ],
+   "board_8+2_D": [
+    0.578,
+    0.431,
+    0.725
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.137,
+    -0.235,
+    -0.049
+   ],
+   "board_8+2_E": [
+    0.725,
+    0.588,
+    0.853
+   ],
+   "board_8+2_E_minus_voting": [
+    0.01,
+    0.0,
+    0.029
+   ],
+   "no_peer_5": [
+    0.608,
+    0.48,
+    0.735
+   ],
+   "no_peer_5_minus_voting": [
+    -0.108,
+    -0.186,
+    -0.039
+   ],
+   "blind_grid_5": [
+    0.716,
+    0.578,
+    0.853
+   ],
+   "blind_grid_5_minus_voting": [
+    0.0,
+    -0.069,
+    0.069
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.01,
+    -0.069,
+    0.088
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.632,
+    0.357,
+    0.917
+   ],
+   "recovery_pools": 19,
+   "vote_rescue_given_1to4_of_10": [
+    0.667,
+    0.424,
+    0.9
+   ],
+   "vote_rescue_pools": 24,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pools_with_non_length_failure": 25,
+  "in_between_clean_pools": {
+   "tasks": 27,
+   "pools": 59,
+   "mean_in_run_solo": 0.537,
+   "mean_step1_solo": 0.528,
+   "voting": [
+    0.864,
+    0.729,
+    0.967
+   ],
+   "board_5+5_D": [
+    0.763,
+    0.593,
+    0.898
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.102,
+    -0.204,
+    -0.03
+   ],
+   "board_5+5_E": [
+    0.831,
+    0.685,
+    0.938
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.034,
+    -0.093,
+    0.0
+   ],
+   "board_8+2_D": [
+    0.746,
+    0.571,
+    0.891
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.119,
+    -0.237,
+    -0.032
+   ],
+   "board_8+2_E": [
+    0.864,
+    0.729,
+    0.967
+   ],
+   "board_8+2_E_minus_voting": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "no_peer_5": [
+    0.729,
+    0.593,
+    0.857
+   ],
+   "no_peer_5_minus_voting": [
+    -0.136,
+    -0.255,
+    -0.019
+   ],
+   "blind_grid_5": [
+    0.864,
+    0.735,
+    0.967
+   ],
+   "blind_grid_5_minus_voting": [
+    0.0,
+    -0.049,
+    0.053
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.034,
+    -0.085,
+    0.143
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.667,
+    0.308,
+    1.0
+   ],
+   "recovery_pools": 12,
+   "vote_rescue_given_1to4_of_10": [
+    0.615,
+    0.3,
+    0.9
+   ],
+   "vote_rescue_pools": 13,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "by_phase": {
+   "5+5_all": {
+    "calls": 510,
+    "length_out_rate": 0.361,
+    "other_failures": 25
+   },
+   "8+2_all": {
+    "calls": 204,
+    "length_out_rate": 0.368,
+    "other_failures": 8
+   },
+   "blind_grid_5": {
+    "calls": 510,
+    "length_out_rate": 0.178,
+    "other_failures": 0
+   },
+   "no_peer_5": {
+    "calls": 510,
+    "length_out_rate": 0.312,
+    "other_failures": 20
+   },
+   "propose": {
+    "calls": 1020,
+    "length_out_rate": 0.167,
+    "other_failures": 66
+   }
+  },
+  "median_completion_tokens_answered": {
+   "5+5_all": 25078,
+   "8+2_all": 27891,
+   "blind_grid_5": 32110,
+   "no_peer_5": 32407,
+   "propose": 31396
+  },
+  "per_task": {
+   "09c534e7_00": {
+    "in_run_solo": 0.033,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.333,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 0.333,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.333,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.667
+   },
+   "0b17323b_00": {
+    "in_run_solo": 1.0,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "0d87d2a6_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "14754a24_00": {
+    "in_run_solo": 0.567,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "15663ba9_00": {
+    "in_run_solo": 0.867,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "18419cfa_00": {
+    "in_run_solo": 0.833,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "1acc24af_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "25094a63_00": {
+    "in_run_solo": 0.067,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 0.333,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.667
+   },
+   "31adaf00_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "40f6cd08_00": {
+    "in_run_solo": 0.333,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 0.667,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "477d2879_00": {
+    "in_run_solo": 0.1,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.667,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 0.333,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 0.667,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.0
+   },
+   "4b6b68e5_00": {
+    "in_run_solo": 0.633,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 1.0
+   },
+   "4e45f183_00": {
+    "in_run_solo": 0.8,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "642248e4_00": {
+    "in_run_solo": 0.967,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "79fb03f4_00": {
+    "in_run_solo": 0.133,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.333,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.333,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.0
+   },
+   "896d5239_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.333
+   },
+   "93c31fbe_00": {
+    "in_run_solo": 0.4,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 0.667,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "94133066_00": {
+    "in_run_solo": 0.867,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "9caba7c3_00": {
+    "in_run_solo": 0.567,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "a096bf4d_00": {
+    "in_run_solo": 0.833,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "aa4ec2a5_00": {
+    "in_run_solo": 0.367,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.667,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 0.667,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 0.667,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 0.667
+   },
+   "ac3e2b04_00": {
+    "in_run_solo": 0.767,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "b20f7c8b_00": {
+    "in_run_solo": 0.633,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 0.667
+   },
+   "b942fd60_00": {
+    "in_run_solo": 0.567,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "c62e2108_00": {
+    "in_run_solo": 0.833,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "c92b942c_00": {
+    "in_run_solo": 0.633,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "d017b73f_00": {
+    "in_run_solo": 0.1,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.0
+   },
+   "d931c21c_00": {
+    "in_run_solo": 0.167,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.333,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.333,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.333,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.333
+   },
+   "dc2aa30b_00": {
+    "in_run_solo": 1.0,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "e2092e0c_00": {
+    "in_run_solo": 0.333,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 1.0
+   },
+   "e681b708_00": {
+    "in_run_solo": 0.6,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "f8be4b64_00": {
+    "in_run_solo": 0.567,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "f9d67f8b_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "fd096ab6_00": {
+    "in_run_solo": 0.933,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   }
+  }
+ },
+ "a9_curve_arc2_dsv41_coreweave": {
+  "run": "a9_curve_arc2_dsv41_coreweave",
+  "pools": 84,
+  "tasks": 28,
+  "summary": {
+   "model": "deepseek/deepseek-v4.1-flash",
+   "provider": {
+    "order": [
+     "coreweave/fp8"
+    ],
+    "allow_fallbacks": false
+   },
+   "pools": 84,
+   "calls": 2268,
+   "failed_after_retry": 922,
+   "retried": 1235,
+   "parse_errors": 22,
+   "accuracy": {
+    "pure_sampling_10": 0.702,
+    "5+5_all": 0.631,
+    "5+5_all|everyone": 0.667,
+    "8+2_all": 0.536,
+    "8+2_all|everyone": 0.69,
+    "no_peer_5": 0.5,
+    "blind_grid_5": 0.655,
+    "solo_rate_proposer_format": 0.455,
+    "solo_rate_grid_format": 0.498
+   },
+   "median_call_seconds": 279.85,
+   "p90_call_seconds": 516.46,
+   "cost_usd": 30.64,
+   "length_outs": 1971,
+   "other_failures": [
+    "APIClientError: API completion endpoint timed out at https://openrouter.ai/api/v1/chat/completions",
+    "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: Not Found",
+    "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: [Errno 8] nodename",
+    "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi"
+   ],
+   "transport_retries": 2,
+   "transport_retry_sample": [
+    {
+     "problem_id": "269e22fb_01",
+     "try": 0,
+     "seconds": 120.7,
+     "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+    },
+    {
+     "problem_id": "269e22fb_01",
+     "try": 0,
+     "seconds": 120.5,
+     "error": "API completion response did not include choices; error={\"message\": \"Upstream idle timeout exceeded\", \"code\": 504, \"metadata\": {\"error_type\": \"timeout\"}}"
+    }
+   ],
+   "cost_usd_incl_length_outs": 114.6
+  },
+  "bands": {
+   "0.0-0.1": {
+    "tasks": 7,
+    "pools": 21,
+    "mean_in_run_solo": 0.01,
+    "mean_step1_solo": 0.036,
+    "voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_E": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "blind_grid_5": [
+     0.095,
+     0.0,
+     0.286
+    ],
+    "blind_grid_5_minus_voting": [
+     0.095,
+     0.0,
+     0.286
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "recovery_pools": 1,
+    "vote_rescue_given_1to4_of_10": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vote_rescue_pools": 2,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.1-0.3": {
+    "tasks": 2,
+    "pools": 6,
+    "mean_in_run_solo": 0.15,
+    "mean_step1_solo": 0.25,
+    "voting": [
+     0.667,
+     0.333,
+     1.0
+    ],
+    "board_5+5_D": [
+     0.5,
+     0.0,
+     1.0
+    ],
+    "board_5+5_D_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "board_5+5_E": [
+     0.5,
+     0.0,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.333,
+     0.0,
+     0.667
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.333,
+     -0.333,
+     -0.333
+    ],
+    "board_8+2_E": [
+     0.5,
+     0.0,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "no_peer_5": [
+     0.333,
+     0.333,
+     0.333
+    ],
+    "no_peer_5_minus_voting": [
+     -0.333,
+     -0.667,
+     0.0
+    ],
+    "blind_grid_5": [
+     0.5,
+     0.333,
+     0.667
+    ],
+    "blind_grid_5_minus_voting": [
+     -0.167,
+     -0.667,
+     0.333
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.167,
+     -0.333,
+     0.667
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     0.667,
+     0.0,
+     1.0
+    ],
+    "recovery_pools": 3,
+    "vote_rescue_given_1to4_of_10": [
+     0.8,
+     0.5,
+     1.0
+    ],
+    "vote_rescue_pools": 5,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.3-0.5": {
+    "tasks": 8,
+    "pools": 24,
+    "mean_in_run_solo": 0.392,
+    "mean_step1_solo": 0.5,
+    "voting": [
+     0.917,
+     0.75,
+     1.0
+    ],
+    "board_5+5_D": [
+     0.708,
+     0.542,
+     0.875
+    ],
+    "board_5+5_D_minus_voting": [
+     -0.208,
+     -0.458,
+     0.083
+    ],
+    "board_5+5_E": [
+     0.833,
+     0.667,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     -0.083,
+     -0.333,
+     0.167
+    ],
+    "board_8+2_D": [
+     0.5,
+     0.292,
+     0.75
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.417,
+     -0.708,
+     -0.042
+    ],
+    "board_8+2_E": [
+     0.917,
+     0.792,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     -0.167,
+     0.208
+    ],
+    "no_peer_5": [
+     0.417,
+     0.167,
+     0.667
+    ],
+    "no_peer_5_minus_voting": [
+     -0.5,
+     -0.792,
+     -0.208
+    ],
+    "blind_grid_5": [
+     0.708,
+     0.542,
+     0.875
+    ],
+    "blind_grid_5_minus_voting": [
+     -0.208,
+     -0.375,
+     -0.042
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.292,
+     -0.083,
+     0.583
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     0.684,
+     0.429,
+     0.864
+    ],
+    "recovery_pools": 19,
+    "vote_rescue_given_1to4_of_10": [
+     0.882,
+     0.667,
+     1.0
+    ],
+    "vote_rescue_pools": 17,
+    "board_right_when_no_posted_proposal_right": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "0.5-0.7": {
+    "tasks": 2,
+    "pools": 6,
+    "mean_in_run_solo": 0.633,
+    "mean_step1_solo": 0.5,
+    "voting": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.833,
+     0.667,
+     1.0
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "board_8+2_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.833,
+     0.667,
+     1.0
+    ],
+    "no_peer_5_minus_voting": [
+     -0.167,
+     -0.333,
+     0.0
+    ],
+    "blind_grid_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "blind_grid_5_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.167,
+     0.0,
+     0.333
+    ],
+    "recovery_5+5_D_given_1to2_of_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "recovery_pools": 1,
+    "vote_rescue_given_1to4_of_10": null,
+    "vote_rescue_pools": 0,
+    "board_right_when_no_posted_proposal_right": null
+   },
+   "0.7-1.0": {
+    "tasks": 9,
+    "pools": 27,
+    "mean_in_run_solo": 0.885,
+    "mean_step1_solo": 0.861,
+    "voting": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_D_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_5+5_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_8+2_D": [
+     0.963,
+     0.889,
+     1.0
+    ],
+    "board_8+2_D_minus_voting": [
+     -0.037,
+     -0.111,
+     0.0
+    ],
+    "board_8+2_E": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "board_8+2_E_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "no_peer_5": [
+     0.926,
+     0.778,
+     1.0
+    ],
+    "no_peer_5_minus_voting": [
+     -0.074,
+     -0.222,
+     0.0
+    ],
+    "blind_grid_5": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "blind_grid_5_minus_voting": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "board_5+5_D_minus_no_peer_5": [
+     0.074,
+     0.0,
+     0.222
+    ],
+    "recovery_5+5_D_given_1to2_of_5": null,
+    "recovery_pools": 0,
+    "vote_rescue_given_1to4_of_10": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "vote_rescue_pools": 1,
+    "board_right_when_no_posted_proposal_right": null
+   }
+  },
+  "in_between_in_run": {
+   "tasks": 20,
+   "pools": 60,
+   "mean_in_run_solo": 0.487,
+   "mean_step1_solo": 0.537,
+   "voting": [
+    0.833,
+    0.667,
+    0.967
+   ],
+   "board_5+5_D": [
+    0.733,
+    0.567,
+    0.883
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.1,
+    -0.233,
+    0.017
+   ],
+   "board_5+5_E": [
+    0.783,
+    0.617,
+    0.933
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.05,
+    -0.15,
+    0.05
+   ],
+   "board_8+2_D": [
+    0.617,
+    0.45,
+    0.783
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.217,
+    -0.383,
+    -0.067
+   ],
+   "board_8+2_E": [
+    0.817,
+    0.65,
+    0.95
+   ],
+   "board_8+2_E_minus_voting": [
+    -0.017,
+    -0.1,
+    0.083
+   ],
+   "no_peer_5": [
+    0.55,
+    0.367,
+    0.733
+   ],
+   "no_peer_5_minus_voting": [
+    -0.283,
+    -0.45,
+    -0.133
+   ],
+   "blind_grid_5": [
+    0.767,
+    0.633,
+    0.883
+   ],
+   "blind_grid_5_minus_voting": [
+    -0.067,
+    -0.2,
+    0.067
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.183,
+    0.017,
+    0.35
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.667,
+    0.429,
+    0.852
+   ],
+   "recovery_pools": 24,
+   "vote_rescue_given_1to4_of_10": [
+    0.8,
+    0.591,
+    0.962
+   ],
+   "vote_rescue_pools": 25,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "all_tasks": {
+   "tasks": 28,
+   "pools": 84,
+   "mean_in_run_solo": 0.455,
+   "mean_step1_solo": 0.482,
+   "voting": [
+    0.702,
+    0.536,
+    0.857
+   ],
+   "board_5+5_D": [
+    0.631,
+    0.464,
+    0.786
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.071,
+    -0.167,
+    0.012
+   ],
+   "board_5+5_E": [
+    0.667,
+    0.5,
+    0.821
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.036,
+    -0.119,
+    0.036
+   ],
+   "board_8+2_D": [
+    0.536,
+    0.381,
+    0.69
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.167,
+    -0.298,
+    -0.048
+   ],
+   "board_8+2_E": [
+    0.69,
+    0.512,
+    0.845
+   ],
+   "board_8+2_E_minus_voting": [
+    -0.012,
+    -0.071,
+    0.048
+   ],
+   "no_peer_5": [
+    0.5,
+    0.333,
+    0.655
+   ],
+   "no_peer_5_minus_voting": [
+    -0.202,
+    -0.333,
+    -0.083
+   ],
+   "blind_grid_5": [
+    0.655,
+    0.5,
+    0.798
+   ],
+   "blind_grid_5_minus_voting": [
+    -0.048,
+    -0.131,
+    0.048
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.131,
+    0.0,
+    0.262
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.667,
+    0.429,
+    0.853
+   ],
+   "recovery_pools": 24,
+   "vote_rescue_given_1to4_of_10": [
+    0.8,
+    0.591,
+    0.96
+   ],
+   "vote_rescue_pools": 25,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "pools_with_non_length_failure": 24,
+  "in_between_clean_pools": {
+   "tasks": 20,
+   "pools": 42,
+   "mean_in_run_solo": 0.487,
+   "mean_step1_solo": 0.537,
+   "voting": [
+    0.952,
+    0.868,
+    1.0
+   ],
+   "board_5+5_D": [
+    0.81,
+    0.658,
+    0.933
+   ],
+   "board_5+5_D_minus_voting": [
+    -0.143,
+    -0.297,
+    0.0
+   ],
+   "board_5+5_E": [
+    0.881,
+    0.756,
+    0.977
+   ],
+   "board_5+5_E_minus_voting": [
+    -0.071,
+    -0.2,
+    0.045
+   ],
+   "board_8+2_D": [
+    0.69,
+    0.5,
+    0.857
+   ],
+   "board_8+2_D_minus_voting": [
+    -0.262,
+    -0.455,
+    -0.073
+   ],
+   "board_8+2_E": [
+    0.952,
+    0.868,
+    1.0
+   ],
+   "board_8+2_E_minus_voting": [
+    0.0,
+    -0.071,
+    0.071
+   ],
+   "no_peer_5": [
+    0.643,
+    0.452,
+    0.818
+   ],
+   "no_peer_5_minus_voting": [
+    -0.31,
+    -0.5,
+    -0.133
+   ],
+   "blind_grid_5": [
+    0.833,
+    0.703,
+    0.935
+   ],
+   "blind_grid_5_minus_voting": [
+    -0.119,
+    -0.233,
+    -0.023
+   ],
+   "board_5+5_D_minus_no_peer_5": [
+    0.167,
+    -0.047,
+    0.356
+   ],
+   "recovery_5+5_D_given_1to2_of_5": [
+    0.611,
+    0.333,
+    0.833
+   ],
+   "recovery_pools": 18,
+   "vote_rescue_given_1to4_of_10": [
+    0.895,
+    0.714,
+    1.0
+   ],
+   "vote_rescue_pools": 19,
+   "board_right_when_no_posted_proposal_right": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "by_phase": {
+   "5+5_all": {
+    "calls": 420,
+    "length_out_rate": 0.512,
+    "other_failures": 11
+   },
+   "8+2_all": {
+    "calls": 168,
+    "length_out_rate": 0.494,
+    "other_failures": 3
+   },
+   "blind_grid_5": {
+    "calls": 420,
+    "length_out_rate": 0.255,
+    "other_failures": 0
+   },
+   "no_peer_5": {
+    "calls": 420,
+    "length_out_rate": 0.488,
+    "other_failures": 9
+   },
+   "propose": {
+    "calls": 840,
+    "length_out_rate": 0.264,
+    "other_failures": 67
+   }
+  },
+  "median_completion_tokens_answered": {
+   "5+5_all": 26196,
+   "8+2_all": 26531,
+   "blind_grid_5": 31765,
+   "no_peer_5": 30317,
+   "propose": 30079
+  },
+  "per_task": {
+   "142ca369_01": {
+    "in_run_solo": 0.033,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "195c6913_01": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "20270e3b_00": {
+    "in_run_solo": 0.367,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 0.667,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 1.0
+   },
+   "21897d95_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "247ef758_00": {
+    "in_run_solo": 0.7,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 1.0
+   },
+   "269e22fb_01": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "271d71e2_00": {
+    "in_run_solo": 0.1,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.333,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.667
+   },
+   "291dc1e1_00": {
+    "in_run_solo": 0.8,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "36a08778_00": {
+    "in_run_solo": 0.667,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "3dc255db_00": {
+    "in_run_solo": 0.033,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.667
+   },
+   "3e6067c3_01": {
+    "in_run_solo": 0.8,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "4c3d4a41_00": {
+    "in_run_solo": 0.4,
+    "step1_solo": 0.5,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 0.667,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.333
+   },
+   "4c3d4a41_01": {
+    "in_run_solo": 0.367,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 0.333,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.333
+   },
+   "58490d8a_00": {
+    "in_run_solo": 0.767,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "65b59efc_00": {
+    "in_run_solo": 0.967,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "67e490f4_00": {
+    "in_run_solo": 0.367,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 0.333,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 0.667
+   },
+   "7c66cb00_00": {
+    "in_run_solo": 0.3,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.667
+   },
+   "7ed72f31_01": {
+    "in_run_solo": 0.933,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "88bcf3b4_00": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "8f215267_00": {
+    "in_run_solo": 1.0,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "a25697e4_01": {
+    "in_run_solo": 0.0,
+    "step1_solo": 0.0,
+    "pools": 3,
+    "voting": 0.0,
+    "board_5+5_D": 0.0,
+    "board_5+5_E": 0.0,
+    "board_8+2_D": 0.0,
+    "board_8+2_E": 0.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 0.0
+   },
+   "a6f40cea_00": {
+    "in_run_solo": 0.6,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.667,
+    "blind_grid_5": 1.0
+   },
+   "b10624e5_00": {
+    "in_run_solo": 0.2,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.333,
+    "blind_grid_5": 0.333
+   },
+   "bf45cf4b_00": {
+    "in_run_solo": 1.0,
+    "step1_solo": 1.0,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "c4d067a0_00": {
+    "in_run_solo": 0.4,
+    "step1_solo": 0.25,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 1.0
+   },
+   "cbebaa4b_00": {
+    "in_run_solo": 0.467,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.333,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 0.667,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 0.0,
+    "blind_grid_5": 1.0
+   },
+   "db695cfb_00": {
+    "in_run_solo": 1.0,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 1.0,
+    "board_5+5_E": 1.0,
+    "board_8+2_D": 1.0,
+    "board_8+2_E": 1.0,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 1.0
+   },
+   "e376de54_00": {
+    "in_run_solo": 0.467,
+    "step1_solo": 0.75,
+    "pools": 3,
+    "voting": 1.0,
+    "board_5+5_D": 0.667,
+    "board_5+5_E": 0.667,
+    "board_8+2_D": 0.333,
+    "board_8+2_E": 0.667,
+    "no_peer_5": 1.0,
+    "blind_grid_5": 0.667
+   }
+  }
+ }
+}

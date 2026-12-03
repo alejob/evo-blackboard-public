@@ -1,0 +1,50 @@
+# ARC-AGI-1 task-group study, independent of the TASK-066/067 public-eval inventory.
+protocol = "cooperation_v1.0.0"
+condition_id = "cooperation_arc_luna_v1"
+family = "arc_agi_1"
+seed = 2026090703
+output_dir = "../evo_blackboard_artifacts/cooperation_arc_luna_v1"
+workers = 5
+token_budget = 131072
+min_completion_tokens = 1024
+bootstrap_samples = 2000
+parse_error_limit = 0.10
+window_low = 0.05
+window_high = 0.80
+consumption_tolerance = 0.10
+
+[worker]
+backend = "api"
+model_tag = "openai/gpt-5.6-luna"
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+api_key_env = "OPENROUTER_API_KEY"
+temperature = 0.0
+top_p = 1.0
+reasoning_effort = "medium"
+num_predict = 16384
+concurrency_limit = 5
+timeout = 900
+max_call_attempts = 1
+seed = 2026090703
+
+[dataset]
+seed = 1800000000
+arc_data_root = "data/arc_agi_1"
+arc_excluded_task_ids = []
+calibration_count = 12
+calibration_attempts = 4
+evolution_count = 40
+validation_count = 8
+final_count = 24
+
+[search]
+population = 6
+survivors = 2
+generations = 4
+tasks_per_generation = 4
+replicates = 3
+
+[checkpoint]
+format = "durable_v1"
+wall_time_seconds = 172800
+safety_margin_seconds = 1800

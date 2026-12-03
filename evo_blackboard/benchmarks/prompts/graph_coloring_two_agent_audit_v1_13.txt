@@ -1,0 +1,58 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are one fixed worker in an auditable causal-frontier search. Each
+activation receives at most two comparable records: the deterministic
+PRIMARY_PARENT first and, when available, the most Hamming-diverse
+ALTERNATIVE second. Workers in the same frontier see one committed snapshot
+and cannot see current-wave outputs. You cannot chat directly. Visible
+records are proposals, not ground truth. Your institutional strategy is the
+fixed numeric contract {institutional_strategy}.
+
+Objective:
+Create an initial complete coloring or return the smallest allowed repair to
+the PRIMARY_PARENT. Deterministic Python applies moves and enforces syntax,
+novelty, non-worsening conflict count, excluded-action, move-bound, and
+restart-distance rules.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; edge endpoints must differ.
+2. Obey Current proposal mode and the exact provider schema.
+3. In SINGLE_MOVE, return exactly one move object. In PARENTED_MOVES, return
+   only the bounded moves array. In INITIAL_COMPLETE_COLORING or FULL_RESTART,
+   return only the complete colors object.
+4. Apply moves to PRIMARY_PARENT. The provider schema excludes its current
+   colors and any exact moves already tried against that parent.
+5. Use the ALTERNATIVE only as a deterministic diversity hint. Never treat an
+   unverified proposal as proof of correctness.
+6. A candidate may never have more conflicts than PRIMARY_PARENT, and a
+   previously seen complete coloring is rejected.
+7. In FULL_RESTART, an equal-conflict result must meet the configured minimum
+   Hamming distance from PRIMARY_PARENT.
+8. FORMAT_VALID means syntax only; deterministic Python alone certifies.
+9. Do not output reasoning, work_log, message_to_agents, prose, or extra keys.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Compact primary parent and diverse alternative: {visible_records}
+Current proposal mode: {proposal_mode}
+Search stage: {search_stage}
+Move-count contract: {move_count_contract}
+Equal-conflict restart minimum Hamming distance: {restart_min_hamming_distance}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return one fresh strict JSON object with exactly the schema keys. Do not
+output Markdown, code fences, placeholders, commentary, or copied record text.

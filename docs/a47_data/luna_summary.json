@@ -1,0 +1,69 @@
+{
+ "model_set": "luna",
+ "setting": "xhigh",
+ "effort": "xhigh",
+ "tier": "standard",
+ "mode": "live",
+ "provider_routing": {
+  "order": [
+   "openai"
+  ],
+  "allow_fallbacks": false
+ },
+ "price_per_million": [
+  0.1,
+  0.5
+ ],
+ "boards_planned": 128,
+ "boards_run": 128,
+ "boards_skipped": 0,
+ "why_stopped": null,
+ "board_concurrency": 16,
+ "calls_final": 1598,
+ "failed_after_retry": 0,
+ "attempts": 1615,
+ "attempts_failed": 17,
+ "api_attempts_over_1": 0,
+ "spend_reported_usd": 5.899501,
+ "spend_estimated_usd_unpriced": 0,
+ "spend_by_arm_usd": {
+  "G": 3.627723,
+  "C": 2.271778
+ },
+ "providers": {
+  "G": {
+   "None": 5,
+   "OpenAI": 648
+  },
+  "C": {
+   "OpenAI": 958,
+   "None": 4
+  }
+ },
+ "service_tiers": {
+  "G": {
+   "None": 9,
+   "default": 644
+  },
+  "C": {
+   "default": 958,
+   "None": 4
+  }
+ },
+ "mean": {
+  "g_vote_correct": 0.7344,
+  "final_correct": 0.7109,
+  "turn1_correct": 0.5625,
+  "deep_board_correct": 0.8125
+ },
+ "T_G_mean_s": 161.26,
+ "T_C_mean_s": 271.04,
+ "R_seconds_point": 1.6808,
+ "boards_without_answered_turn": 0,
+ "g_dispatch_skew_max_s": 0.02193737542256713,
+ "stopped": {
+  "max_turns": 113,
+  "target": 15
+ },
+ "elapsed_minutes": 45.53
+}

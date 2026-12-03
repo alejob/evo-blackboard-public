@@ -1,0 +1,50 @@
+# Prospective condition only. Preflight success does not authorize spending.
+protocol = "board_rules_v3.2.0"
+condition_id = "arc_board_rules_complete_trials_v3_2"
+seed = 2026091701
+output_dir = "../evo_blackboard_artifacts/arc_board_rules_complete_trials_v3_2"
+split_path = "evo_blackboard/configs/board_rules/arc_luna_v3_split.json"
+data_root = "data/arc_agi_1"
+dataset_split = "evaluation"
+workers = 5
+max_invalid_fraction = 0.10
+
+[worker]
+endpoint = "https://openrouter.ai/api/v1/chat/completions"
+model = "openai/gpt-5.6-luna"
+effort = "medium"
+temperature = 0.0
+top_p = 1.0
+concurrency = 5
+timeout = 900
+max_completion_tokens = 16384
+
+[budget]
+# Full wire-byte reservation (v3.1 live audit: 0.81 provider tokens per byte). Preflight requires 801,935 tokens in the largest two-round case.
+# Round up to the next 16,384-token block; see the v3.1 trials report (not included in the public release).
+episode_tokens = 802816
+study_tokens = 4686839808
+min_completion_tokens = 256
+consumption_tolerance = 0.10
+matching = "equal_predeclared_ceiling"
+prompt_reservation = "wire_utf8_bytes_plus_512"
+
+[content]
+max_grid_side = 30
+max_rationale_chars = 300
+
+[search]
+population = 12
+survivors = 4
+generations = 8
+tasks_per_generation = 8
+selection_seeds = [61001, 61002, 61003]
+control_seeds = [61001, 61002]
+nomination_generations = 3
+validation_replicates = 3
+final_replicates = 15
+
+[checkpoint]
+format = "durable_v1"
+wall_time_seconds = 172800
+safety_margin_seconds = 1800

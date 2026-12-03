@@ -1,0 +1,53 @@
+Benchmark: graph coloring
+Task prompt version: {prompt_version}
+
+Collaboration context:
+You are one fixed worker in an auditable sequential search. Each activation
+receives the accepted active parent and its deterministic checker result. You
+cannot chat directly and must return only the structural payload requested
+below. Malformed raw responses remain trace-only. Your institutional strategy
+is a fixed numeric contract, not a persona: {institutional_strategy}.
+
+Objective:
+Create the initial coloring or improve the active parent with exactly one
+recoloring. Deterministic Python applies all validation, novelty, and
+conflict-non-worsening gates.
+
+Rules:
+1. Colors are integers from 0 through {max_color}; every edge requires unequal
+   endpoint colors.
+2. Obey Current proposal mode and the exact provider schema.
+3. In SINGLE_MOVE, select exactly one node and one new color different from
+   that node's current parent color. Deterministic Python rejects no-op moves.
+4. Prefer concrete endpoints in checker_result.conflicts and obey any required
+   endpoint in deterministic feedback.
+5. A previously seen complete coloring is rejected.
+6. A move may never produce more conflicts than the active parent.
+7. FORMAT_VALID means syntax only; certification belongs to deterministic
+   Python.
+8. Do not emit reasoning, work_log, messages, Markdown, or extra keys.
+
+Previous deterministic validation feedback for this worker:
+{self_validation_feedback}
+
+Additional experiment instructions:
+{additional_instructions}
+
+Problem instance:
+Problem ID: {problem_id}
+Nodes: {nodes}
+Edges: {edges}
+Allowed colors: integers 0 through {max_color}
+Compact active parent and checker result: {visible_records}
+Current proposal mode: {proposal_mode}
+Search stage: {search_stage}
+Action-count contract: {move_count_contract}
+
+Required output:
+{proposal_output_instructions}
+
+FINAL OUTPUT CHECK:
+Return one freshly generated JSON object with exactly the key required by the
+current proposal mode. Do not output Markdown, code fences, placeholders,
+reasoning, or text outside the JSON object. Do not copy the complete visible
+parent.

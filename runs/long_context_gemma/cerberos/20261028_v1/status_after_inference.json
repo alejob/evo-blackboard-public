@@ -1,0 +1,70 @@
+{
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "comparison_status": "Exact A40 baseline not run; do not claim board contrast yet",
+  "controller_pid": 702442,
+  "gpus": [
+    {
+      "endpoint": "http://127.0.0.1:18513/v1/chat/completions",
+      "port": 18513,
+      "uuid": "GPU-1cb8d4f9-cc0a-93b6-e81f-c40c8e422def"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18514/v1/chat/completions",
+      "port": 18514,
+      "uuid": "GPU-2aff4139-b225-1c75-9207-4d83ac31a059"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18515/v1/chat/completions",
+      "port": 18515,
+      "uuid": "GPU-dee0b096-9800-8746-23ff-a35d87f51f3e"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18511/v1/chat/completions",
+      "port": 18511,
+      "uuid": "GPU-0e020cc2-0349-03c6-a8a0-c5adc618d119"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18516/v1/chat/completions",
+      "port": 18516,
+      "uuid": "GPU-111ed888-86b2-a405-7188-2b07ab139466"
+    },
+    {
+      "endpoint": "http://127.0.0.1:18512/v1/chat/completions",
+      "port": 18512,
+      "uuid": "GPU-1c09d521-7a5a-1730-bb9a-b4b49ce8e127"
+    },
+    {
+      "admission_until": 1793174400.0,
+      "endpoint": "http://127.0.0.1:18517/v1/chat/completions",
+      "night_only": true,
+      "port": 18517,
+      "release_at": 1793181600.0,
+      "uuid": "GPU-c5fa1451-329b-d326-e70b-1626265b3e80"
+    }
+  ],
+  "gpus_accepting_new_work": 7,
+  "helper_launches": {
+    "0": "fd33fdb161c54704bbb81e0a2fa5b00a",
+    "1": "524e1e4422be4ea18ae6c56767b76c7c",
+    "2": "49d03d6f1b6f45778deb30e426038def",
+    "3": "e36dc58af53f4fb18b1e2d3fcb271b37",
+    "4": "a57668324ab94671acbd3f822e08bacf",
+    "5": "15c02ea48a2445a8bc39f60bdafe316e"
+  },
+  "job_id": "4606",
+  "max_inflight": 112,
+  "max_model_len": 90112,
+  "max_output_tokens": 65536,
+  "night_admission_until": 1793174400.0,
+  "observed_unix": 1793167688.6271021,
+  "planned_calls": 1184,
+  "ready_replicas": 7,
+  "reduce_at": "2026-10-28T07:00:00-03:00",
+  "saved_calls": 10,
+  "server_pids": [
+    702708
+  ],
+  "source_host": "cerberos",
+  "stage": "long_context",
+  "transport_timeout_seconds": null
+}

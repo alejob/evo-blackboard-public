@@ -1,0 +1,72 @@
+{
+ "model": "openai/gpt-6-luna",
+ "agents": 25,
+ "arms": {
+  "half_all": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "half_two": [
+   13,
+   12,
+   "two",
+   "proposal",
+   "free"
+  ],
+  "half_all_verify": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "verify_first"
+  ],
+  "half_all_prc": [
+   13,
+   12,
+   "all",
+   "proposal_rationale_confidence",
+   "free"
+  ],
+  "eighty_all": [
+   20,
+   5,
+   "all",
+   "proposal",
+   "free"
+  ],
+  "no_peer": [
+   13,
+   12,
+   "all",
+   "proposal",
+   "free"
+  ]
+ },
+ "pools": 75,
+ "calls": 7650,
+ "failed_after_retry": 0,
+ "retried": 7,
+ "length_outs": 5,
+ "other_failures": [
+  "APIClientError: API completion response did not include choices; error={\"message\": \"The operation was aborted\", \"code\": ",
+  "APIClientError: API completion returned empty message content (finish_reason='error', native_finish_reason=None); refusi"
+ ],
+ "accuracy": {
+  "voting": 0.4,
+  "half_all": 0.547,
+  "half_all|everyone": 0.467,
+  "half_two": 0.467,
+  "half_all_verify": 0.507,
+  "half_all_prc": 0.627,
+  "half_all_prc|everyone": 0.573,
+  "eighty_all": 0.547,
+  "eighty_all|everyone": 0.493,
+  "no_peer": 0.373,
+  "blind_grid": 0.293,
+  "solo_rate": 0.175
+ },
+ "cost_usd_incl_length_outs": 28.33
+}

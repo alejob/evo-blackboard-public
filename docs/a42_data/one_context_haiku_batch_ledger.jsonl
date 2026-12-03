@@ -1,0 +1,2 @@
+{"t": 1793073365.3, "model": "anthropic/claude-haiku-5.5", "event": "submitted", "batch": "batch-1793073363-QtWHvFSu5sEd7VXbNyrQ", "n": 468}
+{"t": 1793074127.4, "model": "anthropic/claude-haiku-5.5", "event": "finished", "batch": "batch-1793073363-QtWHvFSu5sEd7VXbNyrQ", "status": "completed", "n": 468, "delivered": 468, "failed": 0, "missing": 0, "no_answer": 0, "request_counts": {"total": 468, "completed": 468, "failed": 0}, "prompt_tokens": 4458196, "completion_tokens": 6051106, "cost": 1.7356863, "minutes": 12.86}

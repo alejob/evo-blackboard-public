@@ -1,0 +1,66 @@
+{
+ "model_set": "luna",
+ "setting": "xhigh",
+ "effort": "xhigh",
+ "tier": "standard",
+ "mode": "live",
+ "provider_routing": {
+  "order": [
+   "openai"
+  ],
+  "allow_fallbacks": false
+ },
+ "price_per_million": [
+  0.1,
+  0.5
+ ],
+ "boards_planned": 2,
+ "boards_run": 2,
+ "boards_skipped": 0,
+ "why_stopped": null,
+ "board_concurrency": 16,
+ "calls_final": 26,
+ "failed_after_retry": 0,
+ "attempts": 27,
+ "attempts_failed": 1,
+ "api_attempts_over_1": 0,
+ "spend_reported_usd": 0.091914,
+ "spend_estimated_usd_unpriced": 0,
+ "spend_by_arm_usd": {
+  "G": 0.060534,
+  "C": 0.03138
+ },
+ "providers": {
+  "G": {
+   "None": 1,
+   "OpenAI": 10
+  },
+  "C": {
+   "OpenAI": 16
+  }
+ },
+ "service_tiers": {
+  "G": {
+   "None": 1,
+   "default": 10
+  },
+  "C": {
+   "default": 16
+  }
+ },
+ "mean": {
+  "g_vote_correct": 1.0,
+  "final_correct": 1.0,
+  "turn1_correct": 0.5,
+  "deep_board_correct": 1.0
+ },
+ "T_G_mean_s": 71.42,
+ "T_C_mean_s": 155.58,
+ "R_seconds_point": 2.1783,
+ "boards_without_answered_turn": 0,
+ "g_dispatch_skew_max_s": 0.0038600838743150234,
+ "stopped": {
+  "max_turns": 2
+ },
+ "elapsed_minutes": 3.5
+}

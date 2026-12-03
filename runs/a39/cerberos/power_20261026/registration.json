@@ -1,0 +1,25 @@
+{
+  "analysis": "A11/A30 surrogate power on A39 Gemma ARC1 HILL-12 and NO-REWARD-12",
+  "n": 4000,
+  "seeds_per_group": 8,
+  "minimum_positive": 5,
+  "scenarios": [
+    "null HILL flattened",
+    "observed shrunk HILL premium",
+    "half shrunk HILL premium"
+  ],
+  "source": "scripts/a30/sim_stage2.py",
+  "source_sha256": "7033a0ddde914afe0e6e75223c69878f6a626d4014324f81e3631d412b457c4a",
+  "inputs_sha256": {
+    "runs/a39/cerberos/recovery_20261026/final/split_hill12.json": "4072e67c67789c255879d981421298acbf0d3b9b063ce6628a7e3fb12454076b",
+    "runs/a39/cerberos/recovery_20261026/final/split_noreward12.json": "c18a9bc09a394f6c51dfb3740eaa52918fa3eb56696e769b3330a0d0566d745d"
+  },
+  "limitations": [
+    "Luna gene-shape surrogate reused",
+    "NO-REWARD modelled neutral, not its observed negative premium",
+    "data-selected cells; power is conditional on estimated premiums",
+    "offline statistical preparation, not new LLM results or an evolution preregistration"
+  ],
+  "api_calls": 0,
+  "gpu_required": false
+}

@@ -1,0 +1,35 @@
+{
+ "model": "google/gemma-4-31b-it",
+ "provider": {
+  "order": [
+   "crusoe"
+  ],
+  "allow_fallbacks": false
+ },
+ "effort": "medium",
+ "max_tokens": 32768,
+ "calls": 160,
+ "failed_after_retry": 0,
+ "length_outs": 0,
+ "other_failures": [
+  "APIClientError: API completion endpoint unavailable at https://openrouter.ai/api/v1/chat/completions: Too Many Requests"
+ ],
+ "cost_usd_incl_length_outs": 0.68,
+ "temperature": 1.0,
+ "top_p": 1.0,
+ "rate_limit_events": 179,
+ "arc1": {
+  "tasks": 40,
+  "mean_solo": 0.369,
+  "never": 20,
+  "always": 8,
+  "in_between": 12
+ },
+ "arc2": {
+  "tasks": 0,
+  "mean_solo": null,
+  "never": 0,
+  "always": 0,
+  "in_between": 0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "note": "A28 (computed before any live call): the registered thresholds and power for the proposed design (Trap against Easy,",
+ "tasks": {
+  "Trap": 13,
+  "Easy": 49
+ },
+ "generations": 12,
+ "seeds": 24,
+ "P1_board": {
+  "T_null_97_5": 0.2033,
+  "power_bank": 1.0,
+  "power_half": 1.0,
+  "mean_contrast": {
+   "null": 0.0984,
+   "bank": 0.4162,
+   "half": 0.5429
+  }
+ },
+ "P2_advocate_given_board": {
+  "T_null_97_5": 0.2448,
+  "power_bank": 1.0,
+  "power_half": 0.715,
+  "mean_contrast": {
+   "null": 0.1291,
+   "bank": 0.4319,
+   "half": 0.2774
+  }
+ },
+ "predicted_mean_S": {
+  "bank/Trap": {
+   "board": 0.732,
+   "advocate_given_board": 0.563,
+   "final_board": 0.932,
+   "final_A": 0.844
+  },
+  "bank/Easy": {
+   "board": 0.314,
+   "advocate_given_board": 0.131,
+   "final_board": 0.465,
+   "final_A": 0.081
+  },
+  "half/Trap": {
+   "board": 0.726,
+   "advocate_given_board": 0.397,
+   "final_board": 0.934,
+   "final_A": 0.615
+  },
+  "half/Easy": {
+   "board": 0.184,
+   "advocate_given_board": 0.121,
+   "final_board": 0.252,
+   "final_A": 0.044
+  }
+ }
+}

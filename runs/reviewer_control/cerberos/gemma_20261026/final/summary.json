@@ -1,0 +1,61 @@
+{
+  "artifact_root": "/home/tperezacle/gemma_reviewer_control_20261026_v1",
+  "budget_note": "Matched five calls and paired input+output token ceilings, not equal realized token expenditure.",
+  "calls": 3700,
+  "failed_calls": 1,
+  "length_outs": 0,
+  "model": "google/gemma-4-31b-it",
+  "pools": 370,
+  "primary": {
+    "difference_ci": [
+      -0.036,
+      -0.104,
+      0.036
+    ],
+    "parallel_plurality": 0.476,
+    "pools": 250,
+    "sequential_final": 0.44,
+    "tasks": 25
+  },
+  "registration_sha256": "3786ef56debe756bcda8d3ad6de6c3ac5bc97bd975b40a589f4d8816aa6a444e",
+  "scope_note": "A39-selected tasks and reused proposals; new reviewer outcomes. Not held-out evolution or the planted-board population.",
+  "secondary_all": {
+    "difference_ci": [
+      -0.086486,
+      -0.156757,
+      -0.016216
+    ],
+    "parallel_plurality": 0.572972972972973,
+    "pools": 370,
+    "sequential_final": 0.4864864864864865,
+    "tasks": 37
+  },
+  "secondary_arc2": {
+    "difference_ci": [
+      -0.191667,
+      -0.333333,
+      -0.058333
+    ],
+    "parallel_plurality": 0.775,
+    "pools": 120,
+    "sequential_final": 0.5833333333333334,
+    "tasks": 12
+  },
+  "secondary_k_one": {
+    "difference_ci": [
+      -0.110789,
+      -0.215476,
+      -0.004688
+    ],
+    "parallel_plurality": 0.6271186440677966,
+    "pools": 118,
+    "sequential_final": 0.4915254237288136,
+    "tasks": 32
+  },
+  "source_host": "cerberos",
+  "tasks": 37,
+  "tokens": {
+    "parallel": 29293001,
+    "sequential": 29592987
+  }
+}

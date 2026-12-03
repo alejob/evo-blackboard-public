@@ -1,0 +1,631 @@
+{
+ "run": "runs/a3_structure/seed72001",
+ "generations": 8,
+ "reconciliation_all_ok": true,
+ "failed_calls": 0,
+ "selection_accuracy": [
+  0.3819,
+  0.4722,
+  0.5451,
+  0.5521,
+  0.5625,
+  0.5347,
+  0.4062,
+  0.6111
+ ],
+ "control_accuracy": [
+  0.3715,
+  0.4653,
+  0.5104,
+  0.4375,
+  0.4792,
+  0.4201,
+  0.375,
+  0.441
+ ],
+ "gap_by_generation": [
+  0.0104,
+  0.0069,
+  0.0347,
+  0.1146,
+  0.0833,
+  0.1146,
+  0.0312,
+  0.1701
+ ],
+ "noise_floor_generation0_identical_populations": 0.0104,
+ "last3_gap_mean": 0.1053,
+ "pilot_criterion": "last3_gap_mean >= +0.06",
+ "criterion_met": true,
+ "last3_gap_task_cluster_ci95": [
+  0.0486,
+  0.1597
+ ],
+ "last3_gap_pools": 72,
+ "allele_trajectories": {
+  "selection": [
+   {
+    "proposers": {
+     "10": 0.16666666666666666,
+     "8": 0.25,
+     "6": 0.0,
+     "5": 0.3333333333333333,
+     "4": 0.08333333333333333,
+     "2": 0.16666666666666666
+    },
+    "read_scope": {
+     "all": 0.5,
+     "half": 0.16666666666666666,
+     "two": 0.16666666666666666,
+     "n/a": 0.16666666666666666
+    },
+    "final_vote": {
+     "deliberators": 0.5833333333333334,
+     "everyone": 0.25,
+     "n/a": 0.16666666666666666
+    },
+    "post_content": {
+     "proposal": 0.3333333333333333,
+     "proposal_rationale_confidence": 0.5,
+     "n/a": 0.16666666666666666
+    },
+    "adopt_policy": {
+     "free": 0.4166666666666667,
+     "verify_first": 0.4166666666666667,
+     "n/a": 0.16666666666666666
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.0,
+     "6": 0.0,
+     "5": 1.0,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.5833333333333334,
+     "half": 0.0,
+     "two": 0.4166666666666667,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.25,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.6666666666666666,
+     "proposal_rationale_confidence": 0.3333333333333333,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.16666666666666666,
+     "verify_first": 0.8333333333333334,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.08333333333333333,
+     "6": 0.0,
+     "5": 0.9166666666666666,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.6666666666666666,
+     "half": 0.08333333333333333,
+     "two": 0.25,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.6666666666666666,
+     "everyone": 0.3333333333333333,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.16666666666666666,
+     "proposal_rationale_confidence": 0.8333333333333334,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.16666666666666666,
+     "verify_first": 0.8333333333333334,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.25,
+     "6": 0.0,
+     "5": 0.75,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 1.0,
+     "half": 0.0,
+     "two": 0.0,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.25,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.25,
+     "proposal_rationale_confidence": 0.75,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.08333333333333333,
+     "verify_first": 0.9166666666666666,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.3333333333333333,
+     "6": 0.0,
+     "5": 0.5,
+     "4": 0.08333333333333333,
+     "2": 0.08333333333333333
+    },
+    "read_scope": {
+     "all": 0.8333333333333334,
+     "half": 0.08333333333333333,
+     "two": 0.08333333333333333,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.25,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.4166666666666667,
+     "proposal_rationale_confidence": 0.5833333333333334,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.08333333333333333,
+     "verify_first": 0.9166666666666666,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.0,
+     "6": 0.08333333333333333,
+     "5": 0.3333333333333333,
+     "4": 0.25,
+     "2": 0.3333333333333333
+    },
+    "read_scope": {
+     "all": 0.9166666666666666,
+     "half": 0.08333333333333333,
+     "two": 0.0,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 1.0,
+     "everyone": 0.0,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.0,
+     "proposal_rationale_confidence": 1.0,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.16666666666666666,
+     "verify_first": 0.8333333333333334,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.0,
+     "6": 0.16666666666666666,
+     "5": 0.8333333333333334,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.8333333333333334,
+     "half": 0.16666666666666666,
+     "two": 0.0,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.8333333333333334,
+     "everyone": 0.16666666666666666,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.08333333333333333,
+     "proposal_rationale_confidence": 0.9166666666666666,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.5,
+     "verify_first": 0.5,
+     "n/a": 0.0
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.0,
+     "8": 0.0,
+     "6": 0.0,
+     "5": 1.0,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.8333333333333334,
+     "half": 0.08333333333333333,
+     "two": 0.08333333333333333,
+     "n/a": 0.0
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.25,
+     "n/a": 0.0
+    },
+    "post_content": {
+     "proposal": 0.08333333333333333,
+     "proposal_rationale_confidence": 0.9166666666666666,
+     "n/a": 0.0
+    },
+    "adopt_policy": {
+     "free": 0.5,
+     "verify_first": 0.5,
+     "n/a": 0.0
+    }
+   }
+  ],
+  "random_parents": [
+   {
+    "proposers": {
+     "10": 0.16666666666666666,
+     "8": 0.25,
+     "6": 0.0,
+     "5": 0.3333333333333333,
+     "4": 0.08333333333333333,
+     "2": 0.16666666666666666
+    },
+    "read_scope": {
+     "all": 0.5,
+     "half": 0.16666666666666666,
+     "two": 0.16666666666666666,
+     "n/a": 0.16666666666666666
+    },
+    "final_vote": {
+     "deliberators": 0.5833333333333334,
+     "everyone": 0.25,
+     "n/a": 0.16666666666666666
+    },
+    "post_content": {
+     "proposal": 0.3333333333333333,
+     "proposal_rationale_confidence": 0.5,
+     "n/a": 0.16666666666666666
+    },
+    "adopt_policy": {
+     "free": 0.4166666666666667,
+     "verify_first": 0.4166666666666667,
+     "n/a": 0.16666666666666666
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.25,
+     "8": 0.16666666666666666,
+     "6": 0.08333333333333333,
+     "5": 0.4166666666666667,
+     "4": 0.08333333333333333,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.5,
+     "half": 0.16666666666666666,
+     "two": 0.08333333333333333,
+     "n/a": 0.25
+    },
+    "final_vote": {
+     "deliberators": 0.4166666666666667,
+     "everyone": 0.3333333333333333,
+     "n/a": 0.25
+    },
+    "post_content": {
+     "proposal": 0.4166666666666667,
+     "proposal_rationale_confidence": 0.3333333333333333,
+     "n/a": 0.25
+    },
+    "adopt_policy": {
+     "free": 0.25,
+     "verify_first": 0.5,
+     "n/a": 0.25
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.08333333333333333,
+     "8": 0.16666666666666666,
+     "6": 0.08333333333333333,
+     "5": 0.5833333333333334,
+     "4": 0.08333333333333333,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.75,
+     "half": 0.16666666666666666,
+     "two": 0.0,
+     "n/a": 0.08333333333333333
+    },
+    "final_vote": {
+     "deliberators": 0.3333333333333333,
+     "everyone": 0.5833333333333334,
+     "n/a": 0.08333333333333333
+    },
+    "post_content": {
+     "proposal": 0.4166666666666667,
+     "proposal_rationale_confidence": 0.5,
+     "n/a": 0.08333333333333333
+    },
+    "adopt_policy": {
+     "free": 0.3333333333333333,
+     "verify_first": 0.5833333333333334,
+     "n/a": 0.08333333333333333
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.08333333333333333,
+     "8": 0.5833333333333334,
+     "6": 0.0,
+     "5": 0.25,
+     "4": 0.08333333333333333,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.6666666666666666,
+     "half": 0.16666666666666666,
+     "two": 0.08333333333333333,
+     "n/a": 0.08333333333333333
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.16666666666666666,
+     "n/a": 0.08333333333333333
+    },
+    "post_content": {
+     "proposal": 0.5,
+     "proposal_rationale_confidence": 0.4166666666666667,
+     "n/a": 0.08333333333333333
+    },
+    "adopt_policy": {
+     "free": 0.16666666666666666,
+     "verify_first": 0.75,
+     "n/a": 0.08333333333333333
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.16666666666666666,
+     "8": 0.5833333333333334,
+     "6": 0.0,
+     "5": 0.16666666666666666,
+     "4": 0.08333333333333333,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.6666666666666666,
+     "half": 0.0,
+     "two": 0.16666666666666666,
+     "n/a": 0.16666666666666666
+    },
+    "final_vote": {
+     "deliberators": 0.75,
+     "everyone": 0.08333333333333333,
+     "n/a": 0.16666666666666666
+    },
+    "post_content": {
+     "proposal": 0.75,
+     "proposal_rationale_confidence": 0.08333333333333333,
+     "n/a": 0.16666666666666666
+    },
+    "adopt_policy": {
+     "free": 0.16666666666666666,
+     "verify_first": 0.6666666666666666,
+     "n/a": 0.16666666666666666
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.6666666666666666,
+     "8": 0.3333333333333333,
+     "6": 0.0,
+     "5": 0.0,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.08333333333333333,
+     "half": 0.08333333333333333,
+     "two": 0.16666666666666666,
+     "n/a": 0.6666666666666666
+    },
+    "final_vote": {
+     "deliberators": 0.3333333333333333,
+     "everyone": 0.0,
+     "n/a": 0.6666666666666666
+    },
+    "post_content": {
+     "proposal": 0.3333333333333333,
+     "proposal_rationale_confidence": 0.0,
+     "n/a": 0.6666666666666666
+    },
+    "adopt_policy": {
+     "free": 0.08333333333333333,
+     "verify_first": 0.25,
+     "n/a": 0.6666666666666666
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.3333333333333333,
+     "8": 0.5833333333333334,
+     "6": 0.0,
+     "5": 0.08333333333333333,
+     "4": 0.0,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.08333333333333333,
+     "half": 0.25,
+     "two": 0.3333333333333333,
+     "n/a": 0.3333333333333333
+    },
+    "final_vote": {
+     "deliberators": 0.5833333333333334,
+     "everyone": 0.08333333333333333,
+     "n/a": 0.3333333333333333
+    },
+    "post_content": {
+     "proposal": 0.5833333333333334,
+     "proposal_rationale_confidence": 0.08333333333333333,
+     "n/a": 0.3333333333333333
+    },
+    "adopt_policy": {
+     "free": 0.25,
+     "verify_first": 0.4166666666666667,
+     "n/a": 0.3333333333333333
+    }
+   },
+   {
+    "proposers": {
+     "10": 0.3333333333333333,
+     "8": 0.5833333333333334,
+     "6": 0.0,
+     "5": 0.0,
+     "4": 0.08333333333333333,
+     "2": 0.0
+    },
+    "read_scope": {
+     "all": 0.0,
+     "half": 0.16666666666666666,
+     "two": 0.5,
+     "n/a": 0.3333333333333333
+    },
+    "final_vote": {
+     "deliberators": 0.5833333333333334,
+     "everyone": 0.08333333333333333,
+     "n/a": 0.3333333333333333
+    },
+    "post_content": {
+     "proposal": 0.5,
+     "proposal_rationale_confidence": 0.16666666666666666,
+     "n/a": 0.3333333333333333
+    },
+    "adopt_policy": {
+     "free": 0.25,
+     "verify_first": 0.4166666666666667,
+     "n/a": 0.3333333333333333
+    }
+   }
+  ]
+ },
+ "final_selection_alleles_vs_neutral": {
+  "proposers": {
+   "5": {
+    "final_freq": 1.0,
+    "neutral_P(freq>=obs)": 0.0185,
+    "role": "structure"
+   }
+  },
+  "read_scope": {
+   "all": {
+    "final_freq": 0.833,
+    "neutral_P(freq>=obs)": 0.1123,
+    "role": "structure"
+   },
+   "half": {
+    "final_freq": 0.083,
+    "neutral_P(freq>=obs)": 0.7047,
+    "role": "structure"
+   },
+   "two": {
+    "final_freq": 0.083,
+    "neutral_P(freq>=obs)": 0.7375,
+    "role": "structure"
+   }
+  },
+  "final_vote": {
+   "deliberators": {
+    "final_freq": 0.75,
+    "neutral_P(freq>=obs)": 0.2442,
+    "role": "structure"
+   },
+   "everyone": {
+    "final_freq": 0.25,
+    "neutral_P(freq>=obs)": 0.6488,
+    "role": "structure"
+   }
+  },
+  "post_content": {
+   "proposal": {
+    "final_freq": 0.083,
+    "neutral_P(freq>=obs)": 0.9175,
+    "role": "structure"
+   },
+   "proposal_rationale_confidence": {
+    "final_freq": 0.917,
+    "neutral_P(freq>=obs)": 0.074,
+    "role": "structure"
+   }
+  },
+  "adopt_policy": {
+   "free": {
+    "final_freq": 0.5,
+    "neutral_P(freq>=obs)": 0.4512,
+    "role": "NEUTRAL MARKER"
+   },
+   "verify_first": {
+    "final_freq": 0.5,
+    "neutral_P(freq>=obs)": 0.406,
+    "role": "NEUTRAL MARKER"
+   }
+  }
+ },
+ "final_selection_elites": [
+  {
+   "genotype": "5|all|deliberators|proposal_rationale_confidence|free",
+   "pooled_accuracy": 0.6007,
+   "pooled_n": 288
+  },
+  {
+   "genotype": "5|all|deliberators|proposal_rationale_confidence|verify_first",
+   "pooled_accuracy": 0.5694,
+   "pooled_n": 360
+  },
+  {
+   "genotype": "5|all|everyone|proposal_rationale_confidence|verify_first",
+   "pooled_accuracy": 0.566,
+   "pooled_n": 288
+  },
+  {
+   "genotype": "5|half|deliberators|proposal_rationale_confidence|free",
+   "pooled_accuracy": 0.5139,
+   "pooled_n": 72
+  }
+ ]
+}

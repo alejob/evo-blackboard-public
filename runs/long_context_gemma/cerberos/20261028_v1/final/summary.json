@@ -1,0 +1,32 @@
+{
+  "study": "Gemma A41 and A42 one-context long-context arms",
+  "completed": true,
+  "source_host": "cerberos",
+  "artifact_root": "/home/tperezacle/gemma_a41_a42_long_20261028_v1",
+  "model": "google/gemma-4-31b-it",
+  "setting": "thinking_65536",
+  "context_tokens": 90112,
+  "completion_token_cap": 65536,
+  "tasks": 37,
+  "boards_per_arm": 592,
+  "calls_per_arm": 592,
+  "total_calls": 1184,
+  "comparison_status": "Exact A40 baseline not run; do not claim board contrast yet",
+  "arms": {
+    "a41": {
+      "accuracy": 0.46283783783783783,
+      "failed_calls": 0,
+      "length_outs": 0,
+      "prompt_tokens": 4351141,
+      "completion_tokens": 4962969
+    },
+    "a42_one_context": {
+      "accuracy": 0.41047297297297297,
+      "plurality_accuracy": 0.39864864864864863,
+      "failed_calls": 51,
+      "length_outs": 51,
+      "prompt_tokens": 4410341,
+      "completion_tokens": 10972453
+    }
+  }
+}
